@@ -218,7 +218,7 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
       <div class="books">${s.books.map((b) => `
         <div class="book" id="v${b.v}"><div class="v" style="color:${c.color}">VOL.${b.v}</div><h4>${P.bookTitle(esc(b.t))}</h4>${b.d ? `<p>${esc(b.d)}</p>` : ''}
         ${b.toc && b.toc.length ? `<details><summary>${P.ui.tocShow}</summary><ol>${b.toc.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></details>` : ''}
-        <a class="buy" href="${bookUrl(P.code, b, P)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.buy} →</a></div>`).join('')}
+        <a class="buy" href="${bookUrl(P.code, b, P)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.buy} →</a>${P.stores ? `<div class="stores">${P.stores.map((st) => `<a href="${st.url(b.t)}" target="_blank" rel="noopener">${st.name}</a>`).join('')}</div>` : ''}</div>`).join('')}
       </div></div>`).join('');
       const pn = T.partNames ? T.partNames[pi] : '';
       const pin = T.partIntros ? T.partIntros[pi] : '';

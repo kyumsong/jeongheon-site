@@ -8,8 +8,16 @@ const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent(
 const PLAYD = JSON.parse(readFileSync(new URL('../site-data/play.json', import.meta.url), 'utf8')).ko;
 const PLAY0 = 'https://play.google.com/store/books/details?id=' + PLAYD.books['000'];
 
+const q = (t) => encodeURIComponent('송정헌 ' + t);
+// 한국어판은 교보문고·알라딘·YES24에서도 살 수 있습니다(책마다 서점 검색 결과로 연결).
+const STORES = [
+  { name: '교보문고', url: (t) => 'https://search.kyobobook.co.kr/search?keyword=' + q(t) },
+  { name: '알라딘', url: (t) => 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=' + q(t) },
+  { name: 'YES24', url: (t) => 'https://www.yes24.com/product/search?query=' + q(t) },
+];
+
 export default {
-  code: 'ko', prefix: '', htmlLang: 'ko', locale: 'ko_KR', label: '한국어',
+  code: 'ko', stores: STORES, prefix: '', htmlLang: 'ko', locale: 'ko_KR', label: '한국어',
   siteName: '송정헌 목사 · 페이스빌더 출판사',
   fonts: 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap',
   sans: "'Noto Sans KR',system-ui,sans-serif", serif: "'Noto Serif KR',serif",
@@ -38,7 +46,7 @@ export default {
   footer: () => `
   <div><b style="color:#fff">페이스빌더 출판사</b> (Faith Builder Press) · 대표 송정헌 목사</div>
   <div>후원 계좌 우리은행 1005-904-907581 (예금주: 페이스빌더) · 문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>모든 교재는 <a href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스</a>에서 전자책으로 만나실 수 있습니다. 영어판과 일본어판도 함께 나와 있습니다.</div>`,
+  <div>모든 교재는 <a href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스</a>와 교보문고·알라딘·YES24에서 전자책으로 만나실 수 있습니다. 영어판과 일본어판은 구글 플레이 북스에 나와 있습니다.</div>`,
 
   course: {
     newcomer: { name: '새가족 과정', area: '그리스도와의 만남', short: '복음 앞에 서서 예수님을 만나고, 교회에 정착하는 과정입니다.',
@@ -289,10 +297,12 @@ export default {
   <div class="eyebrow">CONTACT</div>
   <h3 class="t">교재 구입과 문의</h3>
   <div class="grid g2">
-    <div class="card"><h4>교재 찾는 법</h4><p>페이스빌더 교재는 지금 전자책으로 출간되어 있습니다.</p>
+    <div class="card"><h4>교재 찾는 법</h4><p>페이스빌더 교재는 전자책으로 출간되어 있습니다.</p>
       <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Play 스토어 또는 구글 플레이 북스를 엽니다.</li><li>검색창에 <b>송정헌</b>을 입력합니다.</li><li>도서 탭에서 모든 책을 확인합니다.</li></ol>
       <p class="small" style="margin-top:10px">영어판은 <b>JeongHeon Song</b>, 일본어판은 <b>ソン・ジョンホン</b>으로 검색하시면 됩니다.</p>
-      <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스에서 전체 보기</a></div>
+      <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스에서 전체 보기</a>
+      <p style="margin-top:16px">한국어판은 <b>교보문고·알라딘·YES24</b>에서도 전자책으로 구입하실 수 있습니다. 각 서점에서 <b>송정헌</b>으로 검색해 보십시오.</p>
+      <p style="margin-top:8px">${STORES.map((st) => `<a class="btn line" style="margin:6px 6px 0 0;color:var(--navy);border-color:var(--navy)" href="${st.url('')}" target="_blank" rel="noopener">${st.name}</a>`).join('')}</p></div>
     <div class="card"><h4>교회 교재 사용 · 문의</h4><p>교회에서 교재로 사용하시거나 후원과 출판에 관해 문의하시려면 이메일로 연락해 주십시오.</p>
       <p style="margin-top:12px;font-size:18px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
       <p style="margin-top:4px;font-size:16px"><a href="mailto:sjhdavid@naver.com">sjhdavid@naver.com</a></p></div>
