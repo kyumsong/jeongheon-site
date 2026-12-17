@@ -17,7 +17,7 @@ const HERE = dirname(new URL(import.meta.url).pathname);
 const CSS = readFileSync(join(HERE, 'site.css'), 'utf8');
 const OUT = process.argv[2] || 'src/pages';
 const PREVIEW = process.argv[3] === 'preview';
-const SITE = 'https://www.송정헌목사.한국';
+const SITE = 'https://www.faithbuilder.kr';
 const PLAY = JSON.parse(readFileSync(join(HERE, 'site-data', 'play.json'), 'utf8'));
 const bookUrl = (code, b, P) => PLAY[code]?.books[b.v] ? 'https://play.google.com/store/books/details?id=' + PLAY[code].books[b.v] : P.play(b.t);
 const seriesUrl = (code, s) => PLAY[code]?.series[s.from] ? 'https://play.google.com/store/books/series?id=' + PLAY[code].series[s.from] : '';
