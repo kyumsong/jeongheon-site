@@ -60,6 +60,7 @@ for (const P of LANGS) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
+<link rel="canonical" href="${SITE}/${P.prefix}${path}">
 <meta property="og:url" content="${SITE}/${P.prefix}${path}">
 <meta property="og:image" content="${SITE}/${P.og}">
 <meta property="og:site_name" content="${esc(P.siteName)}">
