@@ -8,12 +8,14 @@ const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent(
 const PLAYD = JSON.parse(readFileSync(new URL('../site-data/play.json', import.meta.url), 'utf8')).ko;
 const PLAY0 = 'https://play.google.com/store/books/details?id=' + PLAYD.books['000'];
 
-const q = (t) => encodeURIComponent('송정헌 ' + t);
-// 한국어판은 교보문고·알라딘·YES24에서도 살 수 있습니다(책마다 서점 검색 결과로 연결).
+const q = (t) => encodeURIComponent(('송정헌 ' + t.replace(/[^가-힣0-9A-Za-z ]/g, ' ')).replace(/\s+/g, ' ').trim());
+// 한국어판은 교보문고·알라딘·YES24에서도 살 수 있습니다.
+// 책마다 서점의 상품 번호(site-data/stores-ko.json)로 바로 연결하고, 번호가 없으면 서점 검색으로 연결합니다.
+const SID = JSON.parse(readFileSync(new URL('../site-data/stores-ko.json', import.meta.url), 'utf8'));
 const STORES = [
-  { name: '교보문고', url: (t) => 'https://search.kyobobook.co.kr/search?keyword=' + q(t) },
-  { name: '알라딘', url: (t) => 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=' + q(t) },
-  { name: 'YES24', url: (t) => 'https://www.yes24.com/product/search?query=' + q(t) },
+  { name: '교보문고', url: (t, v) => SID.kyobo[v] ? 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/' + SID.kyobo[v] : 'https://search.kyobobook.co.kr/search?keyword=' + q(t) },
+  { name: '알라딘', url: (t, v) => SID.aladin[v] ? 'https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=' + SID.aladin[v] : 'https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=' + q(t) },
+  { name: 'YES24', url: (t, v) => SID.yes24[v] ? 'https://www.yes24.com/product/goods/' + SID.yes24[v] : 'https://www.yes24.com/product/search?query=' + q(t) },
 ];
 
 export default {
