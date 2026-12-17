@@ -17,7 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/why/church/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/why/church/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/why/church/">
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
@@ -255,7 +257,7 @@ footer a{color:#fff}
  .where{grid-template-columns:1fr 1fr}
  .toc{columns:1}
 }
-@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
+@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q):not(.bk){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
 
 /* 언어 전환 */
 .langs{display:inline-flex;gap:2px;margin-left:18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}
@@ -272,12 +274,23 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 @media (max-width:640px){header.top .lf{display:none}header.top .ls{display:inline}header.top .brand{font-size:14px;white-space:nowrap}header.top nav a{margin-left:10px}header.top nav .langs a{padding:2px 6px}}
 
 .book .stores{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px}.book .stores a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #bbb}.book .stores a:hover{color:var(--navy)}
+
+.booksbtn{display:grid;grid-template-columns:1fr 24px;align-items:center;gap:2px 12px;max-width:560px;margin-top:14px;padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--navy-d);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.booksbtn b{font-family:var(--serif);font-size:20px}.booksbtn span{grid-column:1;font-size:14px;opacity:.85}.booksbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:22px}
+.booksbtn:hover{filter:brightness(1.06)}
+
+.intro .who a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(217,207,185,.45);padding-bottom:1px}.intro .who a:hover{color:#fff;border-bottom-color:#fff}
+
+.book .bc{float:left;width:64px;height:auto;margin:2px 14px 8px 0;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.book details,.book .buy,.book .stores{clear:both}
+@media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
+@media (max-width:400px){header.top .brand{display:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../"><span class="lf">송정헌 목사</span><span class="ls">송정헌 목사</span></a>
-  <span class="links"><a class="q" href="../../why/">왜</a><a class="q" href="../../what/">무엇을</a><a class="q" href="../../how/">어떻게</a><a href="../../vol000/">새 책</a><a href="../../about/">소개</a><a href="../../about/support/">후원</a></span>
+  <span class="links"><a class="q" href="../../why/">왜</a><a class="q" href="../../what/">무엇을</a><a class="q" href="../../how/">어떻게</a><a class="bk" href="../../books/">교재</a><a href="../../vol000/">새 책</a><a href="../../about/">소개</a><a href="../../about/support/">후원</a></span>
   <span class="langs"><a href="../../why/church/" class="on" aria-current="true" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../en/why/church/" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../ja/why/church/" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../">처음</a> <i>›</i> <a href="../../why/">왜</a> <i>›</i> <span>교회의 세 얼굴</span></div></div><section class="blk"><div class="wrap">
   <div class="eyebrow">1–4장 · 교회를 향한 하나님의 마음</div>

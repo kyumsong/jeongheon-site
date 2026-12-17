@@ -17,7 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/roadmap/basic/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/roadmap/basic/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/roadmap/basic/">
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
@@ -255,7 +257,7 @@ footer a{color:#fff}
  .where{grid-template-columns:1fr 1fr}
  .toc{columns:1}
 }
-@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
+@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q):not(.bk){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
 
 /* 언어 전환 */
 .langs{display:inline-flex;gap:2px;margin-left:18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}
@@ -272,12 +274,23 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 @media (max-width:640px){header.top .lf{display:none}header.top .ls{display:inline}header.top .brand{font-size:14px;white-space:nowrap}header.top nav a{margin-left:10px}header.top nav .langs a{padding:2px 6px}}
 
 .book .stores{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px}.book .stores a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #bbb}.book .stores a:hover{color:var(--navy)}
+
+.booksbtn{display:grid;grid-template-columns:1fr 24px;align-items:center;gap:2px 12px;max-width:560px;margin-top:14px;padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--navy-d);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.booksbtn b{font-family:var(--serif);font-size:20px}.booksbtn span{grid-column:1;font-size:14px;opacity:.85}.booksbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:22px}
+.booksbtn:hover{filter:brightness(1.06)}
+
+.intro .who a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(217,207,185,.45);padding-bottom:1px}.intro .who a:hover{color:#fff;border-bottom-color:#fff}
+
+.book .bc{float:left;width:64px;height:auto;margin:2px 14px 8px 0;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.book details,.book .buy,.book .stores{clear:both}
+@media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
+@media (max-width:400px){header.top .brand{display:none}}
 body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero h1{letter-spacing:-.01em}.badge small{display:none}header.top nav{font-size:14.5px}header.top nav a{margin-left:14px}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../../en/"><span class="lf">Pastor JeongHeon Song</span><span class="ls">Pastor Song</span></a>
-  <span class="links"><a class="q" href="../../../en/why/">Why</a><a class="q" href="../../../en/what/">What</a><a class="q" href="../../../en/how/">How</a><a href="../../../en/vol000/">The Book</a><a href="../../../en/about/">About</a><a href="../../../en/about/support/">Support</a></span>
+  <span class="links"><a class="q" href="../../../en/why/">Why</a><a class="q" href="../../../en/what/">What</a><a class="q" href="../../../en/how/">How</a><a class="bk" href="../../../en/books/">Books</a><a href="../../../en/vol000/">The Book</a><a href="../../../en/about/">About</a><a href="../../../en/about/support/">Support</a></span>
   <span class="langs"><a href="../../../roadmap/basic/" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../../en/roadmap/basic/" class="on" aria-current="true" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../../ja/roadmap/basic/" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../../en/">Home</a> <i>›</i> <a href="../../../en/what/">What</a> <i>›</i> <a href="../../../en/what/roadmap/">Faith Builder Discipleship Roadmap</a> <i>›</i> <span>Foundations Course</span></div></div>
   <div class="chead" style="background:#4e4479"><div class="wrap">
@@ -293,13 +306,13 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.003–005 · 3 books · <a href="https://play.google.com/store/books/series?id=kul9HQAAABDu9M" target="_blank" rel="noopener" style="color:#4e4479">See the series →</a></div>
       <p class="sd">The Foundations Series is Part 1 of the Foundations Course. Through Union with Christ, Walking with Christ, and Becoming Like Christ, new believers learn who they are in Christ, how to walk with Him every day through the Word and prayer, and how to grow into His likeness.</p>
       <div class="books">
-        <div class="book" id="v003"><div class="v" style="color:#4e4479">VOL.003</div><h4>Union with Christ</h4>
+        <div class="book" id="v003"><img class="bc" src="../../../covers/en/003.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.003</div><h4>Union with Christ</h4>
         <details><summary>Contents</summary><ol><li>Lesson 1. Who Is Jesus?</li><li>Lesson 2. What Did Jesus Do?</li><li>Lesson 3. What Is the Risen Jesus Doing Now?</li><li>Lesson 4. United with Christ Through Faith</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=kho7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v004"><div class="v" style="color:#4e4479">VOL.004</div><h4>Walking with Christ</h4>
+        <div class="book" id="v004"><img class="bc" src="../../../covers/en/004.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.004</div><h4>Walking with Christ</h4>
         <details><summary>Contents</summary><ol><li>Lesson 1. Walking with the Holy Spirit</li><li>Lesson 2. Devotional Time</li><li>Lesson 3. Fellowship</li><li>Lesson 4. Evangelism</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3Ro7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v005"><div class="v" style="color:#4e4479">VOL.005</div><h4>Becoming Like Christ</h4>
+        <div class="book" id="v005"><img class="bc" src="../../../covers/en/005.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.005</div><h4>Becoming Like Christ</h4>
         <details><summary>Contents</summary><ol><li>Lesson 1. The Life of Knowing God</li><li>Lesson 2. The Life of Overcoming Temptation</li><li>Lesson 3. The Life of Obedience</li><li>Lesson 4. The Life of Ministry</li><li>Part 2 · The Heritage of Faith</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=MBs7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
       </div></div></div><div class="part"><h2>Part 2 · The Heritage of Faith</h2><div class="pintro">The Apostles’ Creed, the sacraments, the Ten Commandments, and the Lord’s Prayer do not belong to one denomination or one era; they are the basics of the faith that the church has kept together from generation to generation. The Reformers Luther and Calvin also placed these four at the center of their catechisms. Yet many of us recite and practice them in worship without ever having learned their meaning. So in Part 2 we learn again the heritage we have already received.</div>
@@ -307,10 +320,10 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.006–007 · 2 books · <a href="https://play.google.com/store/books/series?id=k-l9HQAAABDv9M" target="_blank" rel="noopener" style="color:#4e4479">See the series →</a></div>
       <p class="sd">The Apostles’ Creed Series belongs to The Heritage of Faith, Part 2 of the Foundations Course. Book 1 explains what kind of confession the Creed is, and Book 2 walks through what it confesses, article by article, so that believers can recite it with understanding and conviction.</p>
       <div class="books">
-        <div class="book" id="v006"><div class="v" style="color:#4e4479">VOL.006</div><h4>What Is the Apostles’ Creed?</h4>
+        <div class="book" id="v006"><img class="bc" src="../../../covers/en/006.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.006</div><h4>What Is the Apostles’ Creed?</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The Confession We Recite but Rarely Understand</li><li>1. How the Apostles’ Creed Came to Be</li><li>2. How the Church Has Treasured the Apostles’ Creed</li><li>3. The Structure of the Apostles’ Creed</li><li>4. “I Believe”: What It Means to Believe</li><li>5. How Shall We Confess? With Eyes Open</li><li>Conclusion: Toward the Content of Our Confession</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Xx07EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v007"><div class="v" style="color:#4e4479">VOL.007</div><h4>What Does the Apostles’ Creed Confess?</h4>
+        <div class="book" id="v007"><img class="bc" src="../../../covers/en/007.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.007</div><h4>What Does the Apostles’ Creed Confess?</h4>
         <details><summary>Contents</summary><ol><li>Introduction: What Do We Confess?</li><li>1. God the Father: The Father Almighty, Maker of Heaven and Earth</li><li>2. God the Son: His Only Son, Our Lord Jesus Christ</li><li>3. Christ’s Humiliation: From Conception to Burial</li><li>4. “He Descended into Hell”: The Debate over Christ’s Descent</li><li>5. Christ’s Exaltation: From Resurrection to Return</li><li>6. The Holy Spirit and the Church: The Holy Spirit, the Holy Catholic Church, the Communion of Saints</li><li>7. Salvation and Hope: The Forgiveness of Sins, the Resurrection of the Body, and the Life Everlasting</li><li>Conclusion: People Who Live with the Big Map</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=zx07EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
       </div></div>
@@ -318,13 +331,13 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.008–010 · 3 books · <a href="https://play.google.com/store/books/series?id=lel9HQAAABDp9M" target="_blank" rel="noopener" style="color:#4e4479">See the series →</a></div>
       <p class="sd">The Sacraments Series belongs to The Heritage of Faith, Part 2 of the Foundations Course. What Is a Sacrament?, What Is Baptism?, and What Is the Lord’s Supper? present the sacraments as visible signs of the gospel and means of grace that strengthen faith.</p>
       <div class="books">
-        <div class="book" id="v008"><div class="v" style="color:#4e4479">VOL.008</div><h4>What Is a Sacrament?</h4>
+        <div class="book" id="v008"><img class="bc" src="../../../covers/en/008.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.008</div><h4>What Is a Sacrament?</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The Word We Hear, the Word We See</li><li>1. What Is a Sacrament?</li><li>2. The Sacraments of the Old Testament: Circumcision and the Passover</li><li>3. The Relationship Between the Sacraments of the Old and New Testaments</li><li>4. How the Sacraments Work, and Why They Matter</li><li>Conclusion: The God Who Gave Us the Visible Word</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=dx47EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v009"><div class="v" style="color:#4e4479">VOL.009</div><h4>What Is Baptism?</h4>
+        <div class="book" id="v009"><img class="bc" src="../../../covers/en/009.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.009</div><h4>What Is Baptism?</h4>
         <details><summary>Contents</summary><ol><li>Introduction: I Am Baptized</li><li>1. What Is Baptism?</li><li>2. Who Receives Baptism, When, and How?</li><li>3. Infant Baptism</li><li>4. The Assurance and Life of Those Who Are Baptized</li><li>Conclusion: Returning to Our Baptism Every Day</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=NCE7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v010"><div class="v" style="color:#4e4479">VOL.010</div><h4>What Is the Lord’s Supper?</h4>
+        <div class="book" id="v010"><img class="bc" src="../../../covers/en/010.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.010</div><h4>What Is the Lord’s Supper?</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The Table the Lord Has Set</li><li>1. The Root of the Lord’s Supper: The Passover Table</li><li>2. Two Words at the Table: Forgiveness of Sins and the Blood of the Covenant</li><li>3. The Cross We Behold Before the Bread and the Cup</li><li>4. How Is Christ Present in the Supper?</li><li>5. The Three Tenses of the Lord’s Supper</li><li>6. Worthy Participation and Life after the Table</li><li>Conclusion: The Word We Have Heard, Seen, Touched, and Tasted</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=nyE7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
       </div></div>
@@ -332,13 +345,13 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.011–013 · 3 books · <a href="https://play.google.com/store/books/series?id=lul9HQAAABDq9M" target="_blank" rel="noopener" style="color:#4e4479">See the series →</a></div>
       <p class="sd">The Ten Commandments Series belongs to The Heritage of Faith, Part 2 of the Foundations Course. It reads the Ten Commandments as the words of the covenant given to people already redeemed by grace: after an introduction, Love God covers the first four commandments and Love Your Neighbor the last six, following the classic rules of the Westminster Larger Catechism.</p>
       <div class="books">
-        <div class="book" id="v011"><div class="v" style="color:#4e4479">VOL.011</div><h4>An Introduction to the Ten Commandments</h4>
+        <div class="book" id="v011"><img class="bc" src="../../../covers/en/011.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.011</div><h4>An Introduction to the Ten Commandments</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Why the Ten Commandments Again?</li><li>1. The Ten Words: The Name and Meaning of the Ten Commandments</li><li>2. Grace Comes First: The Preface to the Ten Commandments (Exodus 20:1–2)</li><li>3. Written by God’s Own Hand: The Importance of the Ten Commandments</li><li>4. Are the Ten Commandments Still Valid Today?</li><li>5. The Two Tablets: Love for God and Love for Neighbor (Matthew 22:37–40)</li><li>6. How to Read the Ten Commandments Rightly</li><li>7. The One Who Kept the Ten Commandments Perfectly</li><li>Conclusion: A Temple That Holds the Two Tablets</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=TiI7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v012"><div class="v" style="color:#4e4479">VOL.012</div><h4>Love God</h4>
+        <div class="book" id="v012"><img class="bc" src="../../../covers/en/012.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.012</div><h4>Love God</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The First Tablet</li><li>1. The First Commandment: You Must Not Have Any Other God but Me (Exodus 20:3)</li><li>2. The Second Commandment: You Must Not Make an Idol of God (Exodus 20:4–6)</li><li>3. The Third Commandment: You Must Not Misuse the Name of the LORD (Exodus 20:7)</li><li>4. The Fourth Commandment (1): Remember to Observe the Sabbath Day (Exodus 20:8–11)</li><li>5. The Fourth Commandment (2): The Lord of the Sabbath (Mark 2:23–28)</li><li>6. The Fourth Commandment (3): From the Sabbath to the Lord’s Day</li><li>Conclusion: With All Your Heart, Soul, and Strength</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=2kI7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v013"><div class="v" style="color:#4e4479">VOL.013</div><h4>Love Your Neighbor</h4>
+        <div class="book" id="v013"><img class="bc" src="../../../covers/en/013.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.013</div><h4>Love Your Neighbor</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The Second Tablet</li><li>1. The Fifth Commandment: Honor Your Father and Mother (Exodus 20:12)</li><li>2. The Sixth Commandment: You Must Not Murder (Exodus 20:13)</li><li>3. The Seventh Commandment: You Must Not Commit Adultery (Exodus 20:14)</li><li>4. The Eighth Commandment: You Must Not Steal (Exodus 20:15)</li><li>5. The Ninth Commandment: You Must Not Testify Falsely Against Your Neighbor (Exodus 20:16)</li><li>6. The Tenth Commandment: You Must Not Covet What Belongs to Your Neighbor (Exodus 20:17)</li><li>Conclusion: Love Fulfills the Law (Romans 13:8–10)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=gEQ7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
       </div></div>
@@ -346,13 +359,13 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.014–016 · 3 books · <a href="https://play.google.com/store/books/series?id=l-l9HQAAABDr9M" target="_blank" rel="noopener" style="color:#4e4479">See the series →</a></div>
       <p class="sd">The Lord’s Prayer Series belongs to The Heritage of Faith, Part 2 of the Foundations Course. Pray Like This introduces the whole prayer, Prayers for the Father’s Glory covers the first three petitions, and Prayers for Our Needs the last three, turning a familiar prayer into a school of prayer for daily life.</p>
       <div class="books">
-        <div class="book" id="v014"><div class="v" style="color:#4e4479">VOL.014</div><h4>Pray Like This</h4>
+        <div class="book" id="v014"><img class="bc" src="../../../covers/en/014.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.014</div><h4>Pray Like This</h4>
         <details><summary>Contents</summary><ol><li>1. Why the Lord’s Prayer? (Matthew 6:9–13)</li><li>2. Don’t Pray Like That: Three Traps in Prayer (Matthew 6:5–8)</li><li>3. The Key to Prayer: “Father” (Matthew 6:9)</li><li>4. Our Father in Heaven (Matthew 6:9)</li><li>5. The Blessings of Children Who Know the Father</li><li>6. Beyond a Wounded Image of the Father</li><li>7. Yours Is the Kingdom and the Power and the Glory (Matthew 6:13)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Wkc7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v015"><div class="v" style="color:#4e4479">VOL.015</div><h4>Prayers for the Father’s Glory</h4>
+        <div class="book" id="v015"><img class="bc" src="../../../covers/en/015.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.015</div><h4>Prayers for the Father’s Glory</h4>
         <details><summary>Contents</summary><ol><li>1. The Father’s Things Come First (Matthew 6:9–10)</li><li>2. The Desires of Babel and the Lord’s Prayer</li><li>3. May Your Name Be Kept Holy (Matthew 6:9)</li><li>4. May Your Kingdom Come (Matthew 6:10)</li><li>5. May Your Will Be Done on Earth, as It Is in Heaven (Matthew 6:10)</li><li>6. A Life That Seeks the Father’s Glory</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=gUk7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
-        <div class="book" id="v016"><div class="v" style="color:#4e4479">VOL.016</div><h4>Prayers for Our Needs</h4>
+        <div class="book" id="v016"><img class="bc" src="../../../covers/en/016.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.016</div><h4>Prayers for Our Needs</h4>
         <details><summary>Contents</summary><ol><li>1. From the Father’s Things to Ours (Matthew 6:11–13)</li><li>2. Give Us Today Our Daily Bread (Matthew 6:11)</li><li>3. Content with Daily Bread (Matthew 6:11)</li><li>4. Forgive Us Our Sins (Matthew 6:12)</li><li>5. As We Have Forgiven Others (Matthew 6:12, 14–15)</li><li>6. Don’t Let Us Yield to Temptation, but Rescue Us from the Evil One (Matthew 6:13)</li><li>7. Jesus, Who Lived the Lord’s Prayer, and Us</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=K0o7EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play Books →</a></div>
       </div></div></div>

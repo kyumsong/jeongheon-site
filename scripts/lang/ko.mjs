@@ -29,6 +29,7 @@ export default {
   courseMeta: (s, b) => `${s}개 시리즈 · ${b}권 · 책마다 〔목차 보기〕를 누르면 장 제목이 펼쳐집니다`,
   courseBookNote: (id, x) => `이 과정이 로드맵 전체에서 어떤 자리에 있는지는 『${TITLE0}』 ${({ newcomer: '10장', basic: '11–12장', intermediate: '13장', advanced: '14장' })[id]}에서 자세히 설명합니다. <a href="${x.L}vol000/" style="color:var(--gold-l)">책 소개 보기 →</a>`,
   ui: {
+    whoName: '송정헌 목사', whoPub: '페이스빌더 출판사',
     brand: '송정헌 목사', navBook: '새 책', navAbout: '소개', navSupport: '후원', home: '처음', firstScreen: '첫 화면으로',
     next: '다음', prev: '이전', toList: '목록으로', who: '송정헌 목사 · 페이스빌더 출판사', free: '무료',
     kicker: 'VOL.000 · 목회자와 지도자를 위한 안내서', readFree: '구글 플레이 북스에서 무료로 읽기', bookIntro: '책 소개와 목차', aboutLink: '저자 소개 · 후원',
@@ -36,6 +37,15 @@ export default {
     seriesAll: '시리즈 전체 보기', tocShow: '목차 보기', buy: '구글 플레이 북스', vol0Kicker: 'VOL.000 · 새 책 소개',
     byline: '송정헌 지음 · 페이스빌더 출판사<br>부록 · 79권 교재의 책별 목차 수록', browseFirst: '홈페이지에서 먼저 둘러보기',
     tocTitle: '목차', tocHint: '장 제목을 누르면 절 제목이 펼쳐집니다', appendixN: '부록', appendixT: '책별 목차 (79권 교재 전체)',
+  },
+  booksUi: {
+    nav: '교재', title: '페이스빌더 교재', all: '교재 전체 보기',
+    sub: (T) => `과정별로 보는 ${T.books}권`,
+    lead: (T) => `새가족 과정부터 고급 과정까지 페이스빌더 교재 ${T.books}권을 과정별로 모았습니다. 과정을 누르면 시리즈와 책, 책마다 목차를 보실 수 있습니다.`,
+    note: (x) => `각 과정이 왜 그 자리에 있는지는 <a href="${x.L}what/roadmap/">양육 로드맵</a>에서 설명합니다.`,
+    introBtn: '페이스빌더 교재 보기', introSub: (T) => `새가족 과정부터 고급 과정까지 ${T.books}권`,
+    where: (x, id, name) => `이 교재들이 양육 로드맵의 ${name}에서 어떤 자리에 있는지 보기 → <a href="${x.L}roadmap/${id}/" style="color:var(--gold-l)">${name}</a>`,
+    groups: { newcomer: '새가족 과정', basic: '기초 과정', doctrine: '중급 과정 · 교리', passages: '중급 과정 · 핵심 본문', inner: '중급 과정 · 내면', advanced: '고급 과정 · 지도자 훈련' },
   },
   meta: {
     indexTitle: `${TITLE0} | 송정헌 목사 · 페이스빌더 출판사`,
@@ -261,7 +271,7 @@ export default {
       <p class="small" style="margin-top:12px"><a href="https://b2bministry.org" target="_blank" rel="noopener">청목원 홈페이지 →</a></p>
     </div>
   </div>
-  <div class="card" style="margin-top:18px">
+  <div class="card" id="publisher" style="margin-top:18px;scroll-margin-top:80px">
     <div class="k">FAITH BUILDER PRESS</div><h4>페이스빌더 출판사의 세 가지 비전</h4>
     <div class="grid g3" style="margin-top:10px">
       <div><b>Faith Builder</b><p>성도 개인이 스스로 말씀을 묵상하고 연구하여 흔들리지 않는 믿음의 집을 세우도록 돕습니다.</p></div>

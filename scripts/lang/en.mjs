@@ -23,6 +23,7 @@ export default {
   courseMeta: (s, b) => `${s} series · ${b} books · Tap “Contents” on any book to see its chapters`,
   courseBookNote: (id, x) => `Chapter ${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]} of <i>${TITLE0}</i> explains where this course fits in the whole roadmap. <a href="${x.L}vol000/" style="color:var(--gold-l)">About the book →</a>`,
   ui: {
+    whoName: 'Pastor JeongHeon Song', whoPub: 'Faith Builder Press',
     brand: 'Pastor JeongHeon Song', brandShort: 'Pastor Song', navBook: 'The Book', navAbout: 'About', navSupport: 'Support', home: 'Home', firstScreen: 'Back to the start',
     next: 'NEXT', prev: 'PREVIOUS', toList: 'Back to the list', who: 'Pastor JeongHeon Song · Faith Builder Press', free: 'FREE',
     kicker: 'VOL.000 · A Guide for Pastors and Leaders', readFree: 'Read free on Google Play Books', bookIntro: 'About the book', aboutLink: 'About the author',
@@ -30,6 +31,15 @@ export default {
     seriesAll: 'See the series', tocShow: 'Contents', buy: 'Google Play Books', vol0Kicker: 'VOL.000 · About the Book',
     byline: `${AUTHOR} · Faith Builder Press<br>Appendix: the contents of all 79 books`, browseFirst: 'Look around this site first',
     tocTitle: 'Contents', tocHint: 'tap a chapter to see its sections', appendixN: 'App.', appendixT: 'Contents of All 79 Books',
+  },
+  booksUi: {
+    nav: 'Books', title: 'Faith Builder Books', all: 'All books',
+    sub: (T) => `${T.books} books, course by course`,
+    lead: (T) => `All ${T.books} Faith Builder books, from the Newcomers Course to the Advanced Course, arranged by course. Choose a course to see its series, its books, and each book’s contents.`,
+    note: (x) => `Why each course stands where it does is explained in <a href="${x.L}what/roadmap/">the discipleship roadmap</a>.`,
+    introBtn: 'Browse the Faith Builder books', introSub: (T) => `${T.books} books, from Newcomers to Advanced`,
+    where: (x, id, name) => `See where these books stand in the roadmap → <a href="${x.L}roadmap/${id}/" style="color:var(--gold-l)">${name}</a>`,
+    groups: { newcomer: 'Newcomers Course', basic: 'Foundations Course', doctrine: 'Intermediate · Doctrine', passages: 'Intermediate · Key Passages', inner: 'Intermediate · The Inner Life', advanced: 'Advanced · Leadership Training' },
   },
   meta: {
     indexTitle: `${TITLE0} | Pastor JeongHeon Song · Faith Builder Press`,
@@ -254,7 +264,7 @@ export default {
       </ul>
     </div>
   </div>
-  <div class="card" style="margin-top:18px">
+  <div class="card" id="publisher" style="margin-top:18px;scroll-margin-top:80px">
     <div class="k">FAITH BUILDER PRESS</div><h4>Three Visions of Faith Builder Press</h4>
     <div class="grid g3" style="margin-top:10px">
       <div><b>Faith Builder</b><p>Helping each believer meditate on and study the Word for themselves, and build a house of faith that no current of the world can shake.</p></div>

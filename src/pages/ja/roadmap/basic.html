@@ -17,7 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/roadmap/basic/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/roadmap/basic/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/roadmap/basic/">
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
@@ -255,7 +257,7 @@ footer a{color:#fff}
  .where{grid-template-columns:1fr 1fr}
  .toc{columns:1}
 }
-@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
+@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q):not(.bk){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
 
 /* 언어 전환 */
 .langs{display:inline-flex;gap:2px;margin-left:18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}
@@ -272,12 +274,23 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 @media (max-width:640px){header.top .lf{display:none}header.top .ls{display:inline}header.top .brand{font-size:14px;white-space:nowrap}header.top nav a{margin-left:10px}header.top nav .langs a{padding:2px 6px}}
 
 .book .stores{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px}.book .stores a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #bbb}.book .stores a:hover{color:var(--navy)}
+
+.booksbtn{display:grid;grid-template-columns:1fr 24px;align-items:center;gap:2px 12px;max-width:560px;margin-top:14px;padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--navy-d);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.booksbtn b{font-family:var(--serif);font-size:20px}.booksbtn span{grid-column:1;font-size:14px;opacity:.85}.booksbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:22px}
+.booksbtn:hover{filter:brightness(1.06)}
+
+.intro .who a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(217,207,185,.45);padding-bottom:1px}.intro .who a:hover{color:#fff;border-bottom-color:#fff}
+
+.book .bc{float:left;width:64px;height:auto;margin:2px 14px 8px 0;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.book details,.book .buy,.book .stores{clear:both}
+@media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
+@media (max-width:400px){header.top .brand{display:none}}
 body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-template-columns:128px 1fr 24px}.qs b{font-size:25px}@media (max-width:860px){.qs a{grid-template-columns:96px 1fr 18px}.qs b{font-size:19px}}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../../ja/"><span class="lf">ソン・ジョンホン牧師</span><span class="ls">ソン牧師</span></a>
-  <span class="links"><a class="q" href="../../../ja/why/">なぜ</a><a class="q" href="../../../ja/what/">何を</a><a class="q" href="../../../ja/how/">どのように</a><a href="../../../ja/vol000/">本の紹介</a><a href="../../../ja/about/">紹介</a><a href="../../../ja/about/support/">支援</a></span>
+  <span class="links"><a class="q" href="../../../ja/why/">なぜ</a><a class="q" href="../../../ja/what/">何を</a><a class="q" href="../../../ja/how/">どのように</a><a class="bk" href="../../../ja/books/">本の一覧</a><a href="../../../ja/vol000/">本の紹介</a><a href="../../../ja/about/">紹介</a><a href="../../../ja/about/support/">支援</a></span>
   <span class="langs"><a href="../../../roadmap/basic/" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../../en/roadmap/basic/" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../../ja/roadmap/basic/" class="on" aria-current="true" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../../ja/">ホーム</a> <i>›</i> <a href="../../../ja/what/">何を</a> <i>›</i> <a href="../../../ja/what/roadmap/">フェイスビルダー育成ロードマップ</a> <i>›</i> <span>基礎コース</span></div></div>
   <div class="chead" style="background:#4e4479"><div class="wrap">
@@ -293,13 +306,13 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.003–005 · 3冊 · <a href="https://play.google.com/store/books/series?id=yup9HQAAABC29M" target="_blank" rel="noopener" style="color:#4e4479">シリーズを見る →</a></div>
       <p class="sd">基礎シリーズは、基礎コースの第1部です。『キリストとの結合』『キリストと共に歩む』『キリストに似る者へ』の三冊を通して、キリストにある自分がだれなのか、みことばと祈りによって日々キリストと共に歩む道、そしてキリストに似る者へと成長していく道を学びます。</p>
       <div class="books">
-        <div class="book" id="v003"><div class="v" style="color:#4e4479">VOL.003</div><h4>『キリストとの結合』</h4>
+        <div class="book" id="v003"><img class="bc" src="../../../covers/ja/003.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.003</div><h4>『キリストとの結合』</h4>
         <details><summary>目次を見る</summary><ol><li>第1課　イエス様はどなたですか</li><li>第2課　イエス様は何をなさったのですか</li><li>第3課　よみがえられたイエス様は、今何をしておられるのですか</li><li>第4課　信仰によってキリストと結合する</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=hlc8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v004"><div class="v" style="color:#4e4479">VOL.004</div><h4>『キリストと共に歩む』</h4>
+        <div class="book" id="v004"><img class="bc" src="../../../covers/ja/004.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.004</div><h4>『キリストと共に歩む』</h4>
         <details><summary>目次を見る</summary><ol><li>第1課　聖霊と共に歩む</li><li>第2課　デボーション</li><li>第3課　交わり</li><li>第4課　伝道</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=6lc8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v005"><div class="v" style="color:#4e4479">VOL.005</div><h4>『キリストに似る者へ』</h4>
+        <div class="book" id="v005"><img class="bc" src="../../../covers/ja/005.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.005</div><h4>『キリストに似る者へ』</h4>
         <details><summary>目次を見る</summary><ol><li>第1課　神様を知る生活</li><li>第2課　誘惑に打ち勝つ生活</li><li>第3課　従順の生活</li><li>第4課　奉仕の生活</li><li>第2部 · 信仰の遺産</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=SFg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
       </div></div></div><div class="part"><h2>第2部 · 信仰の遺産</h2><div class="pintro">使徒信条・聖礼典・十戒・主の祈りは、ある一つの教派や時代のものではなく、教会が世代を超えて共に守ってきた信仰の基本です。宗教改革者ルターとカルヴァンも、信徒を教えるとき、教理問答の中心にこの四つを置きました。ところが私たちは、礼拝のたびにこれを唱え、行いながらも、その意味を十分に学んできませんでした。言い換えれば、すでに受け取った遺産を、きちんと開いてみなかったのです。そこで第2部では、教会が受け継いできたこの遺産を、もう一度学びます。</div>
@@ -307,10 +320,10 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.006–007 · 2冊 · <a href="https://play.google.com/store/books/series?id=y-p9HQAAABC39M" target="_blank" rel="noopener" style="color:#4e4479">シリーズを見る →</a></div>
       <p class="sd">使徒信条シリーズは、基礎コース第2部「信仰の遺産」に属します。第1巻は使徒信条がどのような告白なのかを、第2巻はそれが何を告白しているのかを一つずつ説明し、信徒が理解と確信をもって使徒信条を告白できるように助けます。</p>
       <div class="books">
-        <div class="book" id="v006"><div class="v" style="color:#4e4479">VOL.006</div><h4>『使徒信条とは何か』</h4>
+        <div class="book" id="v006"><img class="bc" src="../../../covers/ja/006.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.006</div><h4>『使徒信条とは何か』</h4>
         <details><summary>目次を見る</summary><ol><li>序論　唱えてはいるが、よく理解していない告白</li><li>1. 使徒信条はどのようにして生まれたのか</li><li>2. 教会は使徒信条をどれほど大切にしてきたのか</li><li>3. 使徒信条の構造</li><li>4. 「我は……信ず」――信じるとは何か</li><li>5. どのように告白するのか――目を開いて</li><li>結論　私たちの告白の内容へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=ZVg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v007"><div class="v" style="color:#4e4479">VOL.007</div><h4>『使徒信条は何を告白しているのか』</h4>
+        <div class="book" id="v007"><img class="bc" src="../../../covers/ja/007.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.007</div><h4>『使徒信条は何を告白しているのか』</h4>
         <details><summary>目次を見る</summary><ol><li>序論　私たちは何を告白しているのか</li><li>1. 父なる神――天地の造り主、全能の父</li><li>2. 子なる神――その独り子、我らの主、イエス・キリスト</li><li>3. キリストの謙卑――やどりから葬りまで</li><li>4. 「陰府にくだり」――キリストの陰府降下をめぐる議論</li><li>5. キリストの高挙――復活から再臨まで</li><li>6. 聖霊と教会――聖霊、聖なる公同の教会、聖徒の交わり</li><li>7. 救いと望み――罪の赦し、身体のよみがえり、永遠の生命</li><li>結論:大きな地図を持って生きる人々</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=nFg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
       </div></div>
@@ -318,13 +331,13 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.008–010 · 3冊 · <a href="https://play.google.com/store/books/series?id=zep9HQAAABCx9M" target="_blank" rel="noopener" style="color:#4e4479">シリーズを見る →</a></div>
       <p class="sd">聖礼典シリーズは、基礎コース第2部「信仰の遺産」に属します。『聖礼典とは何か』『洗礼とは何か』『聖餐とは何か』の三冊は、聖礼典を目に見える福音のしるしとして、また信仰を強める恵みの手段として示します。</p>
       <div class="books">
-        <div class="book" id="v008"><div class="v" style="color:#4e4479">VOL.008</div><h4>『聖礼典とは何か』</h4>
+        <div class="book" id="v008"><img class="bc" src="../../../covers/ja/008.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.008</div><h4>『聖礼典とは何か』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:聞くみことば、見るみことば</li><li>1. 聖礼典とは何か</li><li>2. 旧約の聖礼典――割礼と過越</li><li>3. 旧約の聖礼典と新約の聖礼典の関係</li><li>4. 聖礼典はどのように働き、なぜ大切なのか</li><li>結論:見えるみことばを与えてくださった神</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3lg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v009"><div class="v" style="color:#4e4479">VOL.009</div><h4>『洗礼とは何か』</h4>
+        <div class="book" id="v009"><img class="bc" src="../../../covers/ja/009.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.009</div><h4>『洗礼とは何か』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:私は洗礼を受けている</li><li>1. 洗礼とは何か</li><li>2. だれが、いつ、どのように洗礼を受けるのか</li><li>3. 幼児洗礼</li><li>4. 洗礼を受けた人の確信と生活</li><li>結論:毎日、洗礼に立ち返る</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=7lg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v010"><div class="v" style="color:#4e4479">VOL.010</div><h4>『聖餐とは何か』</h4>
+        <div class="book" id="v010"><img class="bc" src="../../../covers/ja/010.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.010</div><h4>『聖餐とは何か』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:主が整えてくださった食卓</li><li>1. 聖餐の根――過越の食卓</li><li>2. 食卓での二つの言葉――罪のゆるしと契約の血</li><li>3. パンと杯の前で仰ぎ見る十字架</li><li>4. キリストは聖餐の中にどのように臨在されるのか</li><li>5. 聖餐の三つの時制</li><li>6. ふさわしい聖餐と、聖餐のあとの生活</li><li>結論:聞き、見て、さわり、味わったみことば</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=fFk8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
       </div></div>
@@ -332,13 +345,13 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.011–013 · 3冊 · <a href="https://play.google.com/store/books/series?id=z-p9HQAAABCz9M" target="_blank" rel="noopener" style="color:#4e4479">シリーズを見る →</a></div>
       <p class="sd">十戒シリーズは、基礎コース第2部「信仰の遺産」に属します。十戒を、恵みによってすでに救われた民に与えられた契約のことばとして読みます。入門に続き、『神を愛しなさい』は第一戒から第四戒を、『隣人を愛しなさい』は第五戒から第十戒を、ウェストミンスター大教理問答の解釈の規則に従って扱います。</p>
       <div class="books">
-        <div class="book" id="v011"><div class="v" style="color:#4e4479">VOL.011</div><h4>『十戒入門』</h4>
+        <div class="book" id="v011"><img class="bc" src="../../../covers/ja/011.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.011</div><h4>『十戒入門』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:なぜ今、改めて十戒なのか</li><li>1. 十のことば――十戒の名前と意味</li><li>2. 恵みが先にある――十戒の序文(出エジプト記20章1–2節)</li><li>3. 神様が自ら書かれた――十戒の重要性</li><li>4. 十戒は今日も有効か</li><li>5. 二枚の板――神様への愛と隣人への愛(マタイによる福音書22章37–40節)</li><li>6. 十戒を正しく読む方法</li><li>7. 十戒を完全に守られたかた</li><li>結論:二枚の板を抱く宮</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=oVk8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v012"><div class="v" style="color:#4e4479">VOL.012</div><h4>『神を愛しなさい』</h4>
+        <div class="book" id="v012"><img class="bc" src="../../../covers/ja/012.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.012</div><h4>『神を愛しなさい』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:第一の板</li><li>1. 第一戒――あなたはわたしのほかに、なにものをも神としてはならない(出エジプト記20章3節)</li><li>2. 第二戒――神を像にしてはならない(出エジプト記20章4–6節)</li><li>3. 第三戒――主の名を、みだりに唱えてはならない(出エジプト記20章7節)</li><li>4. 第四戒(1)――安息日を覚えて、これを聖とせよ(出エジプト記20章8–11節)</li><li>5. 第四戒(2)――安息日の主(マルコによる福音書2章23–28節)</li><li>6. 第四戒(3)――安息日から主の日へ</li><li>結論:心をつくし、精神をつくし、力をつくして</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=dmQ8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v013"><div class="v" style="color:#4e4479">VOL.013</div><h4>『隣人を愛しなさい』</h4>
+        <div class="book" id="v013"><img class="bc" src="../../../covers/ja/013.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.013</div><h4>『隣人を愛しなさい』</h4>
         <details><summary>目次を見る</summary><ol><li>序論:第二の板</li><li>1. 第五戒――あなたの父と母を敬え(出エジプト記20章12節)</li><li>2. 第六戒――殺してはならない(出エジプト記20章13節)</li><li>3. 第七戒――姦淫してはならない(出エジプト記20章14節)</li><li>4. 第八戒――盗んではならない(出エジプト記20章15節)</li><li>5. 第九戒――隣人について、偽証してはならない(出エジプト記20章16節)</li><li>6. 第十戒――隣人のものをむさぼってはならない(出エジプト記20章17節)</li><li>結論:愛は律法を完成する(ローマ人への手紙13章8–10節)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=NWU8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
       </div></div>
@@ -346,13 +359,13 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.014–016 · 3冊 · <a href="https://play.google.com/store/books/series?id=0Op9HQAAABCs9M" target="_blank" rel="noopener" style="color:#4e4479">シリーズを見る →</a></div>
       <p class="sd">主の祈りシリーズは、基礎コース第2部「信仰の遺産」に属します。『このように祈りなさい』は主の祈り全体を、『父の栄光のための祈り』は前半の三つの祈願を、『私たちの必要のための祈り』は後半の三つの祈願を扱い、よく知っている祈りを日々の祈りの学校にします。</p>
       <div class="books">
-        <div class="book" id="v014"><div class="v" style="color:#4e4479">VOL.014</div><h4>『このように祈りなさい』</h4>
+        <div class="book" id="v014"><img class="bc" src="../../../covers/ja/014.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.014</div><h4>『このように祈りなさい』</h4>
         <details><summary>目次を見る</summary><ol><li>1. なぜ主の祈りなのか(マタイによる福音書6章9–13節)</li><li>2. そのように祈ってはならない――祈りの三つの落とし穴(マタイによる福音書6章5–8節)</li><li>3. 祈りの鍵――「父よ」(マタイによる福音書6章9節)</li><li>4. 天にいますわれらの父よ(マタイによる福音書6章9節)</li><li>5. 父を知る子どもたちの祝福</li><li>6. 傷ついた父親像を越えて</li><li>7. 国と力と栄えとは、あなたのものです(マタイによる福音書6章13節)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=DWY8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v015"><div class="v" style="color:#4e4479">VOL.015</div><h4>『父の栄光のための祈り』</h4>
+        <div class="book" id="v015"><img class="bc" src="../../../covers/ja/015.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.015</div><h4>『父の栄光のための祈り』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 父のものが先(マタイによる福音書6章9–10節)</li><li>2. バベルの欲望と主の祈り</li><li>3. 御名があがめられますように(マタイによる福音書6章9節)</li><li>4. 御国がきますように(マタイによる福音書6章10節)</li><li>5. みこころが天に行われるとおり、地にも行われますように(マタイによる福音書6章10節)</li><li>6. 父の栄光を求める人生</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=fWY8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
-        <div class="book" id="v016"><div class="v" style="color:#4e4479">VOL.016</div><h4>『私たちの必要のための祈り』</h4>
+        <div class="book" id="v016"><img class="bc" src="../../../covers/ja/016.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#4e4479">VOL.016</div><h4>『私たちの必要のための祈り』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 父のものから私たちのものへ(マタイによる福音書6章11–13節)</li><li>2. わたしたちの日ごとの食物を、きょうもお与えください(マタイによる福音書6章11節)</li><li>3. 日ごとの食物で満ち足りる(マタイによる福音書6章11節)</li><li>4. わたしたちの負債をもおゆるしください(マタイによる福音書6章12節)</li><li>5. わたしたちに負債のある者をゆるしましたように(マタイによる福音書6章12節、14–15節)</li><li>6. わたしたちを試みに会わせないで、悪しき者からお救いください(マタイによる福音書6章13節)</li><li>7. 主の祈りを生きられたイエス様と私たち</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Dmc8EgAAQBAJ" target="_blank" rel="noopener" style="color:#4e4479">Google Play ブックス →</a></div>
       </div></div></div>

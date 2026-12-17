@@ -23,6 +23,7 @@ export default {
   courseMeta: (s, b) => `${s}シリーズ · ${b}冊 · 各巻の〔目次を見る〕を押すと、章の題が開きます`,
   courseBookNote: (id, x) => `このコースがロードマップ全体の中でどこに位置しているかは、『${TITLE0}』${({ newcomer: '10章', basic: '11–12章', intermediate: '13章', advanced: '14章' })[id]}で詳しく説明しています。<a href="${x.L}vol000/" style="color:var(--gold-l)">本の紹介を見る →</a>`,
   ui: {
+    whoName: 'ソン・ジョンホン牧師', whoPub: 'フェイスビルダー出版社',
     brand: 'ソン・ジョンホン牧師', brandShort: 'ソン牧師', navBook: '本の紹介', navAbout: '紹介', navSupport: '支援', home: 'ホーム', firstScreen: '最初の画面へ',
     next: '次へ', prev: '前へ', toList: '一覧へ', who: 'ソン・ジョンホン牧師 · フェイスビルダー出版社', free: '無料',
     kicker: 'VOL.000 · 牧師とリーダーのための手引き', readFree: 'Google Play ブックスで無料で読む', bookIntro: '本の紹介と目次', aboutLink: '著者紹介',
@@ -30,6 +31,15 @@ export default {
     seriesAll: 'シリーズを見る', tocShow: '目次を見る', buy: 'Google Play ブックス', vol0Kicker: 'VOL.000 · 本の紹介',
     byline: `${AUTHOR} 著 · フェイスビルダー出版社<br>付録 · 79冊すべての目次を収録`, browseFirst: 'まずこのサイトで見てみる',
     tocTitle: '目次', tocHint: '章の題を押すと、節の題が開きます', appendixN: '付録', appendixT: '79冊の本ごとの目次',
+  },
+  booksUi: {
+    nav: '本の一覧', title: 'フェイスビルダーの本', all: '本の一覧へ',
+    sub: (T) => `コース別に見る${T.books}冊`,
+    lead: (T) => `新来会者コースから上級コースまで、フェイスビルダーの本${T.books}冊をコース別にまとめました。コースを押すと、シリーズと本、本ごとの目次をご覧になれます。`,
+    note: (x) => `それぞれのコースがなぜその位置にあるのかは、<a href="${x.L}what/roadmap/">育成ロードマップ</a>で説明しています。`,
+    introBtn: 'フェイスビルダーの本を見る', introSub: (T) => `新来会者コースから上級コースまで${T.books}冊`,
+    where: (x, id, name) => `これらの本がロードマップのどこに位置しているかを見る → <a href="${x.L}roadmap/${id}/" style="color:var(--gold-l)">${name}</a>`,
+    groups: { newcomer: '新来会者コース', basic: '基礎コース', doctrine: '中級コース・教理', passages: '中級コース・主要な箇所', inner: '中級コース・内面', advanced: '上級コース・リーダー訓練' },
   },
   meta: {
     indexTitle: `${TITLE0} | ソン・ジョンホン牧師 · フェイスビルダー出版社`,
@@ -254,7 +264,7 @@ export default {
       </ul>
     </div>
   </div>
-  <div class="card" style="margin-top:18px">
+  <div class="card" id="publisher" style="margin-top:18px;scroll-margin-top:80px">
     <div class="k">FAITH BUILDER PRESS</div><h4>フェイスビルダー出版社の三つのビジョン</h4>
     <div class="grid g3" style="margin-top:10px">
       <div><b>Faith Builder</b><p>一人ひとりの信徒が真理のみことばを自分で深く思い巡らし学ぶことを助け、世のどんな流れにも揺るがない堅固な信仰の家を建てられるようにします。</p></div>

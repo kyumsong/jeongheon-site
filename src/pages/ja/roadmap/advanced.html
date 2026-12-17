@@ -17,7 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/roadmap/advanced/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/roadmap/advanced/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/roadmap/advanced/">
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
@@ -255,7 +257,7 @@ footer a{color:#fff}
  .where{grid-template-columns:1fr 1fr}
  .toc{columns:1}
 }
-@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
+@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q):not(.bk){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
 
 /* 언어 전환 */
 .langs{display:inline-flex;gap:2px;margin-left:18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}
@@ -272,12 +274,23 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 @media (max-width:640px){header.top .lf{display:none}header.top .ls{display:inline}header.top .brand{font-size:14px;white-space:nowrap}header.top nav a{margin-left:10px}header.top nav .langs a{padding:2px 6px}}
 
 .book .stores{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px}.book .stores a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #bbb}.book .stores a:hover{color:var(--navy)}
+
+.booksbtn{display:grid;grid-template-columns:1fr 24px;align-items:center;gap:2px 12px;max-width:560px;margin-top:14px;padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--navy-d);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.booksbtn b{font-family:var(--serif);font-size:20px}.booksbtn span{grid-column:1;font-size:14px;opacity:.85}.booksbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:22px}
+.booksbtn:hover{filter:brightness(1.06)}
+
+.intro .who a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(217,207,185,.45);padding-bottom:1px}.intro .who a:hover{color:#fff;border-bottom-color:#fff}
+
+.book .bc{float:left;width:64px;height:auto;margin:2px 14px 8px 0;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.book details,.book .buy,.book .stores{clear:both}
+@media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
+@media (max-width:400px){header.top .brand{display:none}}
 body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-template-columns:128px 1fr 24px}.qs b{font-size:25px}@media (max-width:860px){.qs a{grid-template-columns:96px 1fr 18px}.qs b{font-size:19px}}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../../ja/"><span class="lf">ソン・ジョンホン牧師</span><span class="ls">ソン牧師</span></a>
-  <span class="links"><a class="q" href="../../../ja/why/">なぜ</a><a class="q" href="../../../ja/what/">何を</a><a class="q" href="../../../ja/how/">どのように</a><a href="../../../ja/vol000/">本の紹介</a><a href="../../../ja/about/">紹介</a><a href="../../../ja/about/support/">支援</a></span>
+  <span class="links"><a class="q" href="../../../ja/why/">なぜ</a><a class="q" href="../../../ja/what/">何を</a><a class="q" href="../../../ja/how/">どのように</a><a class="bk" href="../../../ja/books/">本の一覧</a><a href="../../../ja/vol000/">本の紹介</a><a href="../../../ja/about/">紹介</a><a href="../../../ja/about/support/">支援</a></span>
   <span class="langs"><a href="../../../roadmap/advanced/" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../../en/roadmap/advanced/" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../../ja/roadmap/advanced/" class="on" aria-current="true" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../../ja/">ホーム</a> <i>›</i> <a href="../../../ja/what/">何を</a> <i>›</i> <a href="../../../ja/what/roadmap/">フェイスビルダー育成ロードマップ</a> <i>›</i> <span>上級コース</span></div></div>
   <div class="chead" style="background:#7d5a1e"><div class="wrap">
@@ -293,28 +306,28 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.059–066 · 8冊 · <a href="https://play.google.com/store/books/series?id=5Op9HQAAABCY9M" target="_blank" rel="noopener" style="color:#7d5a1e">シリーズを見る →</a></div>
       <p class="sd">ローマ人への手紙8章シリーズは、上級コース(リーダー訓練)の最初のシリーズです。ほかの人を建て上げるリーダーにとっては、何をするかより、どのような人であるかが先だからです。八冊を通して、手紙全体の流れの中でローマ人への手紙8章を段落ごとに読み、キリスト・イエスにある人、御霊に従う人、神の子どもとして生きることを学びます。</p>
       <div class="books">
-        <div class="book" id="v059"><div class="v" style="color:#7d5a1e">VOL.059</div><h4>『ローマ人への手紙8章入門』</h4>
+        <div class="book" id="v059"><img class="bc" src="../../../covers/ja/059.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.059</div><h4>『ローマ人への手紙8章入門』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――なぜローマ人への手紙8章なのか</li><li>1. ローマの教会とパウロの手紙(ローマ人への手紙1章1–15節)</li><li>2. 手紙の主題と地図(ローマ人への手紙1章16–17節)</li><li>3. 神の怒りの下にあるすべての人(ローマ人への手紙1章18節–3章20節)</li><li>4. 信仰によって神の前に義とされる(ローマ人への手紙3章21節–4章25節)</li><li>5. 義とされた者の恵み(ローマ人への手紙5章)</li><li>6. キリストと結合された者(ローマ人への手紙6章)</li><li>7. 律法と信徒の内の戦い(ローマ人への手紙7章)</li><li>8. パウロの語る「律法」</li><li>9. ローマ人への手紙8章の位置</li><li>結論――こういうわけで、今や(ローマ人への手紙8章1–2節)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=oek8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v060"><div class="v" style="color:#7d5a1e">VOL.060</div><h4>『断罪と解放』</h4>
+        <div class="book" id="v060"><img class="bc" src="../../../covers/ja/060.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.060</div><h4>『断罪と解放』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章1–4節)</li><li>1. こういうわけで、今や(ローマ人への手紙8章1節)</li><li>2. 罪に定められることがない(ローマ人への手紙8章1節)</li><li>3. キリスト・イエスにある者(ローマ人への手紙8章1節)</li><li>4. 肉において罪を罰せられた(ローマ人への手紙8章3節)</li><li>5. いのちの御霊の法則(ローマ人への手紙8章2節)</li><li>6. 律法の要求が満たされるため(ローマ人への手紙8章4節)</li><li>結論――断罪から解放へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=buo8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v061"><div class="v" style="color:#7d5a1e">VOL.061</div><h4>『肉と霊』</h4>
+        <div class="book" id="v061"><img class="bc" src="../../../covers/ja/061.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.061</div><h4>『肉と霊』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章5–13節)</li><li>1. 肉に従う者と霊に従う者(ローマ人への手紙8章5節)</li><li>2. 肉の思いと霊の思い(ローマ人への手紙8章6節)</li><li>3. 神に敵する思い(ローマ人への手紙8章7–8節)</li><li>4. あなたがたの内に宿っておられる御霊(ローマ人への手紙8章9–10節)</li><li>5. あなたがたの死ぬべきからだをも生かしてくださる(ローマ人への手紙8章11節)</li><li>6. 果すべき責任を負っている者(ローマ人への手紙8章12節)</li><li>7. 霊によってからだの働きを殺す(ローマ人への手紙8章13節)</li><li>結論――肉から霊へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=0-o8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v062"><div class="v" style="color:#7d5a1e">VOL.062</div><h4>『奴隷ではなく神の子』</h4>
+        <div class="book" id="v062"><img class="bc" src="../../../covers/ja/062.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.062</div><h4>『奴隷ではなく神の子』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章14–17節)</li><li>1. 神の御霊に導かれている者(ローマ人への手紙8章14節)</li><li>2. 奴隷の霊と子たる身分を授ける霊(ローマ人への手紙8章15節)</li><li>3. 「アバ、父よ」と叫ぶ(ローマ人への手紙8章15節)</li><li>4. 御霊みずからあかしして下さる(ローマ人への手紙8章16節)</li><li>5. 神の相続人(ローマ人への手紙8章17節)</li><li>6. 苦難をも共にする(ローマ人への手紙8章17節)</li><li>結論――奴隷から子どもへ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=hes8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v063"><div class="v" style="color:#7d5a1e">VOL.063</div><h4>『苦難と栄光』</h4>
+        <div class="book" id="v063"><img class="bc" src="../../../covers/ja/063.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.063</div><h4>『苦難と栄光』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章18–25節)</li><li>1. わたしは思う(ローマ人への手紙8章18節)</li><li>2. 被造物が切なる思いで待ち望んでいるもの(ローマ人への手紙8章19節)</li><li>3. 虚無に服した被造物(ローマ人への手紙8章20–21節)</li><li>4. 共にうめき、共に産みの苦しみを続けている(ローマ人への手紙8章22節)</li><li>5. 御霊の最初の実を持っているわたしたち(ローマ人への手紙8章23節)</li><li>6. この望みによって救われている(ローマ人への手紙8章24–25節)</li><li>結論――苦難から栄光へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=mOw8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v064"><div class="v" style="color:#7d5a1e">VOL.064</div><h4>『うめきと確信』</h4>
+        <div class="book" id="v064"><img class="bc" src="../../../covers/ja/064.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.064</div><h4>『うめきと確信』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章26–30節)</li><li>1. 弱いわたしたちを助けて下さる御霊(ローマ人への手紙8章26節)</li><li>2. 言葉にあらわせない切なるうめきをもってとりなして下さる御霊(ローマ人への手紙8章26–27節)</li><li>3. 万事を益となるようにして下さる神(ローマ人への手紙8章28節)</li><li>4. 神を愛する者たち、召された者たち(ローマ人への手紙8章28節)</li><li>5. 御子のかたちに似たものとしようとして(ローマ人への手紙8章29節)</li><li>6. 救いの黄金の鎖(ローマ人への手紙8章30節)</li><li>結論――うめきから確信へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=9uw8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v065"><div class="v" style="color:#7d5a1e">VOL.065</div><h4>『愛と勝利』</h4>
+        <div class="book" id="v065"><img class="bc" src="../../../covers/ja/065.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.065</div><h4>『愛と勝利』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この段落の位置(ローマ人への手紙8章31–39節)</li><li>1. これらの事について、なんと言おうか(ローマ人への手紙8章31節)</li><li>2. もし、神がわたしたちの味方であるなら(ローマ人への手紙8章31節)</li><li>3. 御子と共に万物を(ローマ人への手紙8章32節)</li><li>4. だれが訴えるのか、だれが罪に定めるのか(ローマ人への手紙8章33–34節)</li><li>5. だれが、キリストの愛からわたしたちを離れさせるのか(ローマ人への手紙8章35–36節)</li><li>6. 勝ち得て余りがある(ローマ人への手紙8章37節)</li><li>7. わたしは確信する(ローマ人への手紙8章38–39節)</li><li>結論――ローマ人への手紙8章をもう一度振り返る</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=nu08EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v066"><div class="v" style="color:#7d5a1e">VOL.066</div><h4>『民族と神の国』</h4>
+        <div class="book" id="v066"><img class="bc" src="../../../covers/ja/066.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.066</div><h4>『民族と神の国』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――この部分の位置(ローマ人への手紙9章1–5節)</li><li>1. 神の言は無効になったのではない(ローマ人への手紙9章6–29節)</li><li>2. 信仰による義と良きおとずれ(ローマ人への手紙9章30節–10章21節)</li><li>3. 残された者とオリブの木(ローマ人への手紙11章1–24節)</li><li>4. 奥義――全イスラエルが救われる(ローマ人への手紙11章25–32節)</li><li>5. ああ深いかな、神の知恵は(ローマ人への手紙11章33–36節)</li><li>6. 共に賛美する神の国(ローマ人への手紙12–15章)</li><li>結論――御霊の人から神の国の人へ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=C-48EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
       </div></div>
@@ -322,16 +335,16 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.067–070 · 4冊 · <a href="https://play.google.com/store/books/series?id=5up9HQAAABCa9M" target="_blank" rel="noopener" style="color:#7d5a1e">シリーズを見る →</a></div>
       <p class="sd">教会シリーズは、上級コース(リーダー訓練)に属します。四冊を通して、三位一体の神に根ざす教会、共同体としての教会、職制と政治と戒規をもつ組織としての教会、そして神の国の中での教会の位置を学び、地域教会で仕え導く人のための聖書的な土台を据えます。</p>
       <div class="books">
-        <div class="book" id="v067"><div class="v" style="color:#7d5a1e">VOL.067</div><h4>『三位一体と教会』</h4>
+        <div class="book" id="v067"><img class="bc" src="../../../covers/ja/067.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.067</div><h4>『三位一体と教会』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――教会の根を探して</li><li>1. 見えない教会と見える教会</li><li>2. 父なる神が選ばれた教会</li><li>3. 御子の血で買い取られた教会</li><li>4. 御霊が臨まれた教会</li><li>5. 世から召し出された神の民</li><li>6. 世に遣わされたキリストの証人</li><li>7. 神の民をキリストの弟子として訓練する共同体</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=x-88EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v068"><div class="v" style="color:#7d5a1e">VOL.068</div><h4>『共同体と教会』</h4>
+        <div class="book" id="v068"><img class="bc" src="../../../covers/ja/068.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.068</div><h4>『共同体と教会』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――有機体としての教会へ</li><li>1. キリストのからだである教会</li><li>2. 共同体の根――三位一体の神の交わり</li><li>3. 共同体を建てる道――霊の賜物</li><li>4. 共同体を守る道――対立の解決</li><li>5. 共同体を育てる道――小グループ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=a_M8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v069"><div class="v" style="color:#7d5a1e">VOL.069</div><h4>『組織と教会』</h4>
+        <div class="book" id="v069"><img class="bc" src="../../../covers/ja/069.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.069</div><h4>『組織と教会』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――からだに仕える秩序</li><li>1. 組織の根――秩序の神</li><li>2. 教会の職分</li><li>3. 教会の政治</li><li>4. 教会の訓練(戒規)</li><li>5. 教会の意思決定</li><li>6. 教会の独立性</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3PM8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v070"><div class="v" style="color:#7d5a1e">VOL.070</div><h4>『神の国と教会』</h4>
+        <div class="book" id="v070"><img class="bc" src="../../../covers/ja/070.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.070</div><h4>『神の国と教会』</h4>
         <details><summary>目次を見る</summary><ol><li>序論――神の国に向かう教会</li><li>1. 神の国――すでに、しかしまだ</li><li>2. 神の国のモデルハウスと前線基地</li><li>3. 神の国の質的な実現</li><li>4. 神の国の量的な拡大</li><li>5. ルカによる福音書と使徒行伝に見る、実現し広がる神の国</li><li>結論――教会シリーズを締めくくって</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=JvQ8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
       </div></div>
@@ -339,19 +352,19 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.071–075 · 5冊 · <a href="https://play.google.com/store/books/series?id=5-p9HQAAABCb9M" target="_blank" rel="noopener" style="color:#7d5a1e">シリーズを見る →</a></div>
       <p class="sd">帰納的聖書研究シリーズは、上級コース(リーダー訓練)に属します。五冊を通して、観察、解釈、黙想、従順を学びます。各巻にあるピリピ人への手紙の実例によって、リーダーが自分で聖書を学び、ほかの人をみことばへと導けるように整えます。</p>
       <div class="books">
-        <div class="book" id="v071"><div class="v" style="color:#7d5a1e">VOL.071</div><h4>『帰納的聖書研究入門』</h4>
+        <div class="book" id="v071"><img class="bc" src="../../../covers/ja/071.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.071</div><h4>『帰納的聖書研究入門』</h4>
         <details><summary>目次を見る</summary><ol><li>1. なぜ聖書を学ぶべきなのか</li><li>2. 帰納的聖書研究はなぜ必要になったのか</li><li>3. 帰納的聖書研究とは何か</li><li>4. 帰納的聖書研究の限界と危険</li><li>5. 聖書全体のメッセージ――創造、堕落、贖い、神の国</li><li>6. 教理の中での帰納的聖書研究</li><li>7. 聖書はどのような書物か</li><li>8. 森を見る方法――書物全体の概観</li><li>9. 帰納的聖書研究の三つの段階</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=ePQ8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v072"><div class="v" style="color:#7d5a1e">VOL.072</div><h4>『観察』</h4>
+        <div class="book" id="v072"><img class="bc" src="../../../covers/ja/072.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.072</div><h4>『観察』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 観察とは何か</li><li>2. 文脈を観察する</li><li>3. 段落と構造を観察する</li><li>4. 言葉を観察する</li><li>5. 関係を観察する</li><li>6. ジャンルに応じて観察する</li><li>7. 観察を記録する</li><li>8. AIの助けを借りて観察する</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=NPU8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v073"><div class="v" style="color:#7d5a1e">VOL.073</div><h4>『解釈』</h4>
+        <div class="book" id="v073"><img class="bc" src="../../../covers/ja/073.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.073</div><h4>『解釈』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 解釈とは何か</li><li>2. 観察から解釈の問いへ</li><li>3. 文法的・文学的解釈(1)――文脈とジャンル</li><li>4. 文法的・文学的解釈(2)――言葉と文</li><li>5. 歴史的・文化的解釈</li><li>6. 神学的・教理的解釈(1)――聖書全体のメッセージの中で</li><li>7. 神学的・教理的解釈(2)――聖書によって、教理の中で</li><li>8. 解釈の道具とよくある誤り</li><li>9. 当時その場所から、今ここへ</li><li>10. AIの助けを借りて解釈する</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=8PU8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v074"><div class="v" style="color:#7d5a1e">VOL.074</div><h4>『黙想』</h4>
+        <div class="book" id="v074"><img class="bc" src="../../../covers/ja/074.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.074</div><h4>『黙想』</h4>
         <details><summary>目次を見る</summary><ol><li>1. なぜ「適用」ではなく「黙想と従順」なのか</li><li>2. 黙想とは何か</li><li>3. 省察――みことばの前で自分を見る</li><li>4. 神の声を聞く</li><li>5. 黙想の実践――デボーションと分かち合い</li><li>6. AIの助けを借りた黙想</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=bPY8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v075"><div class="v" style="color:#7d5a1e">VOL.075</div><h4>『従順』</h4>
+        <div class="book" id="v075"><img class="bc" src="../../../covers/ja/075.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.075</div><h4>『従順』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 黙想から従順へ</li><li>2. 従順とは何か</li><li>3. 約束の前での従順</li><li>4. 命令の前での従順</li><li>5. 警告の前での従順</li><li>6. 冒険の従順と、受容の従順</li><li>7. 従順を助ける恵み</li><li>8. 従順の実践――自由の中で、共同体の中で</li><li>9. AIの助けを借りた従順</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=APc8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
       </div></div>
@@ -359,16 +372,16 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="meta">VOL.076–079 · 4冊 · <a href="https://play.google.com/store/books/series?id=6ep9HQAAABCV9M" target="_blank" rel="noopener" style="color:#7d5a1e">シリーズを見る →</a></div>
       <p class="sd">小グループシリーズは、上級コース(リーダー訓練)を締めくくります。四冊を通して、小グループという環境の聖書的な根拠、リーダーの心と役割、グループのコミュニケーションの技術、そしてグループの成長や葛藤などの力学を学び、小グループのリーダーを整えます。</p>
       <div class="books">
-        <div class="book" id="v076"><div class="v" style="color:#7d5a1e">VOL.076</div><h4>『小グループの環境』</h4>
+        <div class="book" id="v076"><img class="bc" src="../../../covers/ja/076.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.076</div><h4>『小グループの環境』</h4>
         <details><summary>目次を見る</summary><ol><li>1. なぜ小グループで聖書を学ぶのか</li><li>2. 三位一体の神――交わりの原型</li><li>3. イエス様と十二弟子</li><li>4. エルサレム教会と家の教会</li><li>5. 小グループから成る教会</li><li>6. なぜ今日の教会に小グループが必要なのか</li><li>7. 神は小グループの中で人をどのように変えられるのか(1)</li><li>8. 神は小グループの中で人をどのように変えられるのか(2)</li><li>9. 健やかな小グループの環境を作る</li><li>10. 小グループから成る教会の構造</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=fvc8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v077"><div class="v" style="color:#7d5a1e">VOL.077</div><h4>『小グループのリーダー』</h4>
+        <div class="book" id="v077"><img class="bc" src="../../../covers/ja/077.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.077</div><h4>『小グループのリーダー』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 小グループを建てる人</li><li>2. 教会の霊的な秩序の中に立つリーダー</li><li>3. 親のようなリーダーシップ</li><li>4. コーチのようなリーダーシップ</li><li>5. 二つの導き方</li><li>6. リーダーが正すべき七つの弱点</li><li>7. 訓練を受けるリーダーの姿勢</li><li>8. 教会はリーダーをどのように育て、守るのか</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=_fg8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v078"><div class="v" style="color:#7d5a1e">VOL.078</div><h4>『小グループのコミュニケーション』</h4>
+        <div class="book" id="v078"><img class="bc" src="../../../covers/ja/078.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.078</div><h4>『小グループのコミュニケーション』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 言葉で仕える小グループ</li><li>2. 小グループの二つの言語――言語と非言語</li><li>3. 問いの技術(1)――よい問いのしるし</li><li>4. 問いの技術(2)――計画された問い</li><li>5. 問いの技術(3)――その場での問い</li><li>6. 応答の技術(1)――傾聴の応答</li><li>7. 応答の技術(2)――言葉による応答</li><li>8. 応答の技術(3)――難しい瞬間の応答</li><li>9. 焦点化の技術(1)――全体の地図と焦点</li><li>10. 焦点化の技術(2)――焦点を保つ言葉</li><li>11. 一回の集まりを準備する</li><li>12. 人を建て上げる言葉</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=lPk8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
-        <div class="book" id="v079"><div class="v" style="color:#7d5a1e">VOL.079</div><h4>『小グループのダイナミクス』</h4>
+        <div class="book" id="v079"><img class="bc" src="../../../covers/ja/079.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.079</div><h4>『小グループのダイナミクス』</h4>
         <details><summary>目次を見る</summary><ol><li>1. 生きている小グループ</li><li>2. 小グループの発達段階</li><li>3. 段階ごとにリーダーがすること</li><li>4. 対立と危機</li><li>5. より多くのケアを必要とするメンバー</li><li>6. 集まりを難しくする行動</li><li>7. 去っていくメンバー</li><li>8. 小グループの締めくくりとリーダーのケア</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=4fk8EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play ブックス →</a></div>
       </div></div></div>

@@ -67,7 +67,9 @@ for (const P of LANGS) {
 <meta property="og:locale" content="${P.locale}">
 <meta name="twitter:card" content="summary_large_image">
 ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}/${Q.prefix}${path}">`).join('\n')}
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${P.fonts}" rel="stylesheet">
@@ -81,7 +83,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
   const nav = (x) => `
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="${x.L}"><span class="lf">${P.ui.brand}</span><span class="ls">${P.ui.brandShort || P.ui.brand}</span></a>
-  <span class="links"><a class="q" href="${x.L}why/">${P.parts[0].q}</a><a class="q" href="${x.L}what/">${P.parts[1].q}</a><a class="q" href="${x.L}how/">${P.parts[2].q}</a><a href="${x.L}vol000/">${P.ui.navBook}</a><a href="${x.L}about/">${P.ui.navAbout}</a>${P.ui.navSupport ? `<a href="${x.L}about/support/">${P.ui.navSupport}</a>` : ''}</span>
+  <span class="links"><a class="q" href="${x.L}why/">${P.parts[0].q}</a><a class="q" href="${x.L}what/">${P.parts[1].q}</a><a class="q" href="${x.L}how/">${P.parts[2].q}</a><a class="bk" href="${x.L}books/">${P.booksUi.nav}</a><a href="${x.L}vol000/">${P.ui.navBook}</a><a href="${x.L}about/">${P.ui.navAbout}</a>${P.ui.navSupport ? `<a href="${x.L}about/support/">${P.ui.navSupport}</a>` : ''}</span>
   ${langs(x)}
 </nav></div></header>`;
 
@@ -138,7 +140,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
 <main class="intro">
   ${langs(x)}
   <div class="wrap">
-    <div class="who">${P.ui.who}</div>
+    <div class="who"><a href="${x.L}about/author/">${P.ui.whoName}</a> · <a href="${x.L}about/author/#publisher">${P.ui.whoPub}</a></div>
     <div class="in">
       <div class="cover"><img src="${x.R}${P.cover}" alt="${esc(P.title0)}" width="640" height="${P.coverH}"><div class="badge"><b>${P.ui.free}</b><small>FREE</small></div></div>
       <div>
@@ -148,6 +150,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
         <div class="qs">
           ${P.parts.slice(0, 3).map((p) => `<a href="${x.L}${p.id}/"><b>${p.q}</b><span>${p.qt}</span><i>→</i></a>`).join('\n          ')}
         </div>
+        <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL)}</span><i>→</i></a>
         <div class="mini"><a href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a><a href="${x.L}vol000/">${P.ui.bookIntro}</a><a href="${x.L}about/">${P.ui.aboutLink}</a></div>
       </div>
     </div>
@@ -207,19 +210,21 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
   }
 
   // ---------- 과정 페이지 ----------
-  function coursePage(c, i) {
-    const x = ctx(`roadmap/${c.id}/`);
-    const T = P.course[c.id];
-    const parts = c.parts.map((p, pi) => {
-      const series = p.series.map((s) => `
+  const seriesHtml = (c, list, x) => list.map((s) => `
       <div class="series"><h3 style="color:${c.color}">${esc(s.name)}</h3>
       <div class="meta">${s.tag ? esc(s.tag) + ' · ' : ''}VOL.${s.from}–${s.to} · ${P.countBooks(s.books.length)}${seriesUrl(P.code, s) ? ` · <a href="${seriesUrl(P.code, s)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.seriesAll} →</a>` : ''}</div>
       ${s.d ? `<p class="sd">${esc(s.d)}</p>` : ''}
       <div class="books">${s.books.map((b) => `
-        <div class="book" id="v${b.v}"><div class="v" style="color:${c.color}">VOL.${b.v}</div><h4>${P.bookTitle(esc(b.t))}</h4>${b.d ? `<p>${esc(b.d)}</p>` : ''}
+        <div class="book" id="v${b.v}"><img class="bc" src="${x.R}covers/${P.code}/${b.v}.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:${c.color}">VOL.${b.v}</div><h4>${P.bookTitle(esc(b.t))}</h4>${b.d ? `<p>${esc(b.d)}</p>` : ''}
         ${b.toc && b.toc.length ? `<details><summary>${P.ui.tocShow}</summary><ol>${b.toc.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></details>` : ''}
         <a class="buy" href="${bookUrl(P.code, b, P)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.buy} →</a>${P.stores ? `<div class="stores">${P.stores.map((st) => `<a href="${st.url(b.t)}" target="_blank" rel="noopener">${st.name}</a>`).join('')}</div>` : ''}</div>`).join('')}
       </div></div>`).join('');
+
+  function coursePage(c, i) {
+    const x = ctx(`roadmap/${c.id}/`);
+    const T = P.course[c.id];
+    const parts = c.parts.map((p, pi) => {
+      const series = seriesHtml(c, p.series, x);
       const pn = T.partNames ? T.partNames[pi] : '';
       const pin = T.partIntros ? T.partIntros[pi] : '';
       return `<div class="part">${pn ? `<h2>${esc(pn)}</h2>` : ''}${pin ? `<div class="pintro">${esc(pin)}</div>` : ''}${series}</div>`;
@@ -248,6 +253,57 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
 ` + footer(x) + '\n</body></html>';
   }
 
+
+  // ---------- 교재 목록 (출간 도서) ----------
+  // 새가족 · 기초 · 중급(교리·핵심 본문·내면) · 고급, 여섯 묶음
+  const GROUPS = [];
+  D.courses.forEach((c) => {
+    if (c.id === 'intermediate') c.parts.forEach((p, pi) => GROUPS.push({ id: ['doctrine', 'passages', 'inner'][pi], c, parts: [p], pi }));
+    else GROUPS.push({ id: c.id, c, parts: c.parts });
+  });
+  const gCount = (g) => g.parts.reduce((n, p) => n + p.series.reduce((m, s) => m + s.books.length, 0), 0);
+  const gName = (g) => P.booksUi.groups[g.id];
+  const gLead = (g) => (g.pi !== undefined ? P.course.intermediate.partIntros[g.pi] : P.course[g.c.id].short);
+
+  function booksHub() {
+    const x = ctx('books/');
+    const cards = GROUPS.map((g, k) => `<a class="hubcard" href="${x.L}books/${g.id}/"><span class="n" style="color:${g.c.color}">${k + 1}</span><span class="tx"><b style="color:${g.c.color}">${esc(gName(g))}</b><span>${P.countBooks(gCount(g))} · ${g.parts.flatMap((p) => p.series).map((s) => esc(s.name)).join(' · ')}</span></span><i>→</i></a>`).join('');
+    return head(x, { title: `${P.booksUi.title} | ${P.siteName}`, desc: P.booksUi.lead(TOTAL), path: 'books/' }) + nav(x) + crumb(x, [[P.booksUi.title]]) + `
+<div class="parthead"><div class="wrap"><div class="q" style="font-size:clamp(34px,6vw,54px)">${P.booksUi.title}</div><h2>${P.booksUi.sub(TOTAL)}</h2><p>${P.booksUi.lead(TOTAL)}</p></div></div>
+<section class="blk"><div class="wrap"><div class="hub">${cards}</div>
+<p class="small" style="margin-top:18px">${P.booksUi.note(x)}</p>
+</div></section>` + footer(x) + '\n</body></html>';
+  }
+
+  function groupPage(g, k) {
+    const x = ctx(`books/${g.id}/`);
+    const c = g.c;
+    const parts = g.parts.map((p, pi) => {
+      const pn = g.pi === undefined && P.course[c.id].partNames ? P.course[c.id].partNames[pi] : '';
+      const pin = g.pi === undefined && P.course[c.id].partIntros ? P.course[c.id].partIntros[pi] : '';
+      return `<div class="part">${pn ? `<h2>${esc(pn)}</h2>` : ''}${pin ? `<div class="pintro">${esc(pin)}</div>` : ''}${seriesHtml(c, p.series, x)}</div>`;
+    }).join('');
+    const prev = GROUPS[k - 1], next = GROUPS[k + 1];
+    return head(x, { title: `${gName(g)} | ${P.booksUi.title}`, desc: `${gName(g)} — ${gLead(g)}`, path: `books/${g.id}/` }) + nav(x)
+      + crumb(x, [[P.booksUi.title, `${x.L}books/`], [esc(gName(g))]]) + `
+  <div class="chead" style="background:${c.color}"><div class="wrap">
+    <a class="crumb" href="${x.L}books/">← ${P.booksUi.all}</a>
+    <h1 style="margin-top:16px">${esc(gName(g))}</h1>
+    <p>${esc(gLead(g))}</p>
+    <p style="margin-top:10px;opacity:.85">${P.courseMeta(g.parts.flatMap((p) => p.series).length, gCount(g))}</p>
+  </div></div>
+<main class="wrap">
+  ${parts}
+  <div class="note" style="background:var(--navy);color:#fff;border:0">${P.booksUi.where(x, c.id, P.course[c.id].name)}</div>
+  <div class="pager">
+    ${prev ? `<a href="../${prev.id}/">← ${esc(gName(prev))}</a>` : `<a href="${x.L}books/">← ${P.booksUi.all}</a>`}
+    ${next ? `<a href="../${next.id}/">${esc(gName(next))} →</a>` : `<a href="${x.L}books/">${P.booksUi.all} →</a>`}
+  </div>
+</main>
+<div style="height:40px"></div>
+` + footer(x) + '\n</body></html>';
+  }
+
   function write(path, html) {
     // path: 언어 뿌리 기준 'what/blueprint/' 꼴 → 파일 이름으로
     const full = P.prefix + path;
@@ -266,7 +322,22 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
   ORDER.forEach(({ p, l }, k) => write(`${p.id}/${l.slug}/`, leafPage(k)));
   write('vol000/', vol000Page());
   D.courses.forEach((c, i) => write(`roadmap/${c.id}/`, coursePage(c, i)));
+  write('books/', booksHub());
+  GROUPS.forEach((g, k) => write(`books/${g.id}/`, groupPage(g, k)));
   // 예전 주소(/vol080/)로 들어오는 사람을 새 주소로 보냄 (한국어만)
   if (P.code === 'ko') write('vol080/', `<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=../vol000/"><link rel="canonical" href="${SITE}/vol000/"><title>이동합니다</title></head><body><a href="../vol000/">『페이스빌더 양육 시스템 소개』 책 소개로 이동</a></body></html>`);
-  console.log(`[${P.code}] ${2 + P.parts.length + ORDER.length + D.courses.length} pages`);
+  console.log(`[${P.code}] ${2 + P.parts.length + ORDER.length + D.courses.length + 1 + GROUPS.length} pages`);
+}
+
+// ---------- 검색엔진용: sitemap.xml, robots.txt (public 폴더에 씀) ----------
+if (!PREVIEW && OUT === 'src/pages') {
+  const urls = [];
+  for (const P of LANGS) {
+    const D = JSON.parse(readFileSync(join(HERE, 'site-data', `${P.code}.json`), 'utf8'));
+    const paths = ['', ...P.parts.map((p) => `${p.id}/`), ...P.parts.flatMap((p) => p.leaves.map((l) => `${p.id}/${l.slug}/`)), 'vol000/', ...D.courses.map((c) => `roadmap/${c.id}/`), 'books/', 'books/newcomer/', 'books/basic/', 'books/doctrine/', 'books/passages/', 'books/inner/', 'books/advanced/'];
+    paths.forEach((pth) => urls.push(`  <url><loc>${SITE}/${P.prefix}${pth}</loc>${LANGS.map((Q) => `<xhtml:link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}/${Q.prefix}${pth}"/>`).join('')}</url>`));
+  }
+  writeFileSync('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
+  writeFileSync('public/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  console.log(`sitemap.xml: ${urls.length} pages`);
 }

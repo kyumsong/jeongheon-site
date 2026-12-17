@@ -17,7 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/roadmap/advanced/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/roadmap/advanced/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/roadmap/advanced/">
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
@@ -255,7 +257,7 @@ footer a{color:#fff}
  .where{grid-template-columns:1fr 1fr}
  .toc{columns:1}
 }
-@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
+@media (max-width:640px){body{font-size:16px}header.top nav .links a:not(.q):not(.bk){display:none}header.top nav a{margin-left:12px}section.blk{padding:50px 0}.hero h1 br{display:none}}
 
 /* 언어 전환 */
 .langs{display:inline-flex;gap:2px;margin-left:18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px}
@@ -272,12 +274,23 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 @media (max-width:640px){header.top .lf{display:none}header.top .ls{display:inline}header.top .brand{font-size:14px;white-space:nowrap}header.top nav a{margin-left:10px}header.top nav .langs a{padding:2px 6px}}
 
 .book .stores{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:13px}.book .stores a{color:var(--mute);text-decoration:none;border-bottom:1px dotted #bbb}.book .stores a:hover{color:var(--navy)}
+
+.booksbtn{display:grid;grid-template-columns:1fr 24px;align-items:center;gap:2px 12px;max-width:560px;margin-top:14px;padding:16px 22px;border-radius:14px;background:var(--gold);color:var(--navy-d);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.booksbtn b{font-family:var(--serif);font-size:20px}.booksbtn span{grid-column:1;font-size:14px;opacity:.85}.booksbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:22px}
+.booksbtn:hover{filter:brightness(1.06)}
+
+.intro .who a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(217,207,185,.45);padding-bottom:1px}.intro .who a:hover{color:#fff;border-bottom-color:#fff}
+
+.book .bc{float:left;width:64px;height:auto;margin:2px 14px 8px 0;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.book details,.book .buy,.book .stores{clear:both}
+@media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
+@media (max-width:400px){header.top .brand{display:none}}
 body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero h1{letter-spacing:-.01em}.badge small{display:none}header.top nav{font-size:14.5px}header.top nav a{margin-left:14px}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../../en/"><span class="lf">Pastor JeongHeon Song</span><span class="ls">Pastor Song</span></a>
-  <span class="links"><a class="q" href="../../../en/why/">Why</a><a class="q" href="../../../en/what/">What</a><a class="q" href="../../../en/how/">How</a><a href="../../../en/vol000/">The Book</a><a href="../../../en/about/">About</a><a href="../../../en/about/support/">Support</a></span>
+  <span class="links"><a class="q" href="../../../en/why/">Why</a><a class="q" href="../../../en/what/">What</a><a class="q" href="../../../en/how/">How</a><a class="bk" href="../../../en/books/">Books</a><a href="../../../en/vol000/">The Book</a><a href="../../../en/about/">About</a><a href="../../../en/about/support/">Support</a></span>
   <span class="langs"><a href="../../../roadmap/advanced/" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../../en/roadmap/advanced/" class="on" aria-current="true" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../../ja/roadmap/advanced/" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../../en/">Home</a> <i>›</i> <a href="../../../en/what/">What</a> <i>›</i> <a href="../../../en/what/roadmap/">Faith Builder Discipleship Roadmap</a> <i>›</i> <span>Advanced Course</span></div></div>
   <div class="chead" style="background:#7d5a1e"><div class="wrap">
@@ -293,28 +306,28 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.059–066 · 8 books · <a href="https://play.google.com/store/books/series?id=vel9HQAAABDB9M" target="_blank" rel="noopener" style="color:#7d5a1e">See the series →</a></div>
       <p class="sd">The Romans 8 Series is the first series of the Advanced Course (Leadership Training), because for leaders who build up others, who they are comes before what they do. Its eight books read Romans 8 paragraph by paragraph within the whole letter: people in Christ Jesus, people who follow the Spirit, and children of God.</p>
       <div class="books">
-        <div class="book" id="v059"><div class="v" style="color:#7d5a1e">VOL.059</div><h4>An Introduction to Romans 8</h4>
+        <div class="book" id="v059"><img class="bc" src="../../../covers/en/059.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.059</div><h4>An Introduction to Romans 8</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Why Romans 8?</li><li>1. The Church in Rome and Paul’s Letter (Rom 1:1–15)</li><li>2. The Theme and Map of the Letter (Rom 1:16–17)</li><li>3. All People Under God’s Anger (Rom 1:18–3:20)</li><li>4. Made Right with God by Faith (Rom 3:21–4:25)</li><li>5. The Grace of Those Made Right with God (Rom 5)</li><li>6. People United with Christ (Rom 6)</li><li>7. The Law and the Struggle Within Believers (Rom 7)</li><li>8. “Law” in Paul</li><li>9. The Place of Romans 8</li><li>Conclusion: So Now (Rom 8:1–2)</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=4d07EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v060"><div class="v" style="color:#7d5a1e">VOL.060</div><h4>From Condemnation to Freedom</h4>
+        <div class="book" id="v060"><img class="bc" src="../../../covers/en/060.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.060</div><h4>From Condemnation to Freedom</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where This Paragraph Stands (Rom 8:1–4)</li><li>1. So Now (Rom 8:1)</li><li>2. There Is No Condemnation (Rom 8:1)</li><li>3. Those Who Are in Christ Jesus (Rom 8:1)</li><li>4. He Condemned Sin in the Flesh (Rom 8:3)</li><li>5. The Law of the Spirit of Life (Rom 8:2)</li><li>6. That the Requirement of the Law Might Be Fulfilled (Rom 8:4)</li><li>Conclusion: From Condemnation to Freedom</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=_907EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v061"><div class="v" style="color:#7d5a1e">VOL.061</div><h4>The Flesh and the Spirit</h4>
+        <div class="book" id="v061"><img class="bc" src="../../../covers/en/061.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.061</div><h4>The Flesh and the Spirit</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where This Paragraph Stands (Rom 8:5–13)</li><li>1. Those Who Follow the Flesh and Those Who Follow the Spirit (Rom 8:5)</li><li>2. The Mind of the Flesh and the Mind of the Spirit (Rom 8:6)</li><li>3. The Mind Hostile to God (Rom 8:7–8)</li><li>4. The Spirit Who Lives in You (Rom 8:9–10)</li><li>5. He Will Give Life to Your Mortal Bodies (Rom 8:11)</li><li>6. We Are Debtors (Rom 8:12)</li><li>7. Putting to Death the Deeds of the Body by the Spirit (Rom 8:13)</li><li>Conclusion: From the Flesh to the Spirit</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Qd47EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v062"><div class="v" style="color:#7d5a1e">VOL.062</div><h4>Not Slaves but Children</h4>
+        <div class="book" id="v062"><img class="bc" src="../../../covers/en/062.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.062</div><h4>Not Slaves but Children</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where Does This Paragraph Stand? (Rom 8:14–17)</li><li>1. Those Who Are Led by the Spirit of God (Rom 8:14)</li><li>2. The Spirit of Slavery and the Spirit of Adoption (Rom 8:15)</li><li>3. We Cry Out, “Abba, Father” (Rom 8:15)</li><li>4. The Spirit Himself Testifies (Rom 8:16)</li><li>5. Heirs of God (Rom 8:17)</li><li>6. We Must Also Share His Suffering (Rom 8:17)</li><li>Conclusion: From Slaves to Children</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=jt47EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v063"><div class="v" style="color:#7d5a1e">VOL.063</div><h4>Suffering and Glory</h4>
+        <div class="book" id="v063"><img class="bc" src="../../../covers/en/063.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.063</div><h4>Suffering and Glory</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where Does This Paragraph Stand? (Rom 8:18–25)</li><li>1. I Consider (Rom 8:18)</li><li>2. What Creation Eagerly Awaits (Rom 8:19)</li><li>3. Creation Subjected to Futility (Rom 8:20–21)</li><li>4. Groaning Together in the Pains of Childbirth (Rom 8:22)</li><li>5. We Who Have the Firstfruits of the Spirit (Rom 8:23)</li><li>6. Saved in Hope (Rom 8:24–25)</li><li>Conclusion: From Suffering to Glory</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=0t47EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v064"><div class="v" style="color:#7d5a1e">VOL.064</div><h4>Groaning and Assurance</h4>
+        <div class="book" id="v064"><img class="bc" src="../../../covers/en/064.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.064</div><h4>Groaning and Assurance</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where Does This Paragraph Stand? (Rom 8:26–30)</li><li>1. The Spirit Helps Us in Our Weakness (Rom 8:26)</li><li>2. The Spirit Intercedes with Groanings That Cannot Be Expressed in Words (Rom 8:26–27)</li><li>3. God Causes Everything to Work Together for Good (Rom 8:28)</li><li>4. Those Who Love God and Are Called (Rom 8:28)</li><li>5. To Become Like His Son (Rom 8:29)</li><li>6. The Golden Chain of Salvation (Rom 8:30)</li><li>Conclusion: From Groaning to Assurance</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Bd87EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v065"><div class="v" style="color:#7d5a1e">VOL.065</div><h4>Love and Victory</h4>
+        <div class="book" id="v065"><img class="bc" src="../../../covers/en/065.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.065</div><h4>Love and Victory</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where Does This Paragraph Stand? (Rom 8:31–39)</li><li>1. What Shall We Say About These Things? (Rom 8:31)</li><li>2. If God Is for Us (Rom 8:31)</li><li>3. Everything Together with His Son (Rom 8:32)</li><li>4. Who Dares Accuse? Who Will Condemn? (Rom 8:33–34)</li><li>5. Can Anything Ever Separate Us from Christ’s Love? (Rom 8:35–36)</li><li>6. Overwhelming Victory (Rom 8:37)</li><li>7. I Am Convinced (Rom 8:38–39)</li><li>Conclusion: Romans 8 Revisited</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Kt87EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v066"><div class="v" style="color:#7d5a1e">VOL.066</div><h4>The Nation and the Kingdom of God</h4>
+        <div class="book" id="v066"><img class="bc" src="../../../covers/en/066.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.066</div><h4>The Nation and the Kingdom of God</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Where Does This Section Stand? (Rom 9:1–5)</li><li>1. The Word of God Has Not Failed (Rom 9:6–29)</li><li>2. The Righteousness of Faith and the Good News (Rom 9:30–10:21)</li><li>3. The Remnant and the Olive Tree (Rom 11:1–24)</li><li>4. The Mystery: All Israel Will Be Saved (Rom 11:25–32)</li><li>5. Oh, How Great Is the Wisdom of God! (Rom 11:33–36)</li><li>6. The kingdom of God in Which We Praise Together (Rom 12–15)</li><li>Conclusion: From People of the Spirit to People of the Kingdom</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=qN87EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
       </div></div>
@@ -322,16 +335,16 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.067–070 · 4 books · <a href="https://play.google.com/store/books/series?id=v-l9HQAAABDD9M" target="_blank" rel="noopener" style="color:#7d5a1e">See the series →</a></div>
       <p class="sd">The Church Series belongs to the Advanced Course (Leadership Training). Its four books lay a biblical foundation for understanding the church: its roots in the triune God, its life as a community, its offices, government, and discipline, and its place in the kingdom of God.</p>
       <div class="books">
-        <div class="book" id="v067"><div class="v" style="color:#7d5a1e">VOL.067</div><h4>The Trinity and the Church</h4>
+        <div class="book" id="v067"><img class="bc" src="../../../covers/en/067.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.067</div><h4>The Trinity and the Church</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Searching for the Roots of the Church</li><li>1. The Invisible Church and the Visible Church</li><li>2. The Church Chosen by God the Father</li><li>3. The Church Bought with the Blood of the Son</li><li>4. The Church upon Which the Spirit Came</li><li>5. God’s People Called Out of the World</li><li>6. Christ’s Witnesses Sent into the World</li><li>7. A Community That Trains God’s People as Disciples of Christ</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3t87EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v068"><div class="v" style="color:#7d5a1e">VOL.068</div><h4>Community and the Church</h4>
+        <div class="book" id="v068"><img class="bc" src="../../../covers/en/068.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.068</div><h4>Community and the Church</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Toward the Church as an Organism</li><li>1. The Church as the Body of Christ</li><li>2. The Root of Community: The Fellowship of the Triune God</li><li>3. The Way to Build Community: Spiritual Gifts</li><li>4. The Way to Guard Community: Resolving Conflict</li><li>5. The Way to Grow Community: Small Groups</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=JuA7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v069"><div class="v" style="color:#7d5a1e">VOL.069</div><h4>Organization and the Church</h4>
+        <div class="book" id="v069"><img class="bc" src="../../../covers/en/069.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.069</div><h4>Organization and the Church</h4>
         <details><summary>Contents</summary><ol><li>Introduction: Order That Serves the Body</li><li>1. The Root of Organization: The God of Order</li><li>2. The Offices of the Church</li><li>3. The Government of the Church</li><li>4. The Discipline of the Church</li><li>5. Decision-Making in the Church</li><li>6. The Independence of the Church</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=POA7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v070"><div class="v" style="color:#7d5a1e">VOL.070</div><h4>The Kingdom of God and the Church</h4>
+        <div class="book" id="v070"><img class="bc" src="../../../covers/en/070.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.070</div><h4>The Kingdom of God and the Church</h4>
         <details><summary>Contents</summary><ol><li>Introduction: The Church on Its Way to the kingdom of God</li><li>1. The kingdom of God: Already and Not Yet</li><li>2. The Model Home and Strategic Outpost of the kingdom of God</li><li>3. The Qualitative Realization of the kingdom of God</li><li>4. The Quantitative Extension of the kingdom of God</li><li>5. The Kingdom Realized and Extended in Luke and Acts</li><li>Conclusion: Closing the Church Series</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=gOA7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
       </div></div>
@@ -339,19 +352,19 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.071–075 · 5 books · <a href="https://play.google.com/store/books/series?id=wOl9HQAAABC89M" target="_blank" rel="noopener" style="color:#7d5a1e">See the series →</a></div>
       <p class="sd">The Inductive Bible Study Series belongs to the Advanced Course (Leadership Training). Its five books teach observation, interpretation, meditation, and obedience, with worked examples from Philippians, so that leaders can study the Bible for themselves and lead others in the Word.</p>
       <div class="books">
-        <div class="book" id="v071"><div class="v" style="color:#7d5a1e">VOL.071</div><h4>An Introduction to Inductive Bible Study</h4>
+        <div class="book" id="v071"><img class="bc" src="../../../covers/en/071.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.071</div><h4>An Introduction to Inductive Bible Study</h4>
         <details><summary>Contents</summary><ol><li>1. Why Should We Study the Bible?</li><li>2. Why Inductive Bible Study Became Necessary</li><li>3. What Is Inductive Bible Study?</li><li>4. The Limits and Dangers of Inductive Bible Study</li><li>5. The Message of the Whole Bible: Creation, Fall, Redemption, and the kingdom of God</li><li>6. Inductive Bible Study Within Doctrine</li><li>7. What Kind of Book Is the Bible?</li><li>8. How to See the Forest: Surveying a Whole Book</li><li>9. The Three Steps of Inductive Bible Study</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=nOA7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v072"><div class="v" style="color:#7d5a1e">VOL.072</div><h4>Observation</h4>
+        <div class="book" id="v072"><img class="bc" src="../../../covers/en/072.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.072</div><h4>Observation</h4>
         <details><summary>Contents</summary><ol><li>1. What Is Observation?</li><li>2. Observe the Context</li><li>3. Observe Paragraphs and Structure</li><li>4. Observe the Words</li><li>5. Observe the Relationships</li><li>6. Observe According to Genre</li><li>7. Record Your Observations</li><li>8. Observing with the Help of AI</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=suA7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v073"><div class="v" style="color:#7d5a1e">VOL.073</div><h4>Interpretation</h4>
+        <div class="book" id="v073"><img class="bc" src="../../../covers/en/073.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.073</div><h4>Interpretation</h4>
         <details><summary>Contents</summary><ol><li>1. What Is Interpretation?</li><li>2. From Observation to Interpretation Questions</li><li>3. Grammatical-Literary Interpretation (1): Context and Genre</li><li>4. Grammatical-Literary Interpretation (2): Words and Sentences</li><li>5. Historical-Cultural Interpretation</li><li>6. Theological-Doctrinal Interpretation (1): Within the Message of the Whole Bible</li><li>7. Theological-Doctrinal Interpretation (2): Scripture by Scripture, Within Doctrine</li><li>8. Tools and Common Errors of Interpretation</li><li>9. From Then and There to Here and Now</li><li>10. Interpreting with the Help of AI</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=QOE7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v074"><div class="v" style="color:#7d5a1e">VOL.074</div><h4>Meditation</h4>
+        <div class="book" id="v074"><img class="bc" src="../../../covers/en/074.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.074</div><h4>Meditation</h4>
         <details><summary>Contents</summary><ol><li>1. Why Meditation and Obedience, Not Application?</li><li>2. What Is Meditation?</li><li>3. Reflection: Seeing Myself Before the Word</li><li>4. Hearing God’s Voice</li><li>5. Practicing Meditation: The Quiet Time and Sharing</li><li>6. Meditation with the Help of AI</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3-E7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v075"><div class="v" style="color:#7d5a1e">VOL.075</div><h4>Obedience</h4>
+        <div class="book" id="v075"><img class="bc" src="../../../covers/en/075.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.075</div><h4>Obedience</h4>
         <details><summary>Contents</summary><ol><li>1. From Meditation to Obedience</li><li>2. What Is Obedience?</li><li>3. Obedience Before the Promises</li><li>4. Obedience Before the Commands</li><li>5. Obedience Before the Warnings</li><li>6. Venturing Obedience and Accepting Obedience</li><li>7. The Grace That Helps Us Obey</li><li>8. Practicing Obedience: In Freedom and in Community</li><li>9. Obedience with the Help of AI</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=UOI7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
       </div></div>
@@ -359,16 +372,16 @@ body{word-break:normal;overflow-wrap:break-word;line-height:1.7}.intro h1,.hero 
       <div class="meta">VOL.076–079 · 4 books · <a href="https://play.google.com/store/books/series?id=wel9HQAAABC99M" target="_blank" rel="noopener" style="color:#7d5a1e">See the series →</a></div>
       <p class="sd">The Small Group Series completes the Advanced Course (Leadership Training). Its four books equip small group leaders: the biblical basis of the small group environment, the heart and role of the leader, the skills of group communication, and the dynamics, conflicts, and challenges of group life.</p>
       <div class="books">
-        <div class="book" id="v076"><div class="v" style="color:#7d5a1e">VOL.076</div><h4>The Small Group Environment</h4>
+        <div class="book" id="v076"><img class="bc" src="../../../covers/en/076.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.076</div><h4>The Small Group Environment</h4>
         <details><summary>Contents</summary><ol><li>1. Why Small Group Bible Study?</li><li>2. The Triune God: The Original Pattern of Communion</li><li>3. Jesus and the Twelve</li><li>4. The Jerusalem Church and the House Churches</li><li>5. A Church of Small Groups</li><li>6. Why Today’s Church Needs Small Groups</li><li>7. How God Changes People in Small Groups (1)</li><li>8. How God Changes People in Small Groups (2)</li><li>9. Building a Healthy Small Group Environment</li><li>10. The Structure of a Church of Small Groups</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=3eI7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v077"><div class="v" style="color:#7d5a1e">VOL.077</div><h4>The Small Group Leader</h4>
+        <div class="book" id="v077"><img class="bc" src="../../../covers/en/077.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.077</div><h4>The Small Group Leader</h4>
         <details><summary>Contents</summary><ol><li>1. The Person Who Builds the Small Group</li><li>2. The Leader Within the Spiritual Order of the Church</li><li>3. Parent-Style Leadership</li><li>4. Coach-Style Leadership</li><li>5. Two Ways of Leading</li><li>6. Seven Weaknesses a Leader Must Correct</li><li>7. The Attitude of a Leader in Training</li><li>8. How the Church Raises Up and Protects Its Leaders</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=Z-M7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v078"><div class="v" style="color:#7d5a1e">VOL.078</div><h4>Small Group Communication</h4>
+        <div class="book" id="v078"><img class="bc" src="../../../covers/en/078.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.078</div><h4>Small Group Communication</h4>
         <details><summary>Contents</summary><ol><li>1. A Small Group That Serves with Words</li><li>2. The Two Languages of a Small Group: Verbal and Nonverbal</li><li>3. Questioning Skills (1): Marks of a Good Question</li><li>4. Questioning Skills (2): Planned Questions</li><li>5. Questioning Skills (3): In-the-Moment Questions</li><li>6. Responding Skills (1): Listening Responses</li><li>7. Responding Skills (2): Verbal Responses</li><li>8. Responding Skills (3): Responding in Difficult Moments</li><li>9. Focusing Skills (1): The Whole Map and the Focus</li><li>10. Focusing Skills (2): Words That Keep the Focus</li><li>11. Preparing for One Meeting</li><li>12. Words That Build Up</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=zOM7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
-        <div class="book" id="v079"><div class="v" style="color:#7d5a1e">VOL.079</div><h4>Small Group Dynamics</h4>
+        <div class="book" id="v079"><img class="bc" src="../../../covers/en/079.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:#7d5a1e">VOL.079</div><h4>Small Group Dynamics</h4>
         <details><summary>Contents</summary><ol><li>1. The Living Small Group</li><li>2. The Stages of Small Group Development</li><li>3. What the Leader Does at Each Stage</li><li>4. Conflict and Crisis</li><li>5. Members Who Need More Care</li><li>6. Behaviors That Make Meetings Difficult</li><li>7. Members Who Leave</li><li>8. Closing a Small Group and Caring for the Leader</li></ol></details>
         <a class="buy" href="https://play.google.com/store/books/details?id=l-Q7EgAAQBAJ" target="_blank" rel="noopener" style="color:#7d5a1e">Google Play Books →</a></div>
       </div></div></div>
