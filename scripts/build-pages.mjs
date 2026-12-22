@@ -52,12 +52,17 @@ for (const P of LANGS) {
     return x;
   };
 
+  // 자동 언어 이동: 한국어 첫 화면(/)에 처음 들어온 사람만, 기기 언어가 영어·일본어·중국어·아랍어이면 그 언어판으로 보냅니다.
+  // 언어 띠에서 언어를 한 번 고르면 그 선택을 기억해 다시 옮기지 않습니다. 검색 로봇과 사이트 안에서 온 사람은 옮기지 않습니다.
+  const AUTO_LANG = `
+<script>(function(){try{if(localStorage.getItem('fbLang'))return;if(/bot|crawl|spider|slurp|google|yeti|naver|daum|bing|facebookexternalhit|kakaotalk-scrap/i.test(navigator.userAgent))return;if(document.referrer&&document.referrer.indexOf(location.hostname)>-1)return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),t='';if(l.indexOf('ko')===0)return;if(l.indexOf('en')===0)t='en/';else if(l.indexOf('ja')===0)t='ja/';else if(l.indexOf('ar')===0)t='ar/';else if(l.indexOf('zh')===0)t=/hant|tw|hk|mo/.test(l)?'zh-hant/':'zh-hans/';if(t)location.replace('/'+t);}catch(e){}})();</script>`;
+
   function head(x, { title, desc, path }) {
     return `<!DOCTYPE html>
 <html lang="${P.htmlLang}"${P.dir ? ` dir="${P.dir}"` : ''}>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">${P.code === 'ko' && path === '' ? AUTO_LANG : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta property="og:type" content="website">
@@ -82,7 +87,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
   }
 
   // 언어 띠: 모든 언어 이름이 늘 화면 맨 위에 보이도록 합니다(눌러야 펼쳐지는 방식이 아님).
-  const langs = (x) => `<div class="langbar" dir="ltr"><div class="wrap">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"${Q.dir ? ` dir="${Q.dir}"` : ''}>${Q.label}</a>`).join('')}</div></div>`;
+  const langs = (x) => `<div class="langbar" dir="ltr"><div class="wrap">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"${Q.dir ? ` dir="${Q.dir}"` : ''} onclick="try{localStorage.setItem('fbLang','${Q.code}')}catch(e){}">${Q.label}</a>`).join('')}</div></div>`;
 
   const nav = (x) => `${langs(x)}
 <header class="top"><div class="wrap"><nav>
