@@ -2,8 +2,8 @@
 //   → 한국어: src/pages/…   영어: src/pages/en/…   일본어: src/pages/ja/…
 //
 // 무엇을 어디서 고치나요?
-//   · 책 제목·목차·시리즈 이름 ......... scripts/site-data/{ko,en,ja}.json  (각 언어판 VOL.000 부록에서 옮김)
-//   · 화면 문장(왜·무엇을·어떻게 등) .... scripts/lang/{ko,en,ja}.mjs
+//   · 책 제목·목차·시리즈 이름 ......... scripts/site-data/{ko,en,ja,zh-hant,zh-hans,ar}.json  (각 언어판 VOL.000 부록에서 옮김)
+//   · 화면 문장(왜·무엇을·어떻게 등) .... scripts/lang/{ko,en,ja,zh-hant,zh-hans,ar}.mjs  (zh-hans 는 zh-hant 에서 자동 변환)
 //   · 디자인(색·글꼴 크기 등) ........... scripts/site.css
 //   · 새 언어 추가 ...................... lang/xx.mjs 와 site-data/xx.json 을 만들고 아래 LANGS 에 한 줄 추가
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
@@ -11,8 +11,11 @@ import { dirname, join } from 'node:path';
 import ko from './lang/ko.mjs';
 import en from './lang/en.mjs';
 import ja from './lang/ja.mjs';
+import zhHant from './lang/zh-hant.mjs';
+import zhHans from './lang/zh-hans.mjs';
+import ar from './lang/ar.mjs';
 
-const LANGS = [ko, en, ja];
+const LANGS = [ko, en, ja, zhHant, zhHans, ar];
 const HERE = dirname(new URL(import.meta.url).pathname);
 const CSS = readFileSync(join(HERE, 'site.css'), 'utf8');
 const OUT = process.argv[2] || 'src/pages';
@@ -51,7 +54,7 @@ for (const P of LANGS) {
 
   function head(x, { title, desc, path }) {
     return `<!DOCTYPE html>
-<html lang="${P.htmlLang}">
+<html lang="${P.htmlLang}"${P.dir ? ` dir="${P.dir}"` : ''}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -78,7 +81,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
 <body>`;
   }
 
-  const langs = (x) => `<span class="langs">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"><span class="lf">${Q.label}</span><span class="ls">${Q.code.toUpperCase()}</span></a>`).join('')}</span>`;
+  const langs = (x) => `<details class="langs"><summary><span class="lf">${P.label}</span><span class="ls">${P.short || P.code.toUpperCase()}</span> ▾</summary><div class="lmenu">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"${Q.dir ? ` dir="${Q.dir}"` : ''}>${Q.label}</a>`).join('')}</div></details>`;
 
   const nav = (x) => `
 <header class="top"><div class="wrap"><nav>
@@ -212,10 +215,10 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
   // ---------- 과정 페이지 ----------
   const seriesHtml = (c, list, x) => list.map((s) => `
       <div class="series"><h3 style="color:${c.color}">${esc(s.name)}</h3>
-      <div class="meta">${s.tag ? esc(s.tag) + ' · ' : ''}VOL.${s.from}–${s.to} · ${P.countBooks(s.books.length)}${seriesUrl(P.code, s) ? ` · <a href="${seriesUrl(P.code, s)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.seriesAll} →</a>` : ''}</div>
+      <div class="meta">${s.tag ? esc(s.tag) + ' · ' : ''}${P.volRange ? P.volRange(s.from, s.to) : `VOL.${s.from}–${s.to}`} · ${P.countBooks(s.books.length)}${seriesUrl(P.code, s) ? ` · <a href="${seriesUrl(P.code, s)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.seriesAll} →</a>` : ''}</div>
       ${s.d ? `<p class="sd">${esc(s.d)}</p>` : ''}
       <div class="books">${s.books.map((b) => `
-        <div class="book" id="v${b.v}"><img class="bc" src="${x.R}covers/${P.code}/${b.v}.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:${c.color}">VOL.${b.v}</div><h4>${P.bookTitle(esc(b.t))}</h4>${b.d ? `<p>${esc(b.d)}</p>` : ''}
+        <div class="book" id="v${b.v}"><img class="bc" src="${x.R}covers/${P.code}/${b.v}.jpg" alt="" width="200" height="320" loading="lazy" onerror="this.remove()"><div class="v" style="color:${c.color}">${P.vol ? P.vol(b.v) : `VOL.${b.v}`}</div><h4>${P.bookTitle(esc(b.t))}</h4>${b.d ? `<p>${esc(b.d)}</p>` : ''}
         ${b.toc && b.toc.length ? `<details><summary>${P.ui.tocShow}</summary><ol>${b.toc.map((t) => `<li>${esc(t)}</li>`).join('')}</ol></details>` : ''}
         <a class="buy" href="${bookUrl(P.code, b, P)}" target="_blank" rel="noopener" style="color:${c.color}">${P.ui.buy} →</a>${P.stores ? `<div class="stores">${P.stores.map((st) => `<a href="${st.url(b.t, b.v)}" target="_blank" rel="noopener">${st.name}</a>`).join('')}</div>` : ''}</div>`).join('')}
       </div></div>`).join('');
@@ -235,7 +238,7 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
       + crumb(x, [[P.parts[1].q, `${x.L}what/`], [P.ui.roadmap, `${x.L}what/roadmap/`], [T.name]]) + `
   <div class="chead" style="background:${c.color}"><div class="wrap">
     <a class="crumb" href="${x.L}what/roadmap/">← ${P.ui.roadmapAll}</a>
-    <div class="eyebrow" style="color:#f0dfb8;margin-top:18px">STAGE ${c.no} · ${esc(T.area)}</div>
+    <div class="eyebrow" style="color:#f0dfb8;margin-top:18px">${P.ui.stageLabel ? P.ui.stageLabel(c.no) : `STAGE ${c.no}`} · ${esc(T.area)}</div>
     <h1>${esc(T.name)}${T.sub ? ` <span style="font-size:.6em">(${esc(T.sub)})</span>` : ''}</h1>
     <p>${esc(T.lead)}</p>
     <p style="margin-top:10px;opacity:.85">${P.courseMeta(c.parts.flatMap((p) => p.series).length, c.count)}</p>
@@ -314,6 +317,8 @@ ${P.vol0Who(x)}` + footer(x) + '\n</body></html>';
     const f = join(OUT, rel);
     mkdirSync(dirname(f), { recursive: true });
     if (PREVIEW) html = html.replace(/href="((?:\.\.\/)*(?:[\w-]+\/)*)(#[\w-]+)?"/g, (m, a, h) => (a === '' && h) ? m : `href="${a}index.html${h || ''}"`);
+    // 아랍어: 화살표 방향을 뒤집고, 가운뎃점(·)은 아랍 숫자 0(٠)과 헷갈리므로 세로줄로 바꿉니다.
+    if (P.dir === 'rtl') html = html.replace(/[→←]/g, (m) => (m === '→' ? '←' : '→')).replace(/ ?· ?/g, ' | ');
     writeFileSync(f, html);
   }
 

@@ -17,6 +17,9 @@
 <link rel="alternate" hreflang="ko" href="https://www.faithbuilder.kr/what/blueprint/">
 <link rel="alternate" hreflang="en" href="https://www.faithbuilder.kr/en/what/blueprint/">
 <link rel="alternate" hreflang="ja" href="https://www.faithbuilder.kr/ja/what/blueprint/">
+<link rel="alternate" hreflang="zh-Hant" href="https://www.faithbuilder.kr/zh-hant/what/blueprint/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.faithbuilder.kr/zh-hans/what/blueprint/">
+<link rel="alternate" hreflang="ar" href="https://www.faithbuilder.kr/ar/what/blueprint/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -285,13 +288,34 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 .book details,.book .buy,.book .stores{clear:both}
 @media (max-width:640px){header.top nav .links a.bk{font-weight:600}header.top nav a{margin-left:9px}}
 @media (max-width:400px){header.top .brand{display:none}}
+
+/* 언어 선택: 펼침 목록 */
+details.langs{position:relative;display:inline-block;margin-left:16px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:0}
+details.langs summary{list-style:none;cursor:pointer;padding:3px 12px;font-size:13.5px;color:#fff;white-space:nowrap}
+details.langs summary::-webkit-details-marker{display:none}
+details.langs .lmenu{position:absolute;top:calc(100% + 6px);right:0;background:#fff;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.25);padding:6px;min-width:150px;z-index:50;display:flex;flex-direction:column}
+header.top nav details.langs .lmenu a,.intro details.langs .lmenu a{display:block;margin:0;padding:8px 12px;border-radius:8px;color:var(--navy);text-decoration:none;font-size:15px;opacity:1}
+details.langs .lmenu a:hover{background:var(--cream)}
+details.langs .lmenu a.on{background:var(--navy);color:#fff;font-weight:600}
+.intro details.langs{position:absolute;top:18px;left:auto;right:22px;margin:0}
+[dir=rtl] .intro details.langs{right:auto;left:22px}
+header.top .ls,.intro .ls{display:none}
+@media (max-width:640px){details.langs{margin-left:8px}header.top details.langs .lf{display:none}header.top details.langs .ls{display:inline}}
+/* 오른쪽에서 왼쪽으로 쓰는 언어(아랍어) */
+[dir=rtl] details.langs{margin-left:0;margin-right:16px}
+[dir=rtl] header.top nav a{margin-left:0;margin-right:18px}
+[dir=rtl] .book .bc{float:right;margin:2px 0 8px 14px}
+[dir=rtl] .crumbbar i{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] ol.steps,[dir=rtl] ul.tl,[dir=rtl] ol{padding-right:22px;padding-left:0}
+[dir=rtl] details.langs .lmenu{right:auto;left:0}
+header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{background:var(--navy);color:#fff;font-weight:600}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../"><span class="lf">송정헌 목사</span><span class="ls">송정헌 목사</span></a>
   <span class="links"><a class="q" href="../../why/">왜</a><a class="q" href="../../what/">무엇을</a><a class="q" href="../../how/">어떻게</a><a class="bk" href="../../books/">교재</a><a href="../../vol000/">새 책</a><a href="../../about/">소개</a><a href="../../about/support/">후원</a></span>
-  <span class="langs"><a href="../../what/blueprint/" class="on" aria-current="true" lang="ko"><span class="lf">한국어</span><span class="ls">KO</span></a><a href="../../en/what/blueprint/" lang="en"><span class="lf">English</span><span class="ls">EN</span></a><a href="../../ja/what/blueprint/" lang="ja"><span class="lf">日本語</span><span class="ls">JA</span></a></span>
+  <details class="langs"><summary><span class="lf">한국어</span><span class="ls">KO</span> ▾</summary><div class="lmenu"><a href="../../what/blueprint/" class="on" aria-current="true" lang="ko">한국어</a><a href="../../en/what/blueprint/" lang="en">English</a><a href="../../ja/what/blueprint/" lang="ja">日本語</a><a href="../../zh-hant/what/blueprint/" lang="zh-Hant">繁體中文</a><a href="../../zh-hans/what/blueprint/" lang="zh-Hans">简体中文</a><a href="../../ar/what/blueprint/" lang="ar" dir="rtl">العربية</a></div></details>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../">처음</a> <i>›</i> <a href="../../what/">무엇을</a> <i>›</i> <span>성장 청사진</span></div></div><section class="blk alt" id="blueprint"><div class="wrap">
   <div class="eyebrow">8장 · 페이스빌더 성장 청사진</div>
   <h3 class="t">양육으로 지어져 가는 사람</h3>
@@ -332,5 +356,5 @@ header.top nav .langs a.on{background:rgba(255,255,255,.16);opacity:1;font-weigh
 <footer><div class="wrap">
   <div><b style="color:#fff">페이스빌더 출판사</b> (Faith Builder Press) · 대표 송정헌 목사</div>
   <div>후원 계좌 우리은행 1005-904-907581 (예금주: 페이스빌더) · 문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>모든 교재는 <a href="https://play.google.com/store/search?q=%EC%86%A1%EC%A0%95%ED%97%8C&c=books" target="_blank" rel="noopener">구글 플레이 북스</a>와 교보문고·알라딘·YES24에서 전자책으로 만나실 수 있습니다. 영어판과 일본어판은 구글 플레이 북스에 나와 있습니다.</div></div></footer>
+  <div>모든 교재는 <a href="https://play.google.com/store/search?q=%EC%86%A1%EC%A0%95%ED%97%8C&c=books" target="_blank" rel="noopener">구글 플레이 북스</a>와 교보문고·알라딘·YES24에서 전자책으로 만나실 수 있습니다. 영어·일본어·중국어(번체·간체)·아랍어판은 구글 플레이 북스에 나와 있습니다.</div></div></footer>
 </body></html>
