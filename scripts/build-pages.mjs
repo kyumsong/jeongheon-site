@@ -81,13 +81,13 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
 <body>`;
   }
 
-  const langs = (x) => `<details class="langs"><summary><span class="lf">${P.label}</span><span class="ls">${P.short || P.code.toUpperCase()}</span> ▾</summary><div class="lmenu">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"${Q.dir ? ` dir="${Q.dir}"` : ''}>${Q.label}</a>`).join('')}</div></details>`;
+  // 언어 띠: 모든 언어 이름이 늘 화면 맨 위에 보이도록 합니다(눌러야 펼쳐지는 방식이 아님).
+  const langs = (x) => `<div class="langbar" dir="ltr"><div class="wrap">${LANGS.map((Q) => `<a href="${x.R}${Q.prefix}${x.path}"${Q === P ? ' class="on" aria-current="true"' : ''} lang="${Q.htmlLang}"${Q.dir ? ` dir="${Q.dir}"` : ''}>${Q.label}</a>`).join('')}</div></div>`;
 
-  const nav = (x) => `
+  const nav = (x) => `${langs(x)}
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="${x.L}"><span class="lf">${P.ui.brand}</span><span class="ls">${P.ui.brandShort || P.ui.brand}</span></a>
   <span class="links"><a class="q" href="${x.L}why/">${P.parts[0].q}</a><a class="q" href="${x.L}what/">${P.parts[1].q}</a><a class="q" href="${x.L}how/">${P.parts[2].q}</a><a class="bk" href="${x.L}books/">${P.booksUi.nav}</a><a href="${x.L}vol000/">${P.ui.navBook}</a><a href="${x.L}about/">${P.ui.navAbout}</a>${P.ui.navSupport ? `<a href="${x.L}about/support/">${P.ui.navSupport}</a>` : ''}</span>
-  ${langs(x)}
 </nav></div></header>`;
 
   const footer = (x) => `
@@ -140,8 +140,8 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
   function index() {
     const x = ctx('');
     return head(x, { title: P.meta.indexTitle, desc: P.meta.indexDesc(TOTAL), path: '' }) + `
+${langs(x)}
 <main class="intro">
-  ${langs(x)}
   <div class="wrap">
     <div class="who"><a href="${x.L}about/author/">${P.ui.whoName}</a> · <a href="${x.L}about/author/#publisher">${P.ui.whoPub}</a></div>
     <div class="in">

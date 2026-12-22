@@ -309,13 +309,21 @@ header.top .ls,.intro .ls{display:none}
 [dir=rtl] ol.steps,[dir=rtl] ul.tl,[dir=rtl] ol{padding-right:22px;padding-left:0}
 [dir=rtl] details.langs .lmenu{right:auto;left:0}
 header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{background:var(--navy);color:#fff;font-weight:600}
+
+/* 언어 띠(맨 위, 늘 보임) */
+.langbar{background:#121d33;border-bottom:1px solid rgba(255,255,255,.08)}
+.langbar .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding-top:7px;padding-bottom:7px}
+.langbar a{color:#cfd8e6;text-decoration:none;font-size:14px;line-height:1.4;padding:3px 12px;border-radius:999px;font-family:system-ui,-apple-system,'Noto Sans KR','Noto Sans',sans-serif;letter-spacing:0}
+.langbar a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.langbar a.on{background:#c9a96e;color:#1a2a47;font-weight:700}
+@media (max-width:640px){.langbar .wrap{gap:4px 2px}.langbar a{font-size:13px;padding:3px 8px}}
+@media (max-width:440px){.langbar .wrap{gap:3px 0;padding-left:6px;padding-right:6px}.langbar a{font-size:12.5px;padding:3px 6px}}
 body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-template-columns:128px 1fr 24px}.qs b{font-size:25px}@media (max-width:860px){.qs a{grid-template-columns:96px 1fr 18px}.qs b{font-size:19px}}</style>
 </head>
-<body>
+<body><div class="langbar" dir="ltr"><div class="wrap"><a href="../../../roadmap/intermediate/" lang="ko">한국어</a><a href="../../../en/roadmap/intermediate/" lang="en">English</a><a href="../../../ja/roadmap/intermediate/" lang="ja">日本語</a><a href="../../../zh-hant/roadmap/intermediate/" class="on" aria-current="true" lang="zh-Hant">繁體中文</a><a href="../../../zh-hans/roadmap/intermediate/" lang="zh-Hans">简体中文</a><a href="../../../ar/roadmap/intermediate/" lang="ar" dir="rtl">العربية</a></div></div>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../../zh-hant/"><span class="lf">宋政憲牧師</span><span class="ls">宋牧師</span></a>
   <span class="links"><a class="q" href="../../../zh-hant/why/">為什麼</a><a class="q" href="../../../zh-hant/what/">栽培什麼</a><a class="q" href="../../../zh-hant/how/">怎樣栽培</a><a class="bk" href="../../../zh-hant/books/">書籍</a><a href="../../../zh-hant/vol000/">本書介紹</a><a href="../../../zh-hant/about/">介紹</a><a href="../../../zh-hant/about/support/">支持</a></span>
-  <details class="langs"><summary><span class="lf">繁體中文</span><span class="ls">繁</span> ▾</summary><div class="lmenu"><a href="../../../roadmap/intermediate/" lang="ko">한국어</a><a href="../../../en/roadmap/intermediate/" lang="en">English</a><a href="../../../ja/roadmap/intermediate/" lang="ja">日本語</a><a href="../../../zh-hant/roadmap/intermediate/" class="on" aria-current="true" lang="zh-Hant">繁體中文</a><a href="../../../zh-hans/roadmap/intermediate/" lang="zh-Hans">简体中文</a><a href="../../../ar/roadmap/intermediate/" lang="ar" dir="rtl">العربية</a></div></details>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../../zh-hant/">首頁</a> <i>›</i> <a href="../../../zh-hant/what/">栽培什麼</a> <i>›</i> <a href="../../../zh-hant/what/roadmap/">Faith Builder門徒栽培路線圖</a> <i>›</i> <span>中級課程</span></div></div>
   <div class="chead" style="background:#2c4568"><div class="wrap">
     <a class="crumb" href="../../../zh-hant/what/roadmap/">← 看整個路線圖</a>

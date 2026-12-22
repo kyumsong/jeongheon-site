@@ -309,13 +309,21 @@ header.top .ls,.intro .ls{display:none}
 [dir=rtl] ol.steps,[dir=rtl] ul.tl,[dir=rtl] ol{padding-right:22px;padding-left:0}
 [dir=rtl] details.langs .lmenu{right:auto;left:0}
 header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{background:var(--navy);color:#fff;font-weight:600}
+
+/* 언어 띠(맨 위, 늘 보임) */
+.langbar{background:#121d33;border-bottom:1px solid rgba(255,255,255,.08)}
+.langbar .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding-top:7px;padding-bottom:7px}
+.langbar a{color:#cfd8e6;text-decoration:none;font-size:14px;line-height:1.4;padding:3px 12px;border-radius:999px;font-family:system-ui,-apple-system,'Noto Sans KR','Noto Sans',sans-serif;letter-spacing:0}
+.langbar a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.langbar a.on{background:#c9a96e;color:#1a2a47;font-weight:700}
+@media (max-width:640px){.langbar .wrap{gap:4px 2px}.langbar a{font-size:13px;padding:3px 8px}}
+@media (max-width:440px){.langbar .wrap{gap:3px 0;padding-left:6px;padding-right:6px}.langbar a{font-size:12.5px;padding:3px 6px}}
 </style>
 </head>
-<body>
+<body><div class="langbar" dir="ltr"><div class="wrap"><a href="../../how/principles/" class="on" aria-current="true" lang="ko">한국어</a><a href="../../en/how/principles/" lang="en">English</a><a href="../../ja/how/principles/" lang="ja">日本語</a><a href="../../zh-hant/how/principles/" lang="zh-Hant">繁體中文</a><a href="../../zh-hans/how/principles/" lang="zh-Hans">简体中文</a><a href="../../ar/how/principles/" lang="ar" dir="rtl">العربية</a></div></div>
 <header class="top"><div class="wrap"><nav>
   <a class="brand" href="../../"><span class="lf">송정헌 목사</span><span class="ls">송정헌 목사</span></a>
   <span class="links"><a class="q" href="../../why/">왜</a><a class="q" href="../../what/">무엇을</a><a class="q" href="../../how/">어떻게</a><a class="bk" href="../../books/">교재</a><a href="../../vol000/">새 책</a><a href="../../about/">소개</a><a href="../../about/support/">후원</a></span>
-  <details class="langs"><summary><span class="lf">한국어</span><span class="ls">KO</span> ▾</summary><div class="lmenu"><a href="../../how/principles/" class="on" aria-current="true" lang="ko">한국어</a><a href="../../en/how/principles/" lang="en">English</a><a href="../../ja/how/principles/" lang="ja">日本語</a><a href="../../zh-hant/how/principles/" lang="zh-Hant">繁體中文</a><a href="../../zh-hans/how/principles/" lang="zh-Hans">简体中文</a><a href="../../ar/how/principles/" lang="ar" dir="rtl">العربية</a></div></details>
 </nav></div></header><div class="crumbbar"><div class="wrap"><a href="../../">처음</a> <i>›</i> <a href="../../how/">어떻게</a> <i>›</i> <span>양육 모임을 이끄는 원리</span></div></div><section class="blk"><div class="wrap">
   <div class="eyebrow">18장 · 양육 모임을 이끄는 원리</div>
   <h3 class="t">교재는 도구입니다</h3>
