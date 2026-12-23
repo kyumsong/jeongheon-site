@@ -359,7 +359,6 @@ export default {
     <div class="card" id="abroad" style="margin-top:18px"><div class="k">해외에서 · PayPal</div><h4>해외 후원</h4>
       <p>해외에 계신 분은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
       <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a></div>
-  <p style="margin-top:16px">양육 컨설팅을 받으시는 교회와 선교사께서는 형편에 맞게 일시 후원이나 정기 후원으로 함께해 주시면 감사하겠습니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p>
   <p class="lead" style="margin-top:22px"><b>관심과 기도, 그리고 일독과 전파를 부탁드립니다. 감사합니다.</b></p>
 </div></section>` },
       { slug: 'contact', ch: '연락', t: '교재 구입과 문의', one: '교재 찾는 법, 교회 교재 사용 문의', html: () => `<section class="blk alt" id="contact"><div class="wrap">
