@@ -159,7 +159,8 @@ ${langs(x)}
         <div class="qs">
           ${P.parts.slice(0, 3).map((p) => `<a href="${x.L}${p.id}/"><b>${p.q}</b><span>${p.qt}</span><i>→</i></a>`).join('\n          ')}
         </div>
-        <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL)}</span><i>→</i></a>
+        <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL)}</span><i>→</i></a>${(() => { const c = P.parts.flatMap((pt) => pt.leaves).find((l) => l.slug === 'consulting'); return c ? `
+        <a class="booksbtn cbtn" href="${x.L}about/consulting/"><b>${c.t}</b><span>${c.one}</span><i>→</i></a>` : ''; })()}
         <div class="mini"><a href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a><a href="${x.L}vol000/">${P.ui.bookIntro}</a><a href="${x.L}about/">${P.ui.aboutLink}</a></div>
       </div>
     </div>
