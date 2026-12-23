@@ -23,6 +23,7 @@ export default {
   courseMeta: (s, b) => `${s} series · ${b} libros · Toca «Contenido» en cualquier libro para ver sus capítulos`,
   courseBookNote: (id, x) => `El capítulo ${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]} de <i>${TITLE0}</i> explica el lugar de este curso en toda la ruta. <a href="${x.L}vol000/" style="color:var(--gold-l)">Acerca del libro →</a>`,
   ui: {
+    consultBtn: 'Servimos a las iglesias con consultoría de discipulado', consultSub: 'Acompañamos a iglesias pequeñas y del campo misionero para que edifiquen a su propia gente',
     whoName: 'Pastor JeongHeon Song', whoPub: 'Editorial Faith Builder',
     brand: 'Pastor JeongHeon Song', brandShort: 'Pastor Song', navBook: 'El libro', navAbout: 'Acerca de', navSupport: 'Apoyo', home: 'Inicio', firstScreen: 'Volver al inicio',
     next: 'SIGUIENTE', prev: 'ANTERIOR', toList: 'Volver a la lista', who: 'Pastor JeongHeon Song · Editorial Faith Builder', free: 'GRATIS',

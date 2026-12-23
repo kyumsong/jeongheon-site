@@ -23,6 +23,7 @@ export default {
   courseMeta: (s, b) => `${s}シリーズ · ${b}冊 · 各巻の〔目次を見る〕を押すと、章の題が開きます`,
   courseBookNote: (id, x) => `このコースがロードマップ全体の中でどこに位置しているかは、『${TITLE0}』${({ newcomer: '10章', basic: '11–12章', intermediate: '13章', advanced: '14章' })[id]}で詳しく説明しています。<a href="${x.L}vol000/" style="color:var(--gold-l)">本の紹介を見る →</a>`,
   ui: {
+    consultBtn: '育成コンサルティングで教会に仕えます', consultSub: '小さな教会と宣教地の教会が自ら信徒を育てられるよう、そばで支えます',
     whoName: 'ソン・ジョンホン牧師', whoPub: 'フェイスビルダー出版社',
     brand: 'ソン・ジョンホン牧師', brandShort: 'ソン牧師', navBook: '本の紹介', navAbout: '紹介', navSupport: '支援', home: 'ホーム', firstScreen: '最初の画面へ',
     next: '次へ', prev: '前へ', toList: '一覧へ', who: 'ソン・ジョンホン牧師 · フェイスビルダー出版社', free: '無料',

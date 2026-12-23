@@ -31,6 +31,7 @@ export default {
   courseMeta: (s, b) => `${s}개 시리즈 · ${b}권 · 책마다 〔목차 보기〕를 누르면 장 제목이 펼쳐집니다`,
   courseBookNote: (id, x) => `이 과정이 로드맵 전체에서 어떤 자리에 있는지는 『${TITLE0}』 ${({ newcomer: '10장', basic: '11–12장', intermediate: '13장', advanced: '14장' })[id]}에서 자세히 설명합니다. <a href="${x.L}vol000/" style="color:var(--gold-l)">책 소개 보기 →</a>`,
   ui: {
+    consultBtn: '양육 컨설팅으로 섬깁니다', consultSub: '작은 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다',
     whoName: '송정헌 목사', whoPub: '페이스빌더 출판사',
     brand: '송정헌 목사', navBook: '새 책', navAbout: '소개', navSupport: '후원', home: '처음', firstScreen: '첫 화면으로',
     next: '다음', prev: '이전', toList: '목록으로', who: '송정헌 목사 · 페이스빌더 출판사', free: '무료',

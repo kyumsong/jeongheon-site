@@ -28,6 +28,7 @@ export default {
   courseMeta: (s, b) => `${N(s)} سلاسل · ${N(b)} كتابًا · اضغط «الفهرس» في أي كتاب لترى عناوين فصوله`,
   courseBookNote: (id, x) => `يشرح الفصل ${N(({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id])} من كتاب «${TITLE0}» موقع هذه المرحلة في المسار كله. <a href="${x.L}vol000/" style="color:var(--gold-l)">تعريف بالكتاب →</a>`,
   ui: {
+    consultBtn: 'نخدم الكنائس باستشارات التلمذة', consultSub: 'نرافق الكنائس الصغيرة وكنائس حقول الإرسالية لكي تبني مؤمنيها بنفسها',
     whoName: 'القس جونغ هون سونغ', whoPub: 'دار فيث بيلدر للنشر',
     brand: 'القس جونغ هون سونغ', brandShort: 'القس سونغ', navBook: 'الكتاب', navAbout: 'من نحن', navSupport: 'الدعم', home: 'الرئيسية', firstScreen: 'العودة إلى البداية',
     next: 'التالي', prev: 'السابق', toList: 'العودة إلى القائمة', who: 'القس جونغ هون سونغ · دار فيث بيلدر للنشر', free: 'مجانًا',

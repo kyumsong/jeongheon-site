@@ -24,6 +24,7 @@ export default {
   courseMeta: (s, b) => `${s}個系列 · ${b}本 · 點各本書的「目錄」，就能看到各章的題目`,
   courseBookNote: (id, x) => `這個課程在整個路線圖中的位置，《${TITLE0}》第${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]}章有詳細說明。<a href="${x.L}vol000/" style="color:var(--gold-l)">看本書介紹 →</a>`,
   ui: {
+    consultBtn: '以栽培諮詢服事教會', consultSub: '在旁陪伴小教會和宣教工場的教會，使他們能自己建立信徒',
     whoName: '宋政憲牧師', whoPub: 'Faith Builder出版社',
     brand: '宋政憲牧師', brandShort: '宋牧師', navBook: '本書介紹', navAbout: '介紹', navSupport: '支持', home: '首頁', firstScreen: '回到首頁',
     next: '下一頁', prev: '上一頁', toList: '回到列表', who: '宋政憲牧師 · Faith Builder出版社', free: '免費',

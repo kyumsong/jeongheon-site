@@ -291,4 +291,4 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 @media (max-width:640px){.langbar .wrap{gap:4px 2px}.langbar a{font-size:13px;padding:3px 8px}}
 @media (max-width:440px){.langbar .wrap{gap:3px 0;padding-left:6px;padding-right:6px}.langbar a{font-size:12.5px;padding:3px 6px}}
 @media (max-width:440px){.langbar .wrap{padding-left:2px;padding-right:2px}.langbar a{font-size:12px;padding:3px 4.5px}}
-.booksbtn.cbtn{margin-top:10px;background:transparent;color:#fff;border:1.5px solid var(--gold);box-shadow:none}.booksbtn.cbtn b{color:var(--gold-l)}
+.booksbtn.cbtn{margin-top:10px;background:#f6efe2;color:#1c2b48}.booksbtn.cbtn b{color:#1c2b48}

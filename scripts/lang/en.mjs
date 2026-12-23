@@ -23,6 +23,7 @@ export default {
   courseMeta: (s, b) => `${s} series · ${b} books · Tap “Contents” on any book to see its chapters`,
   courseBookNote: (id, x) => `Chapter ${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]} of <i>${TITLE0}</i> explains where this course fits in the whole roadmap. <a href="${x.L}vol000/" style="color:var(--gold-l)">About the book →</a>`,
   ui: {
+    consultBtn: 'We serve churches through discipleship consulting', consultSub: 'Walking alongside small churches and mission churches as they build up their own people',
     whoName: 'Pastor JeongHeon Song', whoPub: 'Faith Builder Press',
     brand: 'Pastor JeongHeon Song', brandShort: 'Pastor Song', navBook: 'The Book', navAbout: 'About', navSupport: 'Support', home: 'Home', firstScreen: 'Back to the start',
     next: 'NEXT', prev: 'PREVIOUS', toList: 'Back to the list', who: 'Pastor JeongHeon Song · Faith Builder Press', free: 'FREE',

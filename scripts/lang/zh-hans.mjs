@@ -24,6 +24,7 @@ export default {
   courseMeta: (s, b) => `${s}个系列 · ${b}本 · 点各本书的“目录”，就能看到各章的题目`,
   courseBookNote: (id, x) => `这个课程在整个路线图中的位置，《${TITLE0}》第${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]}章有详细说明。<a href="${x.L}vol000/" style="color:var(--gold-l)">看本书介绍 →</a>`,
   ui: {
+    consultBtn: '以栽培咨询服事教会', consultSub: '在旁陪伴小教会和宣教工场的教会，使他们能自己建立信徒',
     whoName: '宋政宪牧师', whoPub: 'Faith Builder出版社',
     brand: '宋政宪牧师', brandShort: '宋牧师', navBook: '本书介绍', navAbout: '介绍', navSupport: '支持', home: '首页', firstScreen: '回到首页',
     next: '下一页', prev: '上一页', toList: '回到列表', who: '宋政宪牧师 · Faith Builder出版社', free: '免费',
