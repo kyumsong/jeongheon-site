@@ -350,7 +350,7 @@ export default {
       <p style="margin-top:10px">연 12만 원(한 달 1만 원 꼴)부터 형편에 맞게 정하시고, 한 번에 또는 매달 나누어 보내 주시면 됩니다. 메모란에는 <b>성함+회원</b>을 적어 주십시오.</p>
       <p style="margin-top:10px">회원께는 새 교재 소식과 기도 제목, 한 해 한 번 사역 보고를 보내 드립니다. 가입하신 뒤 성함(교회명)과 연락처를 <a href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('페이스빌더 연간 정기 후원 가입')}">이메일</a>로 알려 주십시오.</p></div>
     <div class="card" id="abroad"><div class="k">해외에서 · PayPal</div><h4>해외 후원</h4>
-      <p>해외에 계신 분이나 선교사님은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
+      <p>해외에 계신 분은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
       <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a></div>
   </div>
 
