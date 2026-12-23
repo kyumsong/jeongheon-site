@@ -31,7 +31,7 @@ export default {
   courseMeta: (s, b) => `${s}개 시리즈 · ${b}권 · 책마다 〔목차 보기〕를 누르면 장 제목이 펼쳐집니다`,
   courseBookNote: (id, x) => `이 과정이 로드맵 전체에서 어떤 자리에 있는지는 『${TITLE0}』 ${({ newcomer: '10장', basic: '11–12장', intermediate: '13장', advanced: '14장' })[id]}에서 자세히 설명합니다. <a href="${x.L}vol000/" style="color:var(--gold-l)">책 소개 보기 →</a>`,
   ui: {
-    consultBtn: '양육 컨설팅으로 섬깁니다', consultSub: '작은 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다',
+    consultBtn: '양육 컨설팅으로 섬깁니다', consultSub: '한국 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다',
     whoName: '송정헌 목사', whoPub: '페이스빌더 출판사',
     brand: '송정헌 목사', navBook: '새 책', navAbout: '소개', navSupport: '후원', home: '처음', firstScreen: '첫 화면으로',
     next: '다음', prev: '이전', toList: '목록으로', who: '송정헌 목사 · 페이스빌더 출판사', free: '무료',
@@ -283,9 +283,9 @@ export default {
     </div>
   </div>
 </div></section>` },
-      { slug: 'consulting', ch: '양육 컨설팅', t: '양육 컨설팅', one: '작은 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+      { slug: 'consulting', ch: '양육 컨설팅', t: '양육 컨설팅', one: '한국 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
   <div class="eyebrow">양육 컨설팅</div>
-  <h3 class="t">작은 교회가 스스로 성도를 세우도록</h3>
+  <h3 class="t">한국 교회와 선교지 교회가 스스로 성도를 세우도록</h3>
   <p class="lead">교재가 있어도 "우리 교회에서는 어떻게 하지?"라는 질문 앞에서 멈추는 경우가 많습니다. 양육 컨설팅은 바로 그 질문에 답하는 일입니다. 교회의 형편을 함께 살피고, 그 교회가 실제로 돌릴 수 있는 최소한의 양육 시스템을 세우며, 그 시스템을 감당할 첫 일꾼들을 세우기까지 곁에서 돕습니다.</p>
 
   <div class="grid g2" style="margin-top:24px">
