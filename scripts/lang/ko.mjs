@@ -304,10 +304,11 @@ export default {
   <h4 style="font-size:21px;color:var(--navy);margin-top:40px">이런 방식으로 도울 수 있습니다</h4>
   <p style="margin-top:8px">아래 방식을 한꺼번에 진행하는 것이 아닙니다. 교회와 선교지의 형편을 듣고, 그에 맞는 방식을 함께 골라 시작합니다.</p>
   <div class="grid g2" style="margin-top:14px">
-    <div class="card"><div class="k">입문</div><h4>목회자 세미나</h4><p>왜 양육해야 하는지, 무엇을 어떤 순서로 가르칠지, 작은 교회에서 어떻게 시작할지를 하루 동안 나눕니다. 『${TITLE0}』의 내용을 바탕으로 합니다.</p></div>
-    <div class="card"><div class="k">함께 가는 과정</div><h4>목회자 모임</h4><p>네다섯 명의 목회자가 몇 달 동안 함께 모여, 각자의 교회에 양육 시스템을 세워 가며 서로 배우고 점검합니다.</p></div>
-    <div class="card"><div class="k">개별 교회</div><h4>동행 컨설팅</h4><p>한 교회와 3–6개월 동안 함께하며 진단과 설계, 첫 인도자 훈련, 점검까지 이어 갑니다.</p></div>
-    <div class="card"><div class="k">선교지</div><h4>선교사 온라인 컨설팅</h4><p>거리의 제약이 없도록 온라인으로 진행합니다. 선교사가 현지 지도자를 양육 인도자로 세우는 데 초점을 둡니다.</p></div>
+    <div class="card"><div class="k">하나</div><h4>목회자 양육</h4><p>일대일 제자훈련, 제자훈련, 페이스빌더 교재로 목회자를 직접 양육합니다. 목회자가 먼저 양육을 받아 보아야 성도를 양육할 수 있기 때문입니다.</p></div>
+    <div class="card"><div class="k">둘</div><h4>목회자 대상 세미나</h4><p>왜 양육해야 하는지, 무엇을 어떤 순서로 가르칠지, 교회에서 어떻게 시작할지를 나눕니다. 『${TITLE0}』의 내용을 바탕으로 합니다.</p></div>
+    <div class="card"><div class="k">셋</div><h4>평신도 대상 양육 동기부여 집회</h4><p>성도들이 왜 양육을 받아야 하는지, 양육을 통해 어떤 사람으로 자라 가는지를 말씀으로 나누어, 양육에 대한 마음을 열고 첫걸음을 내딛도록 돕습니다.</p></div>
+    <div class="card"><div class="k">넷</div><h4>동행 컨설팅</h4><p>한 교회와 3–6개월 동안 함께하며 진단과 설계, 첫 인도자 훈련, 점검까지 이어 갑니다.</p></div>
+    <div class="card"><div class="k">다섯</div><h4>온라인 컨설팅</h4><p>거리의 제약이 없도록 온라인으로 진행합니다. 해외 선교지나 멀리 있는 교회도 함께할 수 있습니다.</p></div>
   </div>
 
   <div class="card" style="margin-top:26px">
