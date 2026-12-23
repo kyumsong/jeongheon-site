@@ -312,7 +312,7 @@ export default {
 
   <div class="card" style="margin-top:26px">
     <div class="k">비용</div><h4>후원으로 함께하는 컨설팅</h4>
-    <p>양육 컨설팅의 비용은 따로 정하지 않습니다. 대신 컨설팅을 받는 교회와 선교사께 <b>페이스빌더 연 후원회원</b>으로 함께해 주시기를 부탁드립니다. 값을 치르고 시작한 배움이 끝까지 이어지고 실제 열매로 맺히듯, 후원으로 함께하는 컨설팅이 서로에게 더 책임 있는 동행이 되기 때문입니다. 그리고 그 후원은 다시 교재 집필과 선교지 번역으로 흘러가, 또 다른 교회를 세우는 데 쓰입니다. <a href="${x.L}about/support/">후원회원 안내 보기 →</a></p>
+    <p>양육 컨설팅의 비용은 따로 정하지 않습니다. 대신 컨설팅을 받는 교회와 선교사께 <b>연간 정기 후원(후원회원)</b>으로 함께해 주시기를 부탁드립니다. 값을 치르고 시작한 배움이 끝까지 이어지고 실제 열매로 맺히듯, 후원으로 함께하는 컨설팅이 서로에게 더 책임 있는 동행이 되기 때문입니다. 그리고 그 후원은 다시 교재 집필과 선교지 번역으로 흘러가, 또 다른 교회를 세우는 데 쓰입니다. <a href="${x.L}about/support/#members">연간 정기 후원 안내 보기 →</a></p>
   </div>
 
   <div class="card" style="margin-top:18px">
@@ -336,36 +336,32 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">유튜브에서 설교 더 보기</a>
 </div></section>` },
-      { slug: 'support', ch: '후원', t: '문서 선교에 함께해 주세요', one: '연 후원회원 모집, 후원 계좌와 후원 방법', html: (x) => `<section class="blk" id="support"><div class="wrap">
+      { slug: 'support', ch: '후원', t: '문서 선교에 함께해 주세요', one: '일시 후원, 연간 정기 후원, 해외 후원', html: (x) => `<section class="blk" id="support"><div class="wrap">
   <div class="eyebrow">SUPPORT</div>
   <h3 class="t">문서 선교에 함께해 주세요</h3>
-  <p class="lead">바른 신학에 기초한 신앙 서적이 널리 보급되도록, 문서 선교 사역에 함께해 주실 분들의 후원을 받습니다. 후원금은 집필·연구와 전자책 제작, 그리고 <b>선교지 언어 번역과 보급</b>, 앞으로의 종이책 발간에 투명하게 사용됩니다.</p>
+  <p class="lead">바른 신학에 기초한 신앙 서적이 널리 보급되도록, 문서 선교 사역에 함께해 주실 분들의 후원을 받습니다. 후원금은 집필·연구와 전자책 제작, 그리고 <b>선교지 언어 번역과 보급</b>, 앞으로의 종이책 발간에 투명하게 사용됩니다. 형편에 맞는 방법으로 함께해 주십시오.</p>
 
-  <div class="card" id="members" style="margin-top:24px;scroll-margin-top:80px">
-    <div class="k">연 후원회원 모집</div>
-    <h4 style="font-size:23px;margin-top:6px">페이스빌더 연 후원회원이 되어 주세요</h4>
-    <p>한 해 단위로 페이스빌더 사역에 함께하는 후원회원을 모십니다. 개인과 교회 모두 회원이 될 수 있습니다.</p>
-    <div class="grid g3" style="margin-top:14px">
-      <div><b>연회비</b><p>연 12만 원(한 달 1만 원 꼴)부터 형편에 맞게 정하실 수 있습니다. 한 번에 내셔도 되고, 매달 나누어 내셔도 됩니다.</p></div>
-      <div><b>회원께 드리는 것</b><p>새 교재 출간 소식과 사역 기도 제목을 보내 드리고, 한 해에 한 번 사역 보고를 드립니다.</p></div>
-      <div><b>교회 회원</b><p>양육 컨설팅을 받는 교회와 선교사께는 연 후원회원으로 함께해 주시기를 부탁드립니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p></div>
-    </div>
-    <p style="margin-top:14px"><b>가입 방법</b> — 아래 계좌로 회비를 보내시고, 메모란에 <b>성함+회원</b>을 적어 주십시오(예: 홍길동회원). 그리고 성함(교회명)과 연락처를 <a href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('페이스빌더 연 후원회원 가입')}">faithbuilder.kr@gmail.com</a>으로 알려 주시면 소식을 보내 드립니다.</p>
+  <div class="grid g3" style="margin-top:24px">
+    <div class="card" id="once"><div class="k">한 번 · 원하실 때</div><h4>일시 후원</h4>
+      <p>정해진 금액이나 약정 없이, 마음이 움직이실 때 원하시는 만큼 후원하실 수 있습니다.</p>
+      <p style="margin-top:10px">아래 계좌로 보내시고, 메모란에 <b>성함+후원</b>을 적어 주십시오.<br>(예: 홍길동후원)</p></div>
+    <div class="card" id="members"><div class="k">한 해 단위 · 후원회원</div><h4>연간 정기 후원</h4>
+      <p>한 해 동안 페이스빌더 사역과 함께하는 <b>후원회원</b>이 되어 주십시오. 개인과 교회 모두 가능합니다.</p>
+      <p style="margin-top:10px">연 12만 원(한 달 1만 원 꼴)부터 형편에 맞게 정하시고, 한 번에 또는 매달 나누어 보내 주시면 됩니다. 메모란에는 <b>성함+회원</b>을 적어 주십시오.</p>
+      <p style="margin-top:10px">회원께는 새 교재 소식과 기도 제목, 한 해 한 번 사역 보고를 보내 드립니다. 가입하신 뒤 성함(교회명)과 연락처를 <a href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('페이스빌더 연간 정기 후원 가입')}">이메일</a>로 알려 주십시오.</p></div>
+    <div class="card" id="abroad"><div class="k">해외에서 · PayPal</div><h4>해외 후원</h4>
+      <p>해외에 계신 분이나 선교사님은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
+      <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a></div>
   </div>
 
   <div class="card" style="margin-top:18px;border:2px solid var(--gold)">
-    <div class="k">후원 계좌</div>
+    <div class="k">국내 후원 계좌 (일시 후원 · 연간 정기 후원)</div>
     <h4 style="font-size:24px;margin-top:6px">우리은행 1005-904-907581</h4>
     <p style="font-size:17px">예금주: 페이스빌더</p>
-    <p style="margin-top:12px">입금하실 때 메모란에 <b>성함+회원</b>(연 후원회원), <b>성함+후원</b>(일반 후원) 또는 <b>성함+출판</b>을 적어 주십시오. (예: 홍길동후원)</p>
+    <p style="margin-top:12px">메모란: <b>성함+후원</b>(일시 후원) · <b>성함+회원</b>(연간 정기 후원) · <b>성함+출판</b>(출판 후원)</p>
     <button class="btn navy" style="margin-top:16px" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText('우리은행 1005-904-907581 페이스빌더').then(function(){b.textContent='계좌번호가 복사되었습니다'},function(){})">계좌번호 복사하기</button>
   </div>
-  <div class="card" style="margin-top:18px">
-    <div class="k">해외에서 후원하실 때</div>
-    <h4>페이팔(PayPal)로 후원하기</h4>
-    <p>해외에 계신 분이나 선교사님은 페이팔 계정 또는 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
-    <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a>
-  </div>
+  <p style="margin-top:16px">양육 컨설팅을 받으시는 교회와 선교사께는 연간 정기 후원으로 함께해 주시기를 부탁드립니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p>
   <p class="lead" style="margin-top:22px"><b>관심과 기도, 그리고 일독과 전파를 부탁드립니다. 감사합니다.</b></p>
 </div></section>` },
       { slug: 'contact', ch: '연락', t: '교재 구입과 문의', one: '교재 찾는 법, 교회 교재 사용 문의', html: () => `<section class="blk alt" id="contact"><div class="wrap">
