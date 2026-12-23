@@ -292,3 +292,5 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 @media (max-width:440px){.langbar .wrap{gap:3px 0;padding-left:6px;padding-right:6px}.langbar a{font-size:12.5px;padding:3px 6px}}
 @media (max-width:440px){.langbar .wrap{padding-left:2px;padding-right:2px}.langbar a{font-size:12px;padding:3px 4.5px}}
 .booksbtn.cbtn{margin-top:10px;background:#f6efe2;color:#1c2b48}.booksbtn.cbtn b{color:#1c2b48}
+.booksbtn .bnum{font-style:normal;font-weight:800;font-size:17px;background:var(--navy-d);color:var(--gold-l);padding:1px 10px;border-radius:999px;margin:0 2px;white-space:nowrap;opacity:1}
+.booksbtn span{opacity:1}
