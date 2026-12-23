@@ -50,7 +50,7 @@ export default {
   footer: () => `
   <div><b style="color:#fff">フェイスビルダー出版社</b>(Faith Builder Press) · 代表 ${AUTHOR}牧師</div>
   <div>お問い合わせ <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>すべての本は <a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play ブックス</a>で電子書籍としてお読みいただけます。韓国語版・英語版・中国語版・アラビア語版も出ています。</div>`,
+  <div>すべての本は <a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play ブックス</a>で電子書籍としてお読みいただけます。韓国語版・英語版・中国語版・アラビア語版・スペイン語版も出ています。</div>`,
 
   course: {
     newcomer: { name: '新来会者コース', area: 'キリストとの出会い', short: '福音の前に立ってイエス様に出会い、教会に根づくためのコースです。',
@@ -163,7 +163,7 @@ export default {
   <h3 class="t">三つの領域、四つのコース · ${x.TOTAL.series}シリーズ · ${x.TOTAL.books}冊</h3>
   <p class="lead">出会い・成長・再生産の三つの領域が、ロードマップの四つのコースになります。第二の領域であるキリストのうちでの成長を、基礎コースと中級コースに分けたからです。基礎コースは成長の全体像をまず示し、中級コースはその全体像をさらに深く、具体的に学ばせます。</p>
   <div class="grid g2" style="margin-top:24px">${x.courseCards()}</div>
-  <p class="small" style="margin-top:16px">ロードマップを進むほど、重心は知識から生活へ、私からほかの人へと移っていきます。各コースのページで本の〔目次を見る〕を押すと、各巻の章の題をご覧になれます。日本語版・韓国語版・英語版・中国語版・アラビア語版は、すべて同じVOL番号を使っています。</p>
+  <p class="small" style="margin-top:16px">ロードマップを進むほど、重心は知識から生活へ、私からほかの人へと移っていきます。各コースのページで本の〔目次を見る〕を押すと、各巻の章の題をご覧になれます。日本語版・韓国語版・英語版・中国語版・アラビア語版・スペイン語版は、すべて同じVOL番号を使っています。</p>
 
   <h4 id="where" style="font-size:21px;color:var(--navy);margin-top:40px;scroll-margin-top:80px">私は今、どこに立っているのでしょう?</h4>
   <div class="where">
@@ -239,7 +239,7 @@ export default {
       { slug: 'author', ch: '著者', t: `${AUTHOR}牧師`, one: '信仰の告白、経歴と学歴、出版社の三つのビジョン', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">ABOUT</div>
   <h3 class="t">${AUTHOR}(宋政憲)牧師</h3>
-  <p class="lead">大韓イエス教長老会(合同)の牧師であり、キリスト教文書伝道の働きであるフェイスビルダー出版社の代表です。信徒が前もって深く読み、思い巡らし、そのうえで共に話し合うことのできる、内容が豊かで綿密に組み立てられた「完結型の読む学びの本」を書くことを、残りの人生の使命としています。これまでに${x.TOTAL.books}冊の学びの本と、その全体を案内する『${TITLE0}』を、韓国語・英語・日本語・中国語(繁体字・簡体字)・アラビア語の電子書籍として出しています。</p>
+  <p class="lead">大韓イエス教長老会(合同)の牧師であり、キリスト教文書伝道の働きであるフェイスビルダー出版社の代表です。信徒が前もって深く読み、思い巡らし、そのうえで共に話し合うことのできる、内容が豊かで綿密に組み立てられた「完結型の読む学びの本」を書くことを、残りの人生の使命としています。これまでに${x.TOTAL.books}冊の学びの本と、その全体を案内する『${TITLE0}』を、韓国語・英語・日本語・中国語(繁体字・簡体字)・アラビア語・スペイン語の電子書籍として出しています。</p>
   <div class="grid g2" style="margin-top:26px">
     <div class="card creed">
       <h4 style="margin-top:0">教理において</h4><p>改革派神学こそ聖書の真理を最もよく表す教理であると信じています。そのため、ウェストミンスター信仰告白と大・小教理問答を教理の標準として重んじています。</p>

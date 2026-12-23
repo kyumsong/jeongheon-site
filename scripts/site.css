@@ -290,3 +290,4 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 .langbar a.on{background:#c9a96e;color:#1a2a47;font-weight:700}
 @media (max-width:640px){.langbar .wrap{gap:4px 2px}.langbar a{font-size:13px;padding:3px 8px}}
 @media (max-width:440px){.langbar .wrap{gap:3px 0;padding-left:6px;padding-right:6px}.langbar a{font-size:12.5px;padding:3px 6px}}
+@media (max-width:440px){.langbar .wrap{padding-left:2px;padding-right:2px}.langbar a{font-size:12px;padding:3px 4.5px}}

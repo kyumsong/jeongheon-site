@@ -14,8 +14,9 @@ import ja from './lang/ja.mjs';
 import zhHant from './lang/zh-hant.mjs';
 import zhHans from './lang/zh-hans.mjs';
 import ar from './lang/ar.mjs';
+import es from './lang/es.mjs';
 
-const LANGS = [ko, en, ja, zhHant, zhHans, ar];
+const LANGS = [ko, en, ja, zhHant, zhHans, ar, es];
 const HERE = dirname(new URL(import.meta.url).pathname);
 const CSS = readFileSync(join(HERE, 'site.css'), 'utf8');
 const OUT = process.argv[2] || 'src/pages';
@@ -52,10 +53,10 @@ for (const P of LANGS) {
     return x;
   };
 
-  // 자동 언어 이동: 한국어 첫 화면(/)에 처음 들어온 사람만, 기기 언어가 영어·일본어·중국어·아랍어이면 그 언어판으로 보냅니다.
+  // 자동 언어 이동: 한국어 첫 화면(/)에 처음 들어온 사람만, 기기 언어가 영어·일본어·중국어·아랍어·스페인어이면 그 언어판으로 보냅니다.
   // 언어 띠에서 언어를 한 번 고르면 그 선택을 기억해 다시 옮기지 않습니다. 검색 로봇과 사이트 안에서 온 사람은 옮기지 않습니다.
   const AUTO_LANG = `
-<script>(function(){try{if(localStorage.getItem('fbLang'))return;if(/bot|crawl|spider|slurp|google|yeti|naver|daum|bing|facebookexternalhit|kakaotalk-scrap/i.test(navigator.userAgent))return;if(document.referrer&&document.referrer.indexOf(location.hostname)>-1)return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),t='';if(l.indexOf('ko')===0)return;if(l.indexOf('en')===0)t='en/';else if(l.indexOf('ja')===0)t='ja/';else if(l.indexOf('ar')===0)t='ar/';else if(l.indexOf('zh')===0)t=/hant|tw|hk|mo/.test(l)?'zh-hant/':'zh-hans/';if(t)location.replace('/'+t);}catch(e){}})();</script>`;
+<script>(function(){try{if(localStorage.getItem('fbLang'))return;if(/bot|crawl|spider|slurp|google|yeti|naver|daum|bing|facebookexternalhit|kakaotalk-scrap/i.test(navigator.userAgent))return;if(document.referrer&&document.referrer.indexOf(location.hostname)>-1)return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),t='';if(l.indexOf('ko')===0)return;if(l.indexOf('en')===0)t='en/';else if(l.indexOf('ja')===0)t='ja/';else if(l.indexOf('ar')===0)t='ar/';else if(l.indexOf('es')===0)t='es/';else if(l.indexOf('zh')===0)t=/hant|tw|hk|mo/.test(l)?'zh-hant/':'zh-hans/';if(t)location.replace('/'+t);}catch(e){}})();</script>`;
 
   function head(x, { title, desc, path }) {
     return `<!DOCTYPE html>

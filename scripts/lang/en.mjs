@@ -50,7 +50,7 @@ export default {
   footer: () => `
   <div><b style="color:#fff">Faith Builder Press</b> · President: Pastor ${AUTHOR}</div>
   <div>Contact <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>All books are available as ebooks on <a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play Books</a>. The series is also published in Korean, Japanese, Chinese, and Arabic.</div>`,
+  <div>All books are available as ebooks on <a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play Books</a>. The series is also published in Korean, Japanese, Chinese, Arabic, and Spanish.</div>`,
 
   course: {
     newcomer: { name: 'Newcomers Course', area: 'Meeting Christ', short: 'Standing before the gospel, meeting Jesus, and settling into the church.',
@@ -163,7 +163,7 @@ export default {
   <h3 class="t">Three Areas, Four Courses · ${x.TOTAL.series} Series · ${x.TOTAL.books} Books</h3>
   <p class="lead">The three areas of meeting, growing, and reproducing become the four courses of the roadmap, because the second area, growing in Christ, is divided into the Foundations Course and the Intermediate Course. The Foundations Course first shows the whole picture of growth; the Intermediate Course studies that picture in greater depth and detail.</p>
   <div class="grid g2" style="margin-top:24px">${x.courseCards()}</div>
-  <p class="small" style="margin-top:16px">The further along the roadmap you go, the more the center of gravity moves from knowledge to life, and from me to others. On each course page, tap “Contents” on a book to see its chapter titles. The English, Korean, Japanese, Chinese, and Arabic editions all use the same VOL numbers.</p>
+  <p class="small" style="margin-top:16px">The further along the roadmap you go, the more the center of gravity moves from knowledge to life, and from me to others. On each course page, tap “Contents” on a book to see its chapter titles. The English, Korean, Japanese, Chinese, Arabic, and Spanish editions all use the same VOL numbers.</p>
 
   <h4 id="where" style="font-size:21px;color:var(--navy);margin-top:40px;scroll-margin-top:80px">Where am I standing now?</h4>
   <div class="where">
@@ -239,7 +239,7 @@ export default {
       { slug: 'author', ch: 'Author', t: `Pastor ${AUTHOR}`, one: 'Convictions, ministry, and the three visions of Faith Builder Press', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">ABOUT</div>
   <h3 class="t">Pastor ${AUTHOR}</h3>
-  <p class="lead">Pastor ${AUTHOR} is an ordained minister of the Presbyterian Church in Korea (HapDong) and the president of Faith Builder Press, a Christian literature ministry. He regards it as the mission of the rest of his life to write rich, carefully constructed “complete reading-based study books” that believers can read and meditate on deeply in advance, and then discuss together. He has published ${x.TOTAL.books} study books and their guide, <i>${TITLE0}</i>, as ebooks in Korean, English, Japanese, Chinese (Traditional and Simplified), and Arabic.</p>
+  <p class="lead">Pastor ${AUTHOR} is an ordained minister of the Presbyterian Church in Korea (HapDong) and the president of Faith Builder Press, a Christian literature ministry. He regards it as the mission of the rest of his life to write rich, carefully constructed “complete reading-based study books” that believers can read and meditate on deeply in advance, and then discuss together. He has published ${x.TOTAL.books} study books and their guide, <i>${TITLE0}</i>, as ebooks in Korean, English, Japanese, Chinese (Traditional and Simplified), Arabic, and Spanish.</p>
   <div class="grid g2" style="margin-top:26px">
     <div class="card creed">
       <h4 style="margin-top:0">In doctrine</h4><p>He believes that Reformed theology best expresses the truth of Scripture, and so honors the Westminster Confession of Faith and the Larger and Shorter Catechisms as doctrinal standards.</p>

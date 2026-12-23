@@ -52,7 +52,7 @@ export default {
   footer: () => `
   <div><b style="color:#fff">Faith Builder出版社</b> · 負責人：${AUTHOR} 牧師</div>
   <div>聯絡 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>所有書籍都以電子書形式在<a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play圖書</a>發行。本系列也有韓文、英文、日文、簡體中文和阿拉伯文版。</div>`,
+  <div>所有書籍都以電子書形式在<a href="${PLAY_ALL}" target="_blank" rel="noopener">Google Play圖書</a>發行。本系列也有韓文、英文、日文、簡體中文、阿拉伯文和西班牙文版。</div>`,
 
   course: {
     newcomer: { name: '新朋友課程', area: '與基督相遇', short: '站在福音面前、遇見耶穌、在教會中安頓下來。',
@@ -165,7 +165,7 @@ export default {
   <h3 class="t">三個領域、四個課程 · ${x.TOTAL.series}個系列 · ${x.TOTAL.books}本書</h3>
   <p class="lead">相遇、成長、繁衍這三個領域，成了路線圖的四個課程，因為第二個領域「在基督裡成長」分成基礎栽培課程和中級課程。基礎栽培課程先顯示成長的整體圖畫，中級課程則更深、更細地學習那幅圖畫。</p>
   <div class="grid g2" style="margin-top:24px">${x.courseCards()}</div>
-  <p class="small" style="margin-top:16px">在路線圖上越往前走，重心就越從知識移向生活，從我移向別人。在每個課程頁面，點書的「目錄」就能看到各章的題目。韓文、英文、日文、中文和阿拉伯文版都使用相同的VOL編號。</p>
+  <p class="small" style="margin-top:16px">在路線圖上越往前走，重心就越從知識移向生活，從我移向別人。在每個課程頁面，點書的「目錄」就能看到各章的題目。韓文、英文、日文、中文、阿拉伯文和西班牙文版都使用相同的VOL編號。</p>
 
   <h4 id="where" style="font-size:21px;color:var(--navy);margin-top:40px;scroll-margin-top:80px">我現在站在哪裡？</h4>
   <div class="where">
@@ -241,7 +241,7 @@ export default {
       { slug: 'author', ch: '作者', t: `${AUTHOR} 牧師`, one: '信念、事奉經歷，以及Faith Builder出版社的三個異象', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">作者介紹</div>
   <h3 class="t">${AUTHOR} 牧師</h3>
-  <p class="lead">${AUTHOR}牧師是大韓耶穌教長老會（合同）按立的牧師，也是基督教文字事工機構Faith Builder出版社的負責人。他把撰寫內容豐富、結構嚴謹、讓信徒能事先深入閱讀和默想、再一起討論的「完整閱讀式查經書」，看作自己餘生的使命。他已經以韓文、英文、日文、中文和阿拉伯文電子書出版了${x.TOTAL.books}本查經書，以及它們的指南《${TITLE0}》。</p>
+  <p class="lead">${AUTHOR}牧師是大韓耶穌教長老會（合同）按立的牧師，也是基督教文字事工機構Faith Builder出版社的負責人。他把撰寫內容豐富、結構嚴謹、讓信徒能事先深入閱讀和默想、再一起討論的「完整閱讀式查經書」，看作自己餘生的使命。他已經以韓文、英文、日文、中文、阿拉伯文和西班牙文電子書出版了${x.TOTAL.books}本查經書，以及它們的指南《${TITLE0}》。</p>
   <div class="grid g2" style="margin-top:26px">
     <div class="card creed">
       <h4 style="margin-top:0">在教義上</h4><p>他相信改革宗神學最能表達聖經的真理，所以尊重《威斯敏斯德信仰告白》以及大、小教理問答為教義標準。</p>
