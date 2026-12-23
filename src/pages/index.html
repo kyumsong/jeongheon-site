@@ -324,6 +324,15 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 .booksbtn.cbtn{margin-top:10px;background:#f6efe2;color:#1c2b48}.booksbtn.cbtn b{color:#1c2b48}
 .booksbtn .bnum{font-style:normal;font-weight:800;font-size:17px;background:var(--navy-d);color:var(--gold-l);padding:1px 10px;border-radius:999px;margin:0 2px;white-space:nowrap;opacity:1}
 .booksbtn span{opacity:1}
+/* 첫 화면: 제목 옆 무료 읽기 버튼, 아래 저자·후원 버튼 */
+.h1row{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.h1row h1{margin-right:0}
+.readfree{flex:none;max-width:210px;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.35;padding:13px 20px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.readfree:hover{filter:brightness(1.08)}
+.pills{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.pills a{display:block;text-align:center;padding:13px 16px;border-radius:14px;border:1.5px solid var(--gold);color:var(--gold-l);text-decoration:none;font-weight:700;font-size:16px;background:rgba(201,169,110,.08)}
+.pills a:hover{background:rgba(201,169,110,.2);color:#fff}
+@media (max-width:860px){.h1row{flex-direction:column;align-items:flex-start;gap:12px}.readfree{max-width:none;padding:11px 18px;font-size:15px}}
 </style>
 </head>
 <body>
@@ -335,7 +344,7 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
       <div class="cover"><img src="covers/ko-vol000.jpg" alt="페이스빌더 양육 시스템 소개" width="640" height="1024"><div class="badge"><b>무료</b><small>FREE</small></div></div>
       <div>
         <div class="eyebrow">VOL.000 · 목회자와 지도자를 위한 안내서</div>
-        <h1>페이스빌더 <br>양육 시스템 소개</h1>
+        <div class="h1row"><h1>페이스빌더 <br>양육 시스템 소개</h1><a class="readfree" href="https://play.google.com/store/books/details?id=CeotEgAAQBAJ" target="_blank" rel="noopener">구글 플레이 북스에서 무료로 읽기</a></div>
         <p class="sub">왜, 무엇을, 어떻게 양육해야 하는가</p>
         <div class="qs">
           <a href="why/"><b>왜</b><span>교회는 왜 양육해야 하는가</span><i>→</i></a>
@@ -344,7 +353,7 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
         </div>
         <a class="booksbtn" href="books/"><b>페이스빌더 교재 보기</b><span>새가족 과정부터 고급 과정까지 <em class="bnum">79권</em></span><i>→</i></a>
         <a class="booksbtn cbtn" href="about/consulting/"><b>양육 컨설팅으로 섬깁니다</b><span>작은 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다</span><i>→</i></a>
-        <div class="mini"><a href="https://play.google.com/store/books/details?id=CeotEgAAQBAJ" target="_blank" rel="noopener">구글 플레이 북스에서 무료로 읽기</a><a href="vol000/">책 소개와 목차</a><a href="about/">저자 소개 · 후원</a></div>
+        <div class="pills"><a href="about/author/">저자 소개</a><a href="about/support/">후원하기</a></div>
       </div>
     </div>
   </div>

@@ -142,6 +142,8 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
   bs.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-k'),b)})});})();</script>`;
   }
 
+  // 첫 화면 아래 두 버튼(저자 소개 · 후원)
+  const HOME_BTN = { ko: ['저자 소개', '후원하기'], en: ['About the author', 'Support the ministry'], ja: ['著者紹介', 'この働きを支援する'], 'zh-hant': ['作者介紹', '支持這事工'], 'zh-hans': ['作者介绍', '支持这事工'], ar: ['عن المؤلف', 'ادعم الخدمة'], es: ['Acerca del autor', 'Apoya el ministerio'] };
   // ---------- 첫 화면 ----------
   function index() {
     const x = ctx('');
@@ -154,14 +156,14 @@ ${langs(x)}
       <div class="cover"><img src="${x.R}${P.cover}" alt="${esc(P.title0)}" width="640" height="${P.coverH}"><div class="badge"><b>${P.ui.free}</b><small>FREE</small></div></div>
       <div>
         <div class="eyebrow">${P.ui.kicker}</div>
-        <h1>${P.title0Html}</h1>
+        <div class="h1row"><h1>${P.title0Html}</h1><a class="readfree" href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a></div>
         <p class="sub">${P.sub0}</p>
         <div class="qs">
           ${P.parts.slice(0, 3).map((p) => `<a href="${x.L}${p.id}/"><b>${p.q}</b><span>${p.qt}</span><i>→</i></a>`).join('\n          ')}
         </div>
         <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL).replace(/[0-9٠-٩]+\s?(권|冊|本|books|libros|كتابًا)?/, (m) => `<em class="bnum">${m}</em>`)}</span><i>→</i></a>${(() => { const c = P.parts.flatMap((pt) => pt.leaves).find((l) => l.slug === 'consulting'); return c ? `
         <a class="booksbtn cbtn" href="${x.L}about/consulting/"><b>${P.ui.consultBtn || c.t}</b><span>${P.ui.consultSub || c.one}</span><i>→</i></a>` : ''; })()}
-        <div class="mini"><a href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a><a href="${x.L}vol000/">${P.ui.bookIntro}</a><a href="${x.L}about/">${P.ui.aboutLink}</a></div>
+        <div class="pills"><a href="${x.L}about/author/">${HOME_BTN[P.code][0]}</a><a href="${x.L}about/support/">${HOME_BTN[P.code][1]}</a></div>
       </div>
     </div>
   </div>

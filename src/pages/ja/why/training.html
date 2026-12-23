@@ -323,6 +323,15 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 .booksbtn.cbtn{margin-top:10px;background:#f6efe2;color:#1c2b48}.booksbtn.cbtn b{color:#1c2b48}
 .booksbtn .bnum{font-style:normal;font-weight:800;font-size:17px;background:var(--navy-d);color:var(--gold-l);padding:1px 10px;border-radius:999px;margin:0 2px;white-space:nowrap;opacity:1}
 .booksbtn span{opacity:1}
+/* 첫 화면: 제목 옆 무료 읽기 버튼, 아래 저자·후원 버튼 */
+.h1row{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.h1row h1{margin-right:0}
+.readfree{flex:none;max-width:210px;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.35;padding:13px 20px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.readfree:hover{filter:brightness(1.08)}
+.pills{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.pills a{display:block;text-align:center;padding:13px 16px;border-radius:14px;border:1.5px solid var(--gold);color:var(--gold-l);text-decoration:none;font-weight:700;font-size:16px;background:rgba(201,169,110,.08)}
+.pills a:hover{background:rgba(201,169,110,.2);color:#fff}
+@media (max-width:860px){.h1row{flex-direction:column;align-items:flex-start;gap:12px}.readfree{max-width:none;padding:11px 18px;font-size:15px}}
 body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-template-columns:128px 1fr 24px}.qs b{font-size:25px}@media (max-width:860px){.qs a{grid-template-columns:96px 1fr 18px}.qs b{font-size:19px}}</style>
 </head>
 <body><div class="langbar" dir="ltr"><div class="wrap"><a href="../../../why/training/" lang="ko" onclick="try{localStorage.setItem('fbLang','ko')}catch(e){}">한국어</a><a href="../../../en/why/training/" lang="en" onclick="try{localStorage.setItem('fbLang','en')}catch(e){}">English</a><a href="../../../ja/why/training/" class="on" aria-current="true" lang="ja" onclick="try{localStorage.setItem('fbLang','ja')}catch(e){}">日本語</a><a href="../../../zh-hant/why/training/" lang="zh-Hant" onclick="try{localStorage.setItem('fbLang','zh-hant')}catch(e){}">繁體中文</a><a href="../../../zh-hans/why/training/" lang="zh-Hans" onclick="try{localStorage.setItem('fbLang','zh-hans')}catch(e){}">简体中文</a><a href="../../../ar/why/training/" lang="ar" dir="rtl" onclick="try{localStorage.setItem('fbLang','ar')}catch(e){}">العربية</a><a href="../../../es/why/training/" lang="es" onclick="try{localStorage.setItem('fbLang','es')}catch(e){}">Español</a></div></div>

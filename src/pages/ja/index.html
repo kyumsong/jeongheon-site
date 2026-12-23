@@ -323,6 +323,15 @@ header.top nav details.langs .lmenu a.on,.intro details.langs .lmenu a.on{backgr
 .booksbtn.cbtn{margin-top:10px;background:#f6efe2;color:#1c2b48}.booksbtn.cbtn b{color:#1c2b48}
 .booksbtn .bnum{font-style:normal;font-weight:800;font-size:17px;background:var(--navy-d);color:var(--gold-l);padding:1px 10px;border-radius:999px;margin:0 2px;white-space:nowrap;opacity:1}
 .booksbtn span{opacity:1}
+/* 첫 화면: 제목 옆 무료 읽기 버튼, 아래 저자·후원 버튼 */
+.h1row{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.h1row h1{margin-right:0}
+.readfree{flex:none;max-width:210px;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.35;padding:13px 20px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.readfree:hover{filter:brightness(1.08)}
+.pills{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px}
+.pills a{display:block;text-align:center;padding:13px 16px;border-radius:14px;border:1.5px solid var(--gold);color:var(--gold-l);text-decoration:none;font-weight:700;font-size:16px;background:rgba(201,169,110,.08)}
+.pills a:hover{background:rgba(201,169,110,.2);color:#fff}
+@media (max-width:860px){.h1row{flex-direction:column;align-items:flex-start;gap:12px}.readfree{max-width:none;padding:11px 18px;font-size:15px}}
 body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-template-columns:128px 1fr 24px}.qs b{font-size:25px}@media (max-width:860px){.qs a{grid-template-columns:96px 1fr 18px}.qs b{font-size:19px}}</style>
 </head>
 <body>
@@ -334,7 +343,7 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
       <div class="cover"><img src="../covers/ja-vol000.jpg" alt="フェイスビルダー育成の道" width="640" height="1024"><div class="badge"><b>無料</b><small>FREE</small></div></div>
       <div>
         <div class="eyebrow">VOL.000 · 牧師とリーダーのための手引き</div>
-        <h1>フェイスビルダー<br>育成の道</h1>
+        <div class="h1row"><h1>フェイスビルダー<br>育成の道</h1><a class="readfree" href="https://play.google.com/store/books/details?id=SPo8EgAAQBAJ" target="_blank" rel="noopener">Google Play ブックスで無料で読む</a></div>
         <p class="sub">なぜ、何を、どのように育成するのか</p>
         <div class="qs">
           <a href="../ja/why/"><b>なぜ</b><span>教会は、なぜ弟子を作らなければならないのか</span><i>→</i></a>
@@ -343,7 +352,7 @@ body{word-break:normal;line-break:strict;overflow-wrap:anywhere}.qs a{grid-templ
         </div>
         <a class="booksbtn" href="../ja/books/"><b>フェイスビルダーの本を見る</b><span>新来会者コースから上級コースまで<em class="bnum">79冊</em></span><i>→</i></a>
         <a class="booksbtn cbtn" href="../ja/about/consulting/"><b>育成コンサルティングで教会に仕えます</b><span>小さな教会と宣教地の教会が自ら信徒を育てられるよう、そばで支えます</span><i>→</i></a>
-        <div class="mini"><a href="https://play.google.com/store/books/details?id=SPo8EgAAQBAJ" target="_blank" rel="noopener">Google Play ブックスで無料で読む</a><a href="../ja/vol000/">本の紹介と目次</a><a href="../ja/about/">著者紹介</a></div>
+        <div class="pills"><a href="../ja/about/author/">著者紹介</a><a href="../ja/about/support/">この働きを支援する</a></div>
       </div>
     </div>
   </div>
