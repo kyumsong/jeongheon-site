@@ -153,10 +153,10 @@ ${langs(x)}
   <div class="wrap">
     <div class="who"><a href="${x.L}about/author/">${P.ui.whoName}</a> · <a href="${x.L}about/author/#publisher">${P.ui.whoPub}</a></div>
     <div class="in">
-      <div class="cover"><img src="${x.R}${P.cover}" alt="${esc(P.title0)}" width="640" height="${P.coverH}"><div class="badge"><b>${P.ui.free}</b><small>FREE</small></div></div>
+      <div class="coverbox"><div class="cover"><img src="${x.R}${P.cover}" alt="${esc(P.title0)}" width="640" height="${P.coverH}"><div class="badge"><b>${P.ui.free}</b><small>FREE</small></div></div><a class="readfree" href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a></div>
       <div>
         <div class="eyebrow">${P.ui.kicker}</div>
-        <div class="h1row"><h1>${P.title0Html}</h1><a class="readfree" href="${P.play0}" target="_blank" rel="noopener">${P.ui.readFree}</a></div>
+        <h1>${P.title0Html}</h1>
         <p class="sub">${P.sub0}</p>
         <div class="qs">
           ${P.parts.slice(0, 3).map((p) => `<a href="${x.L}${p.id}/"><b>${p.q}</b><span>${p.qt}</span><i>→</i></a>`).join('\n          ')}
