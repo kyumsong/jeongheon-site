@@ -312,7 +312,7 @@ export default {
 
   <div class="card" style="margin-top:26px">
     <div class="k">비용</div><h4>후원으로 함께하는 컨설팅</h4>
-    <p>양육 컨설팅의 비용은 따로 정하지 않습니다. 대신 컨설팅을 받는 교회와 선교사께 <b>연간 정기 후원(후원회원)</b>으로 함께해 주시기를 부탁드립니다. 값을 치르고 시작한 배움이 끝까지 이어지고 실제 열매로 맺히듯, 후원으로 함께하는 컨설팅이 서로에게 더 책임 있는 동행이 되기 때문입니다. 그리고 그 후원은 다시 교재 집필과 선교지 번역으로 흘러가, 또 다른 교회를 세우는 데 쓰입니다. <a href="${x.L}about/support/#members">연간 정기 후원 안내 보기 →</a></p>
+    <p>양육 컨설팅은 비용을 따로 정하지 않고, <b>페이스빌더 사역을 위한 후원금</b>으로 대신합니다. 일시 후원이든 정기 후원이든, 교회와 선교지의 형편에 맞게 정해 주시면 됩니다. 값을 치르고 시작한 배움이 끝까지 이어지고 열매로 맺히듯, 후원으로 함께하는 컨설팅은 서로에게 더 책임 있는 동행이 됩니다. 그리고 그 후원은 다시 교재 집필과 선교지 번역으로 흘러가, 또 다른 교회를 세우는 데 쓰입니다. <a href="${x.L}about/support/">후원 방법 보기 →</a></p>
   </div>
 
   <div class="card" style="margin-top:18px">
@@ -361,7 +361,7 @@ export default {
     <p style="margin-top:12px">메모란: <b>성함+후원</b>(일시 후원) · <b>성함+회원</b>(연간 정기 후원) · <b>성함+출판</b>(출판 후원)</p>
     <button class="btn navy" style="margin-top:16px" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText('우리은행 1005-904-907581 페이스빌더').then(function(){b.textContent='계좌번호가 복사되었습니다'},function(){})">계좌번호 복사하기</button>
   </div>
-  <p style="margin-top:16px">양육 컨설팅을 받으시는 교회와 선교사께는 연간 정기 후원으로 함께해 주시기를 부탁드립니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p>
+  <p style="margin-top:16px">양육 컨설팅을 받으시는 교회와 선교사께서는 형편에 맞게 일시 후원이나 정기 후원으로 함께해 주시면 감사하겠습니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p>
   <p class="lead" style="margin-top:22px"><b>관심과 기도, 그리고 일독과 전파를 부탁드립니다. 감사합니다.</b></p>
 </div></section>` },
       { slug: 'contact', ch: '연락', t: '교재 구입과 문의', one: '교재 찾는 법, 교회 교재 사용 문의', html: () => `<section class="blk alt" id="contact"><div class="wrap">
