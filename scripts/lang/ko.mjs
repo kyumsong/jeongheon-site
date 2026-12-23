@@ -282,6 +282,49 @@ export default {
     </div>
   </div>
 </div></section>` },
+      { slug: 'consulting', ch: '양육 컨설팅', t: '양육 컨설팅', one: '작은 교회와 선교지 교회가 스스로 성도를 세우도록 곁에서 돕습니다', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+  <div class="eyebrow">양육 컨설팅</div>
+  <h3 class="t">작은 교회가 스스로 성도를 세우도록</h3>
+  <p class="lead">교재가 있어도 "우리 교회에서는 어떻게 하지?"라는 질문 앞에서 멈추는 경우가 많습니다. 양육 컨설팅은 바로 그 질문에 답하는 일입니다. 교회의 형편을 함께 살피고, 그 교회가 실제로 돌릴 수 있는 최소한의 양육 시스템을 세우며, 그 시스템을 감당할 첫 일꾼들을 세우기까지 곁에서 돕습니다.</p>
+
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><div class="k">누구를 위한 컨설팅인가 ①</div><h4>개척교회·중소형교회 담임목사</h4><p>한국 교회의 대부분은 담임목사 한 사람이 설교와 심방과 행정을 거의 다 감당하는 교회입니다. 이런 교회에 부족한 것은 자료보다 시간과 사람입니다. 그래서 무엇을 빼고 무엇을 남길지 함께 정리하고, 이미 있는 모임 위에 양육을 얹는 길을 찾습니다.</p></div>
+    <div class="card"><div class="k">누구를 위한 컨설팅인가 ②</div><h4>교회를 세우는 선교사</h4><p>선교사는 복음만 전하는 사람이 아니라, 결국 교회를 세우고 목회하는 사람입니다. 복음을 전한 뒤에 "이제 이들을 어떻게 세울 것인가"에서 막히는 경우가 많습니다. 페이스빌더 교재는 영어·일본어·중국어·아랍어·스페인어로도 나와 있으므로, 현지 지도자에게 현지어 교재를 건네며 양육을 시작하도록 돕습니다.</p></div>
+  </div>
+
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">무엇을 돕는가</h4>
+  <ol class="steps">
+    <li><b>진단</b> — 교회의 규모, 지금 있는 모임과 프로그램, 일꾼의 형편을 함께 살핍니다.</li>
+    <li><b>설계</b> — 그 교회에 맞는 최소한의 양육 시스템을 그립니다. 무엇을 내려놓을지, 설교 나눔 소그룹 위에 양육을 어떻게 세울지, 로드맵의 어느 과정에서 시작할지를 정합니다.</li>
+    <li><b>세움</b> — 시스템을 감당할 첫 양육 인도자 두세 사람을 함께 세웁니다. 다시 말해, 목회자 혼자 끌고 가는 양육이 아니라 성도가 성도를 세우는 양육으로 옮겨 가도록 돕습니다.</li>
+    <li><b>점검</b> — 정해진 간격으로 진행을 함께 돌아보고, 다음 단계를 정합니다.</li>
+  </ol>
+
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">이런 방식으로 도울 수 있습니다</h4>
+  <p style="margin-top:8px">아래 방식을 한꺼번에 진행하는 것이 아닙니다. 교회와 선교지의 형편을 듣고, 그에 맞는 방식을 함께 골라 시작합니다.</p>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><div class="k">입문</div><h4>목회자 세미나</h4><p>왜 양육해야 하는지, 무엇을 어떤 순서로 가르칠지, 작은 교회에서 어떻게 시작할지를 하루 동안 나눕니다. 『${TITLE0}』의 내용을 바탕으로 합니다.</p></div>
+    <div class="card"><div class="k">함께 가는 과정</div><h4>목회자 모임</h4><p>네다섯 명의 목회자가 몇 달 동안 함께 모여, 각자의 교회에 양육 시스템을 세워 가며 서로 배우고 점검합니다.</p></div>
+    <div class="card"><div class="k">개별 교회</div><h4>동행 컨설팅</h4><p>한 교회와 3–6개월 동안 함께하며 진단과 설계, 첫 인도자 훈련, 점검까지 이어 갑니다.</p></div>
+    <div class="card"><div class="k">선교지</div><h4>선교사 온라인 컨설팅</h4><p>거리의 제약이 없도록 온라인으로 진행합니다. 선교사가 현지 지도자를 양육 인도자로 세우는 데 초점을 둡니다.</p></div>
+  </div>
+
+  <div class="card" style="margin-top:26px">
+    <div class="k">비용</div><h4>후원으로 함께하는 컨설팅</h4>
+    <p>양육 컨설팅의 비용은 따로 정하지 않습니다. 대신 컨설팅을 받는 교회와 선교사께 <b>페이스빌더 연 후원회원</b>으로 함께해 주시기를 부탁드립니다. 값을 치르고 시작한 배움이 끝까지 이어지고 실제 열매로 맺히듯, 후원으로 함께하는 컨설팅이 서로에게 더 책임 있는 동행이 되기 때문입니다. 그리고 그 후원은 다시 교재 집필과 선교지 번역으로 흘러가, 또 다른 교회를 세우는 데 쓰입니다. <a href="${x.L}about/support/">후원회원 안내 보기 →</a></p>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <div class="k">컨설턴트</div><h4>송정헌 목사</h4>
+    <p>사랑의교회 국제제자훈련원에서 교회 컨설팅을 맡았고, CAL 세미나에서 귀납적 성경공부를 가르쳤습니다. 개척교회 담임, 캐나다 이민교회의 양육 담당, 전주북문교회 담임목사로 섬기며 작은 교회와 이민교회와 지역 교회의 양육을 모두 경험했습니다. 지금은 청목원에서 목회자들을 가르치며, 페이스빌더 양육 교재 ${x.TOTAL.books}권을 썼습니다. <a href="${x.L}about/author/">저자 소개 보기 →</a></p>
+  </div>
+
+  <div style="margin-top:30px;text-align:center">
+    <p class="lead">상담과 문의는 이메일로 받습니다. 교회(또는 선교지)의 형편과 궁금하신 점을 간단히 적어 보내 주세요.</p>
+    <a class="btn red" style="margin-top:12px" href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('양육 컨설팅 문의')}">faithbuilder.kr@gmail.com</a>
+    <a class="btn ghost" href="${x.L}what/roadmap/">양육 로드맵 보기</a>
+  </div>
+</div></section>` },
       { slug: 'sermons', ch: '설교', t: '설교', one: '유튜브에서 듣는 설교', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">SERMONS</div>
   <h3 class="t">설교</h3>
@@ -292,16 +335,35 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">유튜브에서 설교 더 보기</a>
 </div></section>` },
-      { slug: 'support', ch: '후원', t: '문서 선교에 함께해 주세요', one: '후원 계좌와 후원 방법', html: () => `<section class="blk" id="support"><div class="wrap">
+      { slug: 'support', ch: '후원', t: '문서 선교에 함께해 주세요', one: '연 후원회원 모집, 후원 계좌와 후원 방법', html: (x) => `<section class="blk" id="support"><div class="wrap">
   <div class="eyebrow">SUPPORT</div>
   <h3 class="t">문서 선교에 함께해 주세요</h3>
-  <p class="lead">바른 신학에 기초한 신앙 서적이 널리 보급되도록, 문서 선교 사역에 함께해 주실 분들의 후원을 받습니다. 후원금은 집필·연구와 전자책 제작, 그리고 <b>선교지 언어 번역과 무상 보급</b>, 앞으로의 종이책 발간에 투명하게 사용됩니다.</p>
-  <div class="card" style="margin-top:24px;border:2px solid var(--gold)">
+  <p class="lead">바른 신학에 기초한 신앙 서적이 널리 보급되도록, 문서 선교 사역에 함께해 주실 분들의 후원을 받습니다. 후원금은 집필·연구와 전자책 제작, 그리고 <b>선교지 언어 번역과 보급</b>, 앞으로의 종이책 발간에 투명하게 사용됩니다.</p>
+
+  <div class="card" id="members" style="margin-top:24px;scroll-margin-top:80px">
+    <div class="k">연 후원회원 모집</div>
+    <h4 style="font-size:23px;margin-top:6px">페이스빌더 연 후원회원이 되어 주세요</h4>
+    <p>한 해 단위로 페이스빌더 사역에 함께하는 후원회원을 모십니다. 개인과 교회 모두 회원이 될 수 있습니다.</p>
+    <div class="grid g3" style="margin-top:14px">
+      <div><b>연회비</b><p>연 12만 원(한 달 1만 원 꼴)부터 형편에 맞게 정하실 수 있습니다. 한 번에 내셔도 되고, 매달 나누어 내셔도 됩니다.</p></div>
+      <div><b>회원께 드리는 것</b><p>새 교재 출간 소식과 사역 기도 제목을 보내 드리고, 한 해에 한 번 사역 보고를 드립니다.</p></div>
+      <div><b>교회 회원</b><p>양육 컨설팅을 받는 교회와 선교사께는 연 후원회원으로 함께해 주시기를 부탁드립니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p></div>
+    </div>
+    <p style="margin-top:14px"><b>가입 방법</b> — 아래 계좌로 회비를 보내시고, 메모란에 <b>성함+회원</b>을 적어 주십시오(예: 홍길동회원). 그리고 성함(교회명)과 연락처를 <a href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('페이스빌더 연 후원회원 가입')}">faithbuilder.kr@gmail.com</a>으로 알려 주시면 소식을 보내 드립니다.</p>
+  </div>
+
+  <div class="card" style="margin-top:18px;border:2px solid var(--gold)">
     <div class="k">후원 계좌</div>
     <h4 style="font-size:24px;margin-top:6px">우리은행 1005-904-907581</h4>
     <p style="font-size:17px">예금주: 페이스빌더</p>
-    <p style="margin-top:12px">입금하실 때 메모란에 <b>성함+후원</b> 또는 <b>성함+출판</b>을 적어 주십시오. (예: 홍길동후원)</p>
+    <p style="margin-top:12px">입금하실 때 메모란에 <b>성함+회원</b>(연 후원회원), <b>성함+후원</b>(일반 후원) 또는 <b>성함+출판</b>을 적어 주십시오. (예: 홍길동후원)</p>
     <button class="btn navy" style="margin-top:16px" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText('우리은행 1005-904-907581 페이스빌더').then(function(){b.textContent='계좌번호가 복사되었습니다'},function(){})">계좌번호 복사하기</button>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <div class="k">해외에서 후원하실 때</div>
+    <h4>페이팔(PayPal)로 후원하기</h4>
+    <p>해외에 계신 분이나 선교사님은 페이팔 계정 또는 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
+    <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a>
   </div>
   <p class="lead" style="margin-top:22px"><b>관심과 기도, 그리고 일독과 전파를 부탁드립니다. 감사합니다.</b></p>
 </div></section>` },

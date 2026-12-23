@@ -274,6 +274,26 @@ export default {
     </div>
   </div>
 </div></section>` },
+      { slug: 'consulting', ch: 'Consultoría', t: 'Consultoría de discipulado', one: 'Acompañamos a iglesias pequeñas y a iglesias del campo misionero para que edifiquen a su propia gente', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+  <div class="eyebrow">CONSULTORÍA DE DISCIPULADO</div>
+  <h3 class="t">Para que la iglesia edifique a su propia gente</h3>
+  <p class="lead">Muchos pastores y misioneros tienen buenos materiales, pero se detienen ante la pregunta: «¿Cómo lo hacemos realmente en nuestra iglesia?». La consultoría de discipulado responde precisamente a esa pregunta. Miramos juntos la situación de tu iglesia, diseñamos un sistema mínimo de discipulado que tu iglesia pueda sostener de verdad, y te acompañamos hasta que se levanten los primeros líderes que lo llevarán adelante.</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><div class="k">PARA QUIÉN ①</div><h4>Misioneros que plantan iglesias</h4><p>Los misioneros no solo anuncian el evangelio; al final plantan iglesias y las pastorean. Muchos se quedan detenidos en la siguiente pregunta: «Ahora, ¿cómo edificamos a estos nuevos creyentes?». Los libros Faith Builder están disponibles en español, inglés, japonés, chino y árabe, así que puedes entregar a los líderes locales libros en su propio idioma y comenzar.</p></div>
+    <div class="card"><div class="k">PARA QUIÉN ②</div><h4>Pastores de iglesias pequeñas y medianas</h4><p>En la mayoría de las iglesias, un solo pastor lleva casi solo la predicación, las visitas y la administración. Lo que a esas iglesias les falta no son materiales, sino tiempo y personas. Por eso ordenamos juntos qué dejar y qué conservar, y buscamos la manera de edificar el discipulado sobre las reuniones que ya existen.</p></div>
+  </div>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">En qué ayudamos</h4>
+  <ol class="steps"><li><b>Diagnóstico</b> — Miramos juntos el tamaño de tu iglesia o campo, las reuniones que ya tienen y las personas disponibles.</li><li><b>Diseño</b> — Dibujamos un sistema mínimo de discipulado a tu medida: qué dejar, cómo edificar el discipulado sobre un grupo de conversación sobre el sermón y en qué parte de la ruta comenzar.</li><li><b>Levantar</b> — Levantamos juntos a los primeros dos o tres líderes de discipulado. En otras palabras, te ayudamos a pasar de un pastor que lo carga todo solo a creyentes que edifican a otros creyentes.</li><li><b>Revisión</b> — Cada cierto tiempo revisamos juntos el avance y decidimos el siguiente paso.</li></ol>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">Así podemos ayudarte</h4>
+  <p style="margin-top:8px">No se hacen todas a la vez. Escuchamos tu situación y elegimos juntos la forma que mejor encaja.</p>
+  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">CAMPO MISIONERO</div><h4>Consultoría en línea para misioneros</h4><p>Se realiza en línea para que la distancia no sea un obstáculo, y se enfoca en ayudar a los misioneros a levantar líderes locales como líderes de discipulado.</p></div><div class="card"><div class="k">UNA IGLESIA</div><h4>Consultoría de acompañamiento</h4><p>Caminamos con una iglesia de tres a seis meses, desde el diagnóstico y el diseño hasta la formación de los primeros líderes y la revisión.</p></div><div class="card"><div class="k">JUNTOS</div><h4>Grupo de pastores</h4><p>Cuatro o cinco pastores se reúnen durante varios meses, edificando sistemas de discipulado en sus iglesias mientras aprenden unos de otros y se acompañan.</p></div><div class="card"><div class="k">INTRODUCCIÓN</div><h4>Seminario</h4><p>Un día para compartir por qué discipulamos, qué enseñar y en qué orden, y cómo puede comenzar una iglesia pequeña, basado en El camino de discipulado Faith Builder.</p></div></div>
+  <div class="card" style="margin-top:26px"><div class="k">COSTO</div><h4>Una consultoría en colaboración</h4><p>La consultoría de discipulado no tiene una tarifa fija. En su lugar, pedimos a las iglesias y a los misioneros que la reciben que se unan como colaboradores anuales de Editorial Faith Builder. Así como el aprendizaje que cuesta algo se lleva hasta el final, una consultoría compartida en colaboración se vuelve un camino más comprometido para ambos. Y tu ofrenda vuelve a la escritura y la traducción de libros que edifican a otras iglesias. <a href="${x.L}about/support/">Sobre las ofrendas →</a></p></div>
+  <div style="margin-top:30px;text-align:center">
+    <p class="lead">Recibimos solicitudes por correo electrónico. Escríbenos brevemente sobre tu iglesia o campo y tus preguntas.</p>
+    <a class="btn red" style="margin-top:12px" href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('Consultoría de discipulado')}">faithbuilder.kr@gmail.com</a>
+    <a class="btn ghost" href="${x.L}what/roadmap/">Ver la ruta</a>
+  </div>
+</div></section>` },
       { slug: 'sermons', ch: 'Sermones', t: 'Sermones', one: 'Sermones en YouTube (en coreano)', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">SERMONES</div>
   <h3 class="t">Sermones</h3>
@@ -285,16 +305,20 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">Más sermones en YouTube</a>
 </div></section>` },
-      { slug: 'support', ch: 'Apoyo', t: 'Colabora con nosotros', one: 'Orar, leer, compartir y apoyar la traducción', html: () => `<section class="blk" id="support"><div class="wrap">
+      { slug: 'support', ch: 'Apoyo', t: 'Colabora con nosotros', one: 'Orar, leer, compartir y apoyar la traducción', html: (x) => `<section class="blk" id="support"><div class="wrap">
   <div class="eyebrow">APOYO</div>
   <h3 class="t">Colabora con nosotros</h3>
-  <p class="lead">Editorial Faith Builder es un ministerio de literatura cristiana. Estamos traduciendo los libros a los idiomas de los campos misioneros y ofreciéndolos, para que los líderes locales sean discipulados con la Palabra. Tu apoyo se usa para la escritura y la investigación, la producción de libros electrónicos, la traducción para los campos misioneros y futuras ediciones impresas.</p>
-  <div class="grid g3" style="margin-top:22px">
-    <div class="card"><div class="k">ORACIÓN</div><h4>Ora por este ministerio</h4><p>Ora para que estos libros ayuden a las iglesias y a los misioneros a edificar a los creyentes como discípulos y testigos de Cristo.</p></div>
-    <div class="card"><div class="k">LEER Y COMPARTIR</div><h4>Léelos y pásalos a otros</h4><p>Lee los libros, úsalos en tu grupo pequeño y cuéntaselo a pastores y misioneros que puedan necesitarlos.</p></div>
-    <div class="card"><div class="k">OFRENDA</div><h4>Apoya la traducción</h4><p>Si deseas ofrendar, especialmente para la traducción en los campos misioneros, escríbenos y te diremos cómo hacerlo.</p></div>
+  <p class="lead">Editorial Faith Builder es un ministerio de literatura cristiana. Estamos traduciendo los libros a los idiomas de los campos misioneros para que los líderes locales sean discipulados con la Palabra. Tus ofrendas se usan para la escritura y la investigación, la producción de libros electrónicos, la traducción para los campos misioneros y futuras ediciones impresas.</p>
+  <div class="card" style="margin-top:24px;border:2px solid var(--gold)">
+    <div class="k">PAYPAL</div>
+    <h4 style="font-size:23px;margin-top:6px">Ofrenda en línea con PayPal</h4>
+    <p>Puedes ofrendar con una cuenta de PayPal o con tarjeta de crédito o débito. Escribe la cantidad que desees.</p>
+    <a class="btn red" style="margin-top:14px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">Ofrendar con PayPal</a>
+    <p class="small" style="margin-top:12px">Editorial Faith Builder es una editorial registrada en Corea, por lo que las ofrendas no son deducibles de impuestos. Para ofrendas mayores o transferencias bancarias, escríbenos.</p>
   </div>
-  <p class="lead" style="margin-top:22px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
+  <div class="card" id="members" style="margin-top:18px;scroll-margin-top:80px"><div class="k">COLABORADORES ANUALES</div><h4>Hazte colaborador anual</h4><p>Damos la bienvenida a colaboradores que acompañan el ministerio año tras año, tanto personas como iglesias. Ofrenda una vez al año por PayPal la cantidad que elijas y luego avísanos tu nombre (o el de tu iglesia) por correo. Te enviaremos noticias de nuevos libros y motivos de oración, y un informe del ministerio una vez al año.</p></div>
+  <div class="grid g3" style="margin-top:18px"><div class="card"><div class="k">ORACIÓN</div><h4>Ora por este ministerio</h4><p>Ora para que estos libros ayuden a las iglesias y a los misioneros a edificar a los creyentes como discípulos y testigos de Cristo.</p></div><div class="card"><div class="k">LEER Y COMPARTIR</div><h4>Léelos y pásalos a otros</h4><p>Lee los libros, úsalos en tu grupo pequeño y cuéntaselo a pastores y misioneros que puedan necesitarlos.</p></div><div class="card"><div class="k">CONSULTORÍA</div><h4>Consultoría de discipulado</h4><p>Las iglesias y los misioneros que reciben consultoría nos acompañan como colaboradores anuales. <a href="${x.L}about/consulting/">Ver la consultoría →</a></p></div></div>
+  <p class="lead" style="margin-top:22px">Contacto: <a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
 </div></section>` },
       { slug: 'contact', ch: 'Contacto', t: 'Encontrar los libros y contacto', one: 'Cómo encontrar los libros; usarlos en tu iglesia', html: () => `<section class="blk alt" id="contact"><div class="wrap">
   <div class="eyebrow">CONTACTO</div>

@@ -275,6 +275,26 @@ export default {
     </div>
   </div>
 </div></section>` },
+      { slug: 'consulting', ch: '栽培諮詢', t: '栽培諮詢', one: '在旁陪伴小教會和宣教工場的教會，使他們能自己建立信徒', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+  <div class="eyebrow">栽培諮詢</div>
+  <h3 class="t">使教會能自己建立信徒</h3>
+  <p class="lead">即使有好的教材，許多牧師和宣教士還是停在「在我們的教會裡實際要怎麼做？」這個問題面前。栽培諮詢正是回答這個問題的事工：一起察看教會的處境，設計一個教會真正能持續運作的最基本栽培系統，並在旁陪伴，直到承擔這系統的第一批同工被興起。</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><div class="k">對象 ①</div><h4>建立教會的宣教士</h4><p>宣教士不只是傳福音的人，最終也是建立教會、牧養教會的人。許多宣教士在傳福音之後，卡在「現在要怎樣建立這些人？」的問題上。Faith Builder的書也有英文、日文、中文、阿拉伯文和西班牙文版，所以我們幫助您把當地語言的書交給當地領袖，開始栽培。</p></div>
+    <div class="card"><div class="k">對象 ②</div><h4>中小型教會的主任牧師</h4><p>在大多數教會裡，一位牧師幾乎獨自承擔講道、探訪和行政。這樣的教會缺少的不是資料，而是時間和人。所以我們一起整理要放下什麼、保留什麼，並找出在已有的聚會上建立栽培的道路。</p></div>
+  </div>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">我們幫助什麼</h4>
+  <ol class="steps"><li><b>診斷</b> — 一起察看教會或工場的規模、現有的聚會和同工的情況。</li><li><b>設計</b> — 畫出適合這間教會的最基本栽培系統：要放下什麼，怎樣在講道分享小組上建立栽培，從路線圖的哪裡開始。</li><li><b>興起</b> — 一起興起承擔這系統的頭兩三位栽培帶領者。換句話說，幫助教會從牧師一人拉著走的栽培，轉向信徒建立信徒的栽培。</li><li><b>檢討</b> — 按固定的間隔一起回顧進展，決定下一步。</li></ol>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">我們可以這樣幫助您</h4>
+  <p style="margin-top:8px">這些方式不是一次全部進行。我們先聽您的處境，再一起選擇合適的方式開始。</p>
+  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">宣教工場</div><h4>宣教士線上諮詢</h4><p>以線上方式進行，不受距離限制，重點在幫助宣教士把當地領袖興起為栽培帶領者。</p></div><div class="card"><div class="k">一間教會</div><h4>陪伴諮詢</h4><p>與一間教會同行三到六個月，從診斷和設計，到訓練第一批帶領者和檢討。</p></div><div class="card"><div class="k">一起同行</div><h4>牧師小組</h4><p>四五位牧師在幾個月中一起聚集，各自在教會裡建立栽培系統，彼此學習、彼此檢討。</p></div><div class="card"><div class="k">入門</div><h4>研討會</h4><p>用一天時間分享為什麼要栽培、要按什麼次序教導什麼、小教會可以怎樣開始，內容以《Faith Builder栽培系統簡介》為基礎。</p></div></div>
+  <div class="card" style="margin-top:26px"><div class="k">費用</div><h4>以奉獻同行的諮詢</h4><p>栽培諮詢不另訂費用。我們請接受諮詢的教會和宣教士成為Faith Builder的年度支持會員，與我們同行。就像付上代價開始的學習會堅持到底，以奉獻同行的諮詢，也會成為雙方更負責任的同行。而這些奉獻也會再流向寫作和翻譯，用來建立別的教會。 <a href="${x.L}about/support/">關於奉獻 →</a></p></div>
+  <div style="margin-top:30px;text-align:center">
+    <p class="lead">我們以電子郵件接受諮詢和詢問。請簡單寫下教會（或工場）的情況和您的問題。</p>
+    <a class="btn red" style="margin-top:12px" href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('栽培諮詢')}">faithbuilder.kr@gmail.com</a>
+    <a class="btn ghost" href="${x.L}what/roadmap/">看路線圖</a>
+  </div>
+</div></section>` },
       { slug: 'sermons', ch: '講道', t: '講道', one: '在YouTube上聽講道（韓文）', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">講道</div>
   <h3 class="t">講道</h3>
@@ -286,16 +306,20 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">在YouTube上看更多講道</a>
 </div></section>` },
-      { slug: 'support', ch: '支持', t: '與我們同工', one: '禱告、閱讀、分享，以及支持翻譯', html: () => `<section class="blk" id="support"><div class="wrap">
+      { slug: 'support', ch: '支持', t: '與我們同工', one: '禱告、閱讀、分享，以及支持翻譯', html: (x) => `<section class="blk" id="support"><div class="wrap">
   <div class="eyebrow">支持</div>
   <h3 class="t">與我們同工</h3>
-  <p class="lead">Faith Builder出版社是一個基督教文字事工機構。我們正把書翻譯成宣教工場的語言，並免費提供，使當地領袖能用神的話被栽培。您的支持將用於寫作與研究、電子書製作、宣教工場的翻譯，以及將來的紙本出版。</p>
-  <div class="grid g3" style="margin-top:22px">
-    <div class="card"><div class="k">禱告</div><h4>為這事工禱告</h4><p>請禱告，使這些書幫助教會和宣教士把信徒建立成基督的門徒和見證人。</p></div>
-    <div class="card"><div class="k">閱讀與分享</div><h4>閱讀並傳給別人</h4><p>請閱讀這些書、在您的小組中使用，並告訴可能需要它們的牧師和宣教士。</p></div>
-    <div class="card"><div class="k">奉獻</div><h4>支持翻譯</h4><p>如果您願意奉獻，特別是為宣教工場的翻譯，請寫信給我們，我們會告訴您方法。</p></div>
+  <p class="lead">Faith Builder出版社是一個基督教文字事工機構。我們正把書翻譯成宣教工場的語言，使當地領袖能用神的話被栽培。您的奉獻將用於寫作與研究、電子書製作、宣教工場的翻譯，以及將來的紙本出版。</p>
+  <div class="card" style="margin-top:24px;border:2px solid var(--gold)">
+    <div class="k">PAYPAL</div>
+    <h4 style="font-size:23px;margin-top:6px">透過PayPal線上奉獻</h4>
+    <p>您可以用PayPal帳戶或信用卡、簽帳卡奉獻，金額可自行填寫。</p>
+    <a class="btn red" style="margin-top:14px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">透過PayPal奉獻</a>
+    <p class="small" style="margin-top:12px">Faith Builder出版社是在韓國登記的出版社，因此奉獻不能用於抵稅。若想奉獻較大金額或以銀行匯款，請寫信給我們。</p>
   </div>
-  <p class="lead" style="margin-top:22px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
+  <div class="card" id="members" style="margin-top:18px;scroll-margin-top:80px"><div class="k">年度支持會員</div><h4>成為年度支持會員</h4><p>我們招募每年與這事工同行的支持會員，個人和教會都可以加入。每年一次透過PayPal奉獻您所定的金額，再用電子郵件告訴我們您的姓名（或教會名稱）。我們會寄給您新書出版的消息和代禱事項，並每年一次報告事工。</p></div>
+  <div class="grid g3" style="margin-top:18px"><div class="card"><div class="k">禱告</div><h4>為這事工禱告</h4><p>請禱告，使這些書幫助教會和宣教士把信徒建立成基督的門徒和見證人。</p></div><div class="card"><div class="k">閱讀與分享</div><h4>閱讀並傳給別人</h4><p>請閱讀這些書、在您的小組中使用，並告訴可能需要它們的牧師和宣教士。</p></div><div class="card"><div class="k">諮詢</div><h4>栽培諮詢</h4><p>接受諮詢的教會和宣教士，以年度支持會員的身分與我們同行。 <a href="${x.L}about/consulting/">看栽培諮詢 →</a></p></div></div>
+  <p class="lead" style="margin-top:22px">聯絡： <a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
 </div></section>` },
       { slug: 'contact', ch: '聯絡', t: '找書與聯絡', one: '怎樣找到這些書；在您的教會中使用', html: () => `<section class="blk alt" id="contact"><div class="wrap">
   <div class="eyebrow">聯絡</div>

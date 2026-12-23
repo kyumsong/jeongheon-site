@@ -273,6 +273,26 @@ export default {
     </div>
   </div>
 </div></section>` },
+      { slug: 'consulting', ch: 'Consulting', t: 'Discipleship Consulting', one: 'Helping small churches and mission churches build up their own people', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+  <div class="eyebrow">DISCIPLESHIP CONSULTING</div>
+  <h3 class="t">Helping churches build up their own people</h3>
+  <p class="lead">Many pastors and missionaries have good materials yet stop at the question, “How do we actually do this in our church?” Discipleship consulting answers that question. We look at your situation together, design a minimum discipleship system your church can really sustain, and walk with you until the first leaders who will carry it are raised up.</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><div class="k">FOR WHOM ①</div><h4>Missionaries who plant churches</h4><p>Missionaries do not only proclaim the gospel; in the end they plant churches and shepherd them. Many get stuck at the next question: “Now how do we build these new believers up?” Faith Builder books are available in English, Japanese, Chinese, Arabic, and Spanish, so you can hand local leaders books in their own language and begin.</p></div>
+    <div class="card"><div class="k">FOR WHOM ②</div><h4>Pastors of small and mid-sized churches</h4><p>In most churches one pastor carries preaching, visitation, and administration almost alone. What such churches lack is not material but time and people. So we sort out together what to set down and what to keep, and find a way to build discipleship on the gatherings you already have.</p></div>
+  </div>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">What we help with</h4>
+  <ol class="steps"><li><b>Assess</b> — We look together at the size of your church or field, the gatherings you already have, and the people available.</li><li><b>Design</b> — We draw a minimum discipleship system that fits you: what to set down, how to build discipleship on a sermon-sharing small group, and where on the roadmap to begin.</li><li><b>Raise up</b> — We raise up the first two or three discipleship leaders together. In other words, we help you move from a pastor carrying everything alone to believers building up believers.</li><li><b>Review</b> — At set intervals we look back together and decide the next step.</li></ol>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">Ways we can help</h4>
+  <p style="margin-top:8px">These are not done all at once. We listen to your situation and choose together the way that fits.</p>
+  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">MISSION FIELD</div><h4>Online consulting for missionaries</h4><p>Held online so that distance is no barrier, with a focus on helping missionaries raise up local leaders as discipleship leaders.</p></div><div class="card"><div class="k">ONE CHURCH</div><h4>Accompanying consulting</h4><p>Walking with one church for three to six months, from assessment and design to training the first leaders and reviewing.</p></div><div class="card"><div class="k">TOGETHER</div><h4>Pastors’ group</h4><p>Four or five pastors meet over several months, building discipleship systems in their own churches while learning from and checking on one another.</p></div><div class="card"><div class="k">INTRODUCTION</div><h4>Seminar</h4><p>A one-day seminar on why we disciple, what to teach in what order, and how a small church can begin, based on the Discipleship Pathway book.</p></div></div>
+  <div class="card" style="margin-top:26px"><div class="k">COST</div><h4>Consulting through partnership</h4><p>There is no set fee for discipleship consulting. Instead, we ask churches and missionaries who receive consulting to join us as annual supporters of Faith Builder Press. Just as learning that costs something is carried through to the end, consulting shared through partnership becomes a more committed journey for both sides. And your support flows back into writing and translating books that build up other churches. <a href="${x.L}about/support/">About giving →</a></p></div>
+  <div style="margin-top:30px;text-align:center">
+    <p class="lead">We receive requests by email. Please write briefly about your church or field and your questions.</p>
+    <a class="btn red" style="margin-top:12px" href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('Discipleship consulting')}">faithbuilder.kr@gmail.com</a>
+    <a class="btn ghost" href="${x.L}what/roadmap/">See the roadmap</a>
+  </div>
+</div></section>` },
       { slug: 'sermons', ch: 'Sermons', t: 'Sermons', one: 'Sermons on YouTube (in Korean)', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">SERMONS</div>
   <h3 class="t">Sermons</h3>
@@ -284,16 +304,20 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">More sermons on YouTube</a>
 </div></section>` },
-      { slug: 'support', ch: 'Support', t: 'Partner with Us', one: 'Prayer, reading, sharing, and supporting translation', html: () => `<section class="blk" id="support"><div class="wrap">
+      { slug: 'support', ch: 'Support', t: 'Partner with Us', one: 'Prayer, reading, sharing, and supporting translation', html: (x) => `<section class="blk" id="support"><div class="wrap">
   <div class="eyebrow">SUPPORT</div>
-  <h3 class="t">Partner with Us</h3>
-  <p class="lead">Faith Builder Press is a Christian literature ministry. We are translating the books into the languages of the mission field and offering them freely, so that local leaders can be discipled with the Word. Your support is used for writing and research, ebook production, translation for the mission field, and future printed editions.</p>
-  <div class="grid g3" style="margin-top:22px">
-    <div class="card"><div class="k">PRAY</div><h4>Pray for this ministry</h4><p>Pray that these books will help churches and missionaries build up believers as disciples and witnesses of Christ.</p></div>
-    <div class="card"><div class="k">READ AND SHARE</div><h4>Read and pass them on</h4><p>Read the books, use them in your small group, and tell pastors and missionaries who may need them.</p></div>
-    <div class="card"><div class="k">GIVE</div><h4>Support translation</h4><p>If you would like to give, especially toward translation for the mission field, please write to us and we will let you know how.</p></div>
+  <h3 class="t">Partner with us</h3>
+  <p class="lead">Faith Builder Press is a Christian literature ministry. We are translating the books into the languages of mission fields so that local leaders can be discipled with the Word. Your gifts are used for writing and research, ebook production, translation for mission fields, and future print editions.</p>
+  <div class="card" style="margin-top:24px;border:2px solid var(--gold)">
+    <div class="k">PAYPAL</div>
+    <h4 style="font-size:23px;margin-top:6px">Give online through PayPal</h4>
+    <p>You can give with a PayPal account or with a credit or debit card. Enter any amount you wish.</p>
+    <a class="btn red" style="margin-top:14px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">Give with PayPal</a>
+    <p class="small" style="margin-top:12px">Faith Builder Press is a publisher registered in Korea, so gifts are not tax-deductible. For larger gifts or bank transfers, please write to us.</p>
   </div>
-  <p class="lead" style="margin-top:22px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
+  <div class="card" id="members" style="margin-top:18px;scroll-margin-top:80px"><div class="k">ANNUAL SUPPORTERS</div><h4>Become an annual supporter</h4><p>We welcome supporters who stand with the ministry year by year, both individuals and churches. Give once a year through PayPal in an amount you choose, then let us know your name (or church) by email. We will send you news of new books and prayer requests, and a ministry report once a year.</p></div>
+  <div class="grid g3" style="margin-top:18px"><div class="card"><div class="k">PRAY</div><h4>Pray for this ministry</h4><p>Pray that these books will help churches and missionaries build up believers as disciples and witnesses of Christ.</p></div><div class="card"><div class="k">READ AND SHARE</div><h4>Read them and pass them on</h4><p>Read the books, use them in your small group, and tell pastors and missionaries who may need them.</p></div><div class="card"><div class="k">CONSULTING</div><h4>Discipleship consulting</h4><p>Churches and missionaries who receive consulting join us as annual supporters. <a href="${x.L}about/consulting/">See consulting →</a></p></div></div>
+  <p class="lead" style="margin-top:22px">Questions: <a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
 </div></section>` },
       { slug: 'contact', ch: 'Contact', t: 'Finding the Books and Contact', one: 'How to find the books; using them in your church', html: () => `<section class="blk alt" id="contact"><div class="wrap">
   <div class="eyebrow">CONTACT</div>

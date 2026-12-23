@@ -273,6 +273,26 @@ export default {
     </div>
   </div>
 </div></section>` },
+      { slug: 'consulting', ch: '育成コンサルティング', t: '育成コンサルティング', one: '小さな教会と宣教地の教会が自ら信徒を育てられるよう、そばで支えます', html: (x) => `<section class="blk" id="consulting"><div class="wrap">
+  <div class="eyebrow">育成コンサルティング</div>
+  <h3 class="t">教会が自ら信徒を育てられるように</h3>
+  <p class="lead">良い教材があっても、「私たちの教会では実際にどうすればよいのか」という問いの前で止まってしまうことがよくあります。育成コンサルティングは、まさにその問いに答える働きです。教会の状況を一緒に見つめ、その教会が実際に続けられる最小限の育成システムを設計し、それを担う最初の働き人が立てられるまで、そばで共に歩みます。</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><div class="k">対象 ①</div><h4>教会を建てる宣教師</h4><p>宣教師は福音を伝えるだけの人ではなく、最終的には教会を建て、牧会する人です。福音を伝えた後、「この人たちをどのように育てるか」で行き詰まることが多くあります。フェイスビルダーの教材は英語・日本語・中国語・アラビア語・スペイン語でも出ているので、現地のリーダーに現地の言葉の教材を手渡して育成を始められるよう支えます。</p></div>
+    <div class="card"><div class="k">対象 ②</div><h4>小規模・中規模教会の牧師</h4><p>多くの教会では、一人の牧師が説教も訪問も事務もほとんど一人で担っています。そうした教会に足りないのは資料よりも時間と人です。そこで、何を手放し何を残すかを一緒に整理し、すでにある集まりの上に育成を築く道を探します。</p></div>
+  </div>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">何を支えるのか</h4>
+  <ol class="steps"><li><b>診断</b> — 教会や宣教地の規模、今ある集まり、働き人の状況を一緒に見ます。</li><li><b>設計</b> — その教会に合った最小限の育成システムを描きます。何を手放すか、説教分かち合いの小グループの上にどう育成を築くか、ロードマップのどこから始めるかを決めます。</li><li><b>立てる</b> — システムを担う最初の育成リーダー二、三人を一緒に立てます。言い換えれば、牧師一人が引っ張る育成から、信徒が信徒を育てる育成へと移れるよう支えます。</li><li><b>点検</b> — 決まった間隔で歩みを一緒に振り返り、次の段階を決めます。</li></ol>
+  <h4 style="font-size:21px;color:var(--navy);margin-top:40px">このような方法でお手伝いできます</h4>
+  <p style="margin-top:8px">これらを一度にすべて行うのではありません。状況をうかがい、合った方法を一緒に選んで始めます。</p>
+  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">宣教地</div><h4>宣教師のためのオンライン・コンサルティング</h4><p>距離の制約がないようオンラインで行います。宣教師が現地のリーダーを育成リーダーとして立てることに焦点を当てます。</p></div><div class="card"><div class="k">一つの教会</div><h4>同行コンサルティング</h4><p>一つの教会と三〜六か月共に歩み、診断と設計、最初のリーダーの訓練、点検まで続けます。</p></div><div class="card"><div class="k">共に歩む</div><h4>牧師の集まり</h4><p>四、五人の牧師が数か月共に集まり、それぞれの教会に育成システムを築きながら、互いに学び、点検します。</p></div><div class="card"><div class="k">入門</div><h4>セミナー</h4><p>なぜ育成するのか、何をどの順序で教えるのか、小さな教会でどう始めるのかを一日で分かち合います。『フェイスビルダー育成の道』の内容に基づきます。</p></div></div>
+  <div class="card" style="margin-top:26px"><div class="k">費用</div><h4>献金で共にするコンサルティング</h4><p>育成コンサルティングの費用は特に定めていません。その代わり、コンサルティングを受ける教会と宣教師には、フェイスビルダーの年間サポーターとして共に歩んでいただくようお願いしています。代価を払って始めた学びが最後まで続くように、献金で共にするコンサルティングは互いにとってより責任ある同行になるからです。そしてその献金は、ほかの教会を建てるための執筆と翻訳に用いられます。 <a href="${x.L}about/support/">献金について →</a></p></div>
+  <div style="margin-top:30px;text-align:center">
+    <p class="lead">ご相談・お問い合わせはメールで受け付けています。教会（または宣教地）の状況とご質問を簡単にお書きください。</p>
+    <a class="btn red" style="margin-top:12px" href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('育成コンサルティングのお問い合わせ')}">faithbuilder.kr@gmail.com</a>
+    <a class="btn ghost" href="${x.L}what/roadmap/">ロードマップを見る</a>
+  </div>
+</div></section>` },
       { slug: 'sermons', ch: '説教', t: '説教', one: 'YouTubeで聞く説教(韓国語)', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">SERMONS</div>
   <h3 class="t">説教</h3>
@@ -284,16 +304,20 @@ export default {
   </div>
   <a class="btn navy" style="margin-top:22px" href="https://youtube.com/@pastor.song-f3h" target="_blank" rel="noopener">YouTubeでさらに説教を見る</a>
 </div></section>` },
-      { slug: 'support', ch: '支援', t: '文書伝道に加わってください', one: '祈り、読むこと、伝えること、翻訳の支援', html: () => `<section class="blk" id="support"><div class="wrap">
-  <div class="eyebrow">SUPPORT</div>
-  <h3 class="t">文書伝道に加わってください</h3>
-  <p class="lead">フェイスビルダー出版社は、キリスト教文書伝道の働きです。宣教地の現地リーダーがみことばによって育成されるよう、学びの本を宣教地の言語に翻訳し、無償で届けています。ご支援は、執筆と研究、電子書籍の制作、宣教地の言語への翻訳、そして今後の紙の本の発行のために用いられます。</p>
-  <div class="grid g3" style="margin-top:22px">
-    <div class="card"><div class="k">祈る</div><h4>この働きのために祈る</h4><p>これらの本が、教会と宣教師が信徒をキリストの弟子、また証人として建て上げる助けとなるよう、お祈りください。</p></div>
-    <div class="card"><div class="k">読む · 伝える</div><h4>読んで、伝える</h4><p>本を読み、小グループで用い、必要としている牧師や宣教師に紹介してください。</p></div>
-    <div class="card"><div class="k">ささげる</div><h4>翻訳を支える</h4><p>特に宣教地のための翻訳を支援してくださる方は、メールでご連絡ください。方法をご案内いたします。</p></div>
+      { slug: 'support', ch: '支援', t: '文書伝道に加わってください', one: '祈り、読むこと、伝えること、翻訳の支援', html: (x) => `<section class="blk" id="support"><div class="wrap">
+  <div class="eyebrow">サポート</div>
+  <h3 class="t">この働きに加わってください</h3>
+  <p class="lead">フェイスビルダー出版社はキリスト教文書伝道の働きです。現地のリーダーがみことばによって育てられるよう、教材を宣教地の言語に翻訳しています。皆さまの献金は、執筆と研究、電子書籍の制作、宣教地のための翻訳、今後の紙の本の発行に用いられます。</p>
+  <div class="card" style="margin-top:24px;border:2px solid var(--gold)">
+    <div class="k">PAYPAL</div>
+    <h4 style="font-size:23px;margin-top:6px">PayPalでオンライン献金</h4>
+    <p>PayPalアカウント、またはクレジットカード・デビットカードで献金できます。金額はご自由にお入れください。</p>
+    <a class="btn red" style="margin-top:14px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPalで献金する</a>
+    <p class="small" style="margin-top:12px">フェイスビルダー出版社は韓国で登録された出版社のため、献金は税控除の対象になりません。まとまった額や銀行送金をご希望の場合はメールでご連絡ください。</p>
   </div>
-  <p class="lead" style="margin-top:22px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
+  <div class="card" id="members" style="margin-top:18px;scroll-margin-top:80px"><div class="k">年間サポーター</div><h4>年間サポーターになってください</h4><p>一年ごとにこの働きと共に歩んでくださるサポーターを募集しています。個人でも教会でも加わることができます。年に一度、ご自分で決めた金額をPayPalで献金し、お名前（または教会名）をメールでお知らせください。新しい教材の出版のお知らせと祈りの課題、年に一度の働きの報告をお送りします。</p></div>
+  <div class="grid g3" style="margin-top:18px"><div class="card"><div class="k">祈り</div><h4>この働きのために祈ってください</h4><p>これらの本が、教会と宣教師が信徒をキリストの弟子と証人として育てる助けとなるよう祈ってください。</p></div><div class="card"><div class="k">読んで、伝える</div><h4>読んで、ほかの人に伝えてください</h4><p>本を読み、小グループで用い、必要としている牧師や宣教師に紹介してください。</p></div><div class="card"><div class="k">コンサルティング</div><h4>育成コンサルティング</h4><p>コンサルティングを受ける教会と宣教師は、年間サポーターとして共に歩んでいただいています。 <a href="${x.L}about/consulting/">コンサルティングを見る →</a></p></div></div>
+  <p class="lead" style="margin-top:22px">お問い合わせ： <a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p>
 </div></section>` },
       { slug: 'contact', ch: '連絡', t: '本の探し方とお問い合わせ', one: '本の探し方、教会での使用のご相談', html: () => `<section class="blk alt" id="contact"><div class="wrap">
   <div class="eyebrow">CONTACT</div>
