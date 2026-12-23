@@ -57,8 +57,8 @@ export default {
     vol0Desc: `VOL.000 『${TITLE0}』 — ${SUB0}. 송정헌 지음. 구글 플레이 북스에서 무료로 읽으실 수 있습니다. 부록에 79권 교재의 책별 목차 수록.`,
   },
   footer: () => `
-  <div><b style="color:#fff">페이스빌더 출판사</b> (Faith Builder Press) · 대표 송정헌 목사</div>
-  <div>문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>`,
+  <div><b style="color:#fff">페이스빌더 출판사</b> (Faith Builder Press)</div>
+  <div><span style="white-space:nowrap">대표 송정헌 목사</span> · <span style="white-space:nowrap">문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></span></div>`,
 
   course: {
     newcomer: { name: '새가족 과정', area: '그리스도와의 만남', short: '복음 앞에 서서 예수님을 만나고, 교회에 정착하는 과정입니다.',
