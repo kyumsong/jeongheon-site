@@ -192,7 +192,7 @@ ${langs(x)}
     const prevHtml = sameP(prev) ? prevBtn(`${x.L}${p.id}/${prev.l.slug}/`, prev.l.t, prev.l.ch) : prevBtn(`${x.L}${p.id}/`, p.q, P.ui.toList);
     const nextHtml = sameP(next) ? nextBtn(`${x.L}${p.id}/${next.l.slug}/`, next.l.t, next.l.ch) : (next ? nextBtn(`${x.L}${next.p.id}/`, next.p.q, next.p.qt) : nextBtn(x.L, P.ui.home, P.ui.firstScreen));
     return head(x, { title: `${l.t} | ${p.q} — ${P.title0}`, desc: `${l.t} — ${l.one}.`, path: `${p.id}/${l.slug}/` }) + nav(x) + crumb(x, [[p.q, `${x.L}${p.id}/`], [l.t]]) + l.html(x) + `
-<section class="blk"><div class="wrap"><div class="pager" style="margin:0">${prevHtml}${nextHtml}</div></div></section>` + footer(x) + '\n</body></html>';
+${p.id === 'about' ? '' : `<section class="blk"><div class="wrap"><div class="pager" style="margin:0">${prevHtml}${nextHtml}</div></div></section>`}` + footer(x) + '\n</body></html>';
   }
 
   // ---------- 책 소개 페이지 (VOL.000) ----------
