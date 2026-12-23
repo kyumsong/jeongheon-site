@@ -344,23 +344,21 @@ export default {
   <div class="grid g3" style="margin-top:24px">
     <div class="card" id="once"><div class="k">한 번 · 원하실 때</div><h4>일시 후원</h4>
       <p>정해진 금액이나 약정 없이, 마음이 움직이실 때 원하시는 만큼 후원하실 수 있습니다.</p>
-      <p style="margin-top:10px">아래 계좌로 보내시고, 메모란에 <b>성함+후원</b>을 적어 주십시오.<br>(예: 홍길동후원)</p></div>
+      <p style="margin-top:10px">국내 후원 계좌로 보내시고, 메모란에 <b>성함+후원</b>을 적어 주십시오.<br>(예: 홍길동후원)</p></div>
     <div class="card" id="members"><div class="k">한 해 단위 · 후원회원</div><h4>연간 정기 후원</h4>
       <p>한 해 동안 페이스빌더 사역과 함께하는 <b>후원회원</b>이 되어 주십시오. 개인과 교회 모두 가능합니다.</p>
       <p style="margin-top:10px">연 12만 원(한 달 1만 원 꼴)부터 형편에 맞게 정하시고, 한 번에 또는 매달 나누어 보내 주시면 됩니다. 메모란에는 <b>성함+회원</b>을 적어 주십시오.</p>
       <p style="margin-top:10px">회원께는 새 교재 소식과 기도 제목, 한 해 한 번 사역 보고를 보내 드립니다. 가입하신 뒤 성함(교회명)과 연락처를 <a href="mailto:faithbuilder.kr@gmail.com?subject=${encodeURIComponent('페이스빌더 연간 정기 후원 가입')}">이메일</a>로 알려 주십시오.</p></div>
-    <div class="card" id="abroad"><div class="k">해외에서 · PayPal</div><h4>해외 후원</h4>
-      <p>해외에 계신 분은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
-      <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a></div>
+    <div class="card" id="account" style="border:2px solid var(--gold)"><div class="k">국내 후원 계좌</div>
+      <h4 style="font-size:20px;margin-top:6px">우리은행<br>1005-904-907581</h4>
+      <p style="font-size:16px">예금주: 페이스빌더</p>
+      <p style="margin-top:10px">메모란<br><b>성함+후원</b> — 일시 후원<br><b>성함+회원</b> — 연간 정기 후원<br><b>성함+출판</b> — 출판 후원</p>
+      <button class="btn navy" style="margin-top:14px" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText('우리은행 1005-904-907581 페이스빌더').then(function(){b.textContent='계좌번호가 복사되었습니다'},function(){})">계좌번호 복사하기</button></div>
   </div>
 
-  <div class="card" style="margin-top:18px;border:2px solid var(--gold)">
-    <div class="k">국내 후원 계좌 (일시 후원 · 연간 정기 후원)</div>
-    <h4 style="font-size:24px;margin-top:6px">우리은행 1005-904-907581</h4>
-    <p style="font-size:17px">예금주: 페이스빌더</p>
-    <p style="margin-top:12px">메모란: <b>성함+후원</b>(일시 후원) · <b>성함+회원</b>(연간 정기 후원) · <b>성함+출판</b>(출판 후원)</p>
-    <button class="btn navy" style="margin-top:16px" onclick="var b=this;navigator.clipboard&&navigator.clipboard.writeText('우리은행 1005-904-907581 페이스빌더').then(function(){b.textContent='계좌번호가 복사되었습니다'},function(){})">계좌번호 복사하기</button>
-  </div>
+    <div class="card" id="abroad" style="margin-top:18px"><div class="k">해외에서 · PayPal</div><h4>해외 후원</h4>
+      <p>해외에 계신 분은 페이팔(PayPal) 계정이나 신용카드로 후원하실 수 있습니다. 금액은 자유롭게 넣으시면 됩니다.</p>
+      <a class="btn navy" style="margin-top:12px" href="https://www.paypal.com/ncp/payment/T4XE4A389NQGY" target="_blank" rel="noopener">PayPal로 후원하기</a></div>
   <p style="margin-top:16px">양육 컨설팅을 받으시는 교회와 선교사께서는 형편에 맞게 일시 후원이나 정기 후원으로 함께해 주시면 감사하겠습니다. <a href="${x.L}about/consulting/">양육 컨설팅 보기 →</a></p>
   <p class="lead" style="margin-top:22px"><b>관심과 기도, 그리고 일독과 전파를 부탁드립니다. 감사합니다.</b></p>
 </div></section>` },
