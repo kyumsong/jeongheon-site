@@ -58,8 +58,7 @@ export default {
   },
   footer: () => `
   <div><b style="color:#fff">페이스빌더 출판사</b> (Faith Builder Press) · 대표 송정헌 목사</div>
-  <div>후원 계좌 우리은행 1005-904-907581 (예금주: 페이스빌더) · 문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>
-  <div>모든 교재는 <a href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스</a>와 교보문고·알라딘·YES24에서 전자책으로 만나실 수 있습니다. 영어·일본어·중국어(번체·간체)·아랍어·스페인어판은 구글 플레이 북스에 나와 있습니다.</div>`,
+  <div>문의 <a href="mailto:faithbuilder.kr@gmail.com">faithbuilder.kr@gmail.com</a></div>`,
 
   course: {
     newcomer: { name: '새가족 과정', area: '그리스도와의 만남', short: '복음 앞에 서서 예수님을 만나고, 교회에 정착하는 과정입니다.',
