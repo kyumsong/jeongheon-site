@@ -242,7 +242,7 @@ export default {
       { slug: 'author', ch: '作者', t: `${AUTHOR} 牧师`, one: '信念、事奉经历，以及Faith Builder出版社的三个异象', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">作者介绍</div>
   <h3 class="t">${AUTHOR} 牧师</h3>
-  <p class="lead">${AUTHOR}牧师是大韩耶稣教长老会（合同）按立的牧师，也是基督教文字事工机构Faith Builder出版社的负责人。他把撰写内容丰富、结构严谨、让信徒能事先深入阅读和默想、再一起讨论的“完整阅读式查经书”，看作自己余生的使命。他已经以韩文、英文、日文、中文、阿拉伯文和西班牙文电子书出版了${x.TOTAL.books}本查经书，以及它们的指南《${TITLE0}》。</p>
+  <p class="lead">${AUTHOR}牧师是大韩耶稣教长老会（合同）按立的牧师，也是基督教文字事工机构Faith Builder出版社的负责人。他把撰写内容丰富、结构严谨、让信徒能事先深入阅读和默想、再一起讨论的“完整阅读式查经书”，以及帮助韩国教会和宣教地的教会建立自己的栽培系统，看作自己余生的使命。他已经以韩文、英文、日文、中文、阿拉伯文、西班牙文和波斯文电子书出版了${x.TOTAL.books}本查经书，以及它们的指南《${TITLE0}》。</p>
   <div class="grid g2" style="margin-top:26px">
     <div class="card creed">
       <h4 style="margin-top:0">在教义上</h4><p>他相信改革宗神学最能表达圣经的真理，所以尊重《威斯敏斯德信仰告白》以及大、小教理问答为教义标准。</p>
@@ -288,7 +288,7 @@ export default {
   <ol class="steps"><li><b>诊断</b> — 一起察看教会或工场的规模、现有的聚会和同工的情况。</li><li><b>设计</b> — 画出适合这间教会的最基本栽培系统：要放下什么，怎样在讲道分享小组上建立栽培，从路线图的哪里开始。</li><li><b>兴起</b> — 一起兴起承担这系统的头两三位栽培带领者。换句话说，帮助教会从牧师一人拉着走的栽培，转向信徒建立信徒的栽培。</li><li><b>检讨</b> — 按固定的间隔一起回顾进展，决定下一步。</li></ol>
   <h4 style="font-size:21px;color:var(--navy);margin-top:40px">我们可以这样帮助您</h4>
   <p style="margin-top:8px">这些方式不是一次全部进行。我们先听您的处境，再一起选择合适的方式开始。</p>
-  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">宣教工场</div><h4>宣教士线上咨询</h4><p>以线上方式进行，不受距离限制，重点在帮助宣教士把当地领袖兴起为栽培带领者。</p></div><div class="card"><div class="k">一间教会</div><h4>陪伴咨询</h4><p>与一间教会同行三到六个月，从诊断和设计，到训练第一批带领者和检讨。</p></div><div class="card"><div class="k">一起同行</div><h4>牧师小组</h4><p>四五位牧师在几个月中一起聚集，各自在教会里建立栽培系统，彼此学习、彼此检讨。</p></div><div class="card"><div class="k">入门</div><h4>研讨会</h4><p>用一天时间分享为什么要栽培、要按什么次序教导什么、小教会可以怎样开始，内容以《Faith Builder栽培系统简介》为基础。</p></div></div>
+  <div class="grid g2" style="margin-top:14px"><div class="card"><div class="k">1</div><h4>栽培牧者</h4><p>透过一对一门徒训练、门徒训练和Faith Builder的书，直接栽培牧者；因为牧者自己要先被栽培，才能栽培信徒。</p></div><div class="card"><div class="k">2</div><h4>牧者研讨会</h4><p>分享为什么要栽培、要按什么次序教导什么，以及教会可以怎样开始，内容以《${TITLE0}》为基础。</p></div><div class="card"><div class="k">3</div><h4>平信徒栽培激励聚会</h4><p>用神的话分享信徒为什么需要接受栽培，以及藉着栽培会成长为怎样的人，帮助他们向栽培敞开心门，踏出第一步。</p></div><div class="card"><div class="k">4</div><h4>同行咨询</h4><p>与一间教会同行三到六个月，从诊断、设计，到训练第一批带领者和检讨。</p></div><div class="card"><div class="k">5</div><h4>线上咨询</h4><p>以线上方式进行，不受距离限制，宣教工场的教会和远方的教会都能参与。</p></div></div>
   <div class="card" style="margin-top:26px"><div class="k">费用</div><h4>以奉献同行的咨询</h4><p>栽培咨询不另订费用，而是以对Faith Builder事工的奉献来代替。无论是一次奉献或定期奉献，都可按教会和工场的情况决定。就像付上代价开始的学习会坚持到底，以奉献同行的咨询，也会成为双方更负责任的同行。而这些奉献也会再流向写作和翻译，用来建立别的教会。 <a href="${x.L}about/support/">关于奉献 →</a></p></div>
   <div style="margin-top:30px;text-align:center">
     <p class="lead">我们以电子邮件接受咨询和询问。请简单写下教会（或工场）的情况和您的问题。</p>
