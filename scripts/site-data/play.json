@@ -943,7 +943,23 @@
    "003": "But-HQAAABB59M",
    "006": "B-t-HQAAABB49M",
    "008": "COt-HQAAABB39M",
-   "011": "Cet-HQAAABB29M"
+   "011": "Cet-HQAAABB29M",
+   "014": "Det-HQAAABBy9M",
+   "017": "IOt-HQAAABBf9M",
+   "020": "Ket-HQAAABBW9M",
+   "024": "LOt-HQAAABBT9M",
+   "029": "Lut-HQAAABBR9M",
+   "033": "Met-HQAAABBO9M",
+   "036": "n-t-HQAAABDg9M",
+   "039": "oOt-HQAAABDf9M",
+   "042": "oet-HQAAABDe9M",
+   "049": "out-HQAAABDd9M",
+   "052": "pOt-HQAAABDb9M",
+   "057": "put-HQAAABDZ9M",
+   "059": "qOt-HQAAABDX9M",
+   "067": "r-t-HQAAABDQ9M",
+   "071": "sOt-HQAAABDP9M",
+   "076": "sut-HQAAABDN9M"
   }
  }
 }
