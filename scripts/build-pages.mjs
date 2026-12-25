@@ -16,8 +16,9 @@ import zhHans from './lang/zh-hans.mjs';
 import ar from './lang/ar.mjs';
 import es from './lang/es.mjs';
 import fa from './lang/fa.mjs';
+import vi from './lang/vi.mjs';
 
-const LANGS = [ko, en, ja, zhHant, zhHans, ar, fa, es];
+const LANGS = [ko, en, ja, zhHant, zhHans, ar, fa, es, vi];
 const HERE = dirname(new URL(import.meta.url).pathname);
 const CSS = readFileSync(join(HERE, 'site.css'), 'utf8');
 const OUT = process.argv[2] || 'src/pages';
@@ -57,7 +58,7 @@ for (const P of LANGS) {
   // 자동 언어 이동: 한국어 첫 화면(/)에 처음 들어온 사람만, 기기 언어가 영어·일본어·중국어·아랍어·스페인어이면 그 언어판으로 보냅니다.
   // 언어 띠에서 언어를 한 번 고르면 그 선택을 기억해 다시 옮기지 않습니다. 검색 로봇과 사이트 안에서 온 사람은 옮기지 않습니다.
   const AUTO_LANG = `
-<script>(function(){try{if(localStorage.getItem('fbLang'))return;if(/bot|crawl|spider|slurp|google|yeti|naver|daum|bing|facebookexternalhit|kakaotalk-scrap/i.test(navigator.userAgent))return;if(document.referrer&&document.referrer.indexOf(location.hostname)>-1)return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),t='';if(l.indexOf('ko')===0)return;if(l.indexOf('en')===0)t='en/';else if(l.indexOf('ja')===0)t='ja/';else if(l.indexOf('ar')===0)t='ar/';else if(l.indexOf('es')===0)t='es/';else if(l.indexOf('fa')===0)t='fa/';else if(l.indexOf('zh')===0)t=/hant|tw|hk|mo/.test(l)?'zh-hant/':'zh-hans/';if(t)location.replace('/'+t);}catch(e){}})();</script>`;
+<script>(function(){try{if(localStorage.getItem('fbLang'))return;if(/bot|crawl|spider|slurp|google|yeti|naver|daum|bing|facebookexternalhit|kakaotalk-scrap/i.test(navigator.userAgent))return;if(document.referrer&&document.referrer.indexOf(location.hostname)>-1)return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),t='';if(l.indexOf('ko')===0)return;if(l.indexOf('en')===0)t='en/';else if(l.indexOf('ja')===0)t='ja/';else if(l.indexOf('ar')===0)t='ar/';else if(l.indexOf('es')===0)t='es/';else if(l.indexOf('fa')===0)t='fa/';else if(l.indexOf('vi')===0)t='vi/';else if(l.indexOf('zh')===0)t=/hant|tw|hk|mo/.test(l)?'zh-hant/':'zh-hans/';if(t)location.replace('/'+t);}catch(e){}})();</script>`;
 
   function head(x, { title, desc, path }) {
     return `<!DOCTYPE html>
@@ -144,7 +145,7 @@ ${LANGS.map((Q) => `<link rel="alternate" hreflang="${Q.htmlLang}" href="${SITE}
   }
 
   // 첫 화면 아래 두 버튼(저자 소개 · 후원)
-  const HOME_BTN = { ko: ['저자 소개', '후원하기'], en: ['About the author', 'Support the ministry'], ja: ['著者紹介', 'この働きを支援する'], 'zh-hant': ['作者介紹', '支持這事工'], 'zh-hans': ['作者介绍', '支持这事工'], ar: ['عن المؤلف', 'ادعم الخدمة'], es: ['Acerca del autor', 'Apoya el ministerio'], fa: ['دربارهٔ نویسنده', 'از این خدمت حمایت کنید'] };
+  const HOME_BTN = { ko: ['저자 소개', '후원하기'], en: ['About the author', 'Support the ministry'], ja: ['著者紹介', 'この働きを支援する'], 'zh-hant': ['作者介紹', '支持這事工'], 'zh-hans': ['作者介绍', '支持这事工'], ar: ['عن المؤلف', 'ادعم الخدمة'], es: ['Acerca del autor', 'Apoya el ministerio'], fa: ['دربارهٔ نویسنده', 'از این خدمت حمایت کنید'], vi: ['Về tác giả', 'Ủng hộ mục vụ'] };
   // ---------- 첫 화면 ----------
   function index() {
     const x = ctx('');
@@ -162,7 +163,7 @@ ${langs(x)}
         <div class="qs">
           ${P.parts.slice(0, 3).map((p) => `<a href="${x.L}${p.id}/"><b>${p.q}</b><span>${p.qt}</span><i>→</i></a>`).join('\n          ')}
         </div>
-        <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL).replace(/[0-9٠-٩۰-۹]+\s?(권|冊|本|books|libros|كتابًا|کتاب)?/, (m) => `<em class="bnum">${m}</em>`)}</span><i>→</i></a>${(() => { const c = P.parts.flatMap((pt) => pt.leaves).find((l) => l.slug === 'consulting'); return c ? `
+        <a class="booksbtn" href="${x.L}books/"><b>${P.booksUi.introBtn}</b><span>${P.booksUi.introSub(TOTAL).replace(/[0-9٠-٩۰-۹]+\s?(권|冊|本|books|libros|كتابًا|کتاب|cuốn)?/, (m) => `<em class="bnum">${m}</em>`)}</span><i>→</i></a>${(() => { const c = P.parts.flatMap((pt) => pt.leaves).find((l) => l.slug === 'consulting'); return c ? `
         <a class="booksbtn cbtn" href="${x.L}about/consulting/"><b>${P.ui.consultBtn || c.t}</b><span>${P.ui.consultSub || c.one}</span><i>→</i></a>` : ''; })()}
         <div class="pills"><a href="${x.L}about/author/">${HOME_BTN[P.code][0]}</a><a href="${x.L}about/support/">${HOME_BTN[P.code][1]}</a></div>
       </div>
