@@ -10,7 +10,7 @@ const PLAYD = JSON.parse(readFileSync(new URL('../site-data/play.json', import.m
 const PLAY0 = PLAYD.books['000'] ? 'https://play.google.com/store/books/details?id=' + PLAYD.books['000'] : play(TITLE0);
 
 export default {
-  code: 'vi', prefix: 'vi/', htmlLang: 'vi', locale: 'vi_VN', label: 'Tiếng Việt',
+  code: 'vi', prefix: 'vi/', htmlLang: 'vi', locale: 'vi_VN', label: 'Tiếng Việt', short: 'VI',
   siteName: 'Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder',
   fonts: 'https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap',
   sans: "'Noto Sans',system-ui,sans-serif", serif: "'Noto Serif',Georgia,serif",
@@ -23,9 +23,10 @@ export default {
   courseMeta: (s, b) => `${s} loạt sách · ${b} cuốn · Bấm “Mục lục” ở mỗi cuốn để xem các chương`,
   courseBookNote: (id, x) => `Chương ${({ newcomer: '10', basic: '11–12', intermediate: '13', advanced: '14' })[id]} của <i>${TITLE0}</i> giải thích vị trí của khóa này trong toàn bộ lộ trình. <a href="${x.L}vol000/" style="color:var(--gold-l)">Giới thiệu sách →</a>`,
   ui: {
+    stageLabel: (n) => `GIAI ĐOẠN ${n}`,
     consultBtn: 'Chúng tôi phục vụ Hội Thánh bằng tư vấn đào tạo môn đồ', consultSub: 'Đồng hành với các Hội Thánh nhỏ và Hội Thánh nơi cánh đồng truyền giáo để họ tự gây dựng tín hữu của mình',
     whoName: 'Mục sư JeongHeon Song', whoPub: 'Nhà Xuất Bản Faith Builder',
-    brand: 'Mục sư JeongHeon Song', brandShort: 'Mục sư Song', navBook: 'Sách', navAbout: 'Giới thiệu', navSupport: 'Ủng hộ', home: 'Trang chủ', firstScreen: 'Về đầu trang',
+    brand: 'Mục sư JeongHeon Song', brandShort: 'Mục sư Song', navBook: 'Cuốn sách', navAbout: 'Giới thiệu', navSupport: 'Ủng hộ', home: 'Trang chủ', firstScreen: 'Về đầu trang',
     next: 'TIẾP', prev: 'TRƯỚC', toList: 'Về danh sách', who: 'Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder', free: 'MIỄN PHÍ',
     kicker: 'VOL.000 · Sách hướng dẫn cho mục sư và người lãnh đạo', readFree: 'Đọc miễn phí trên Google Play Books', bookIntro: 'Giới thiệu sách', aboutLink: 'Về tác giả',
     courseGo: 'Xem khóa học và mục lục', roadmap: 'Lộ Trình Môn Đồ Faith Builder', roadmapAll: 'Toàn bộ lộ trình',
