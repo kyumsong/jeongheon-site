@@ -172,7 +172,7 @@ export default {
   <h3 class="t">세 영역, 네 과정 · ${x.TOTAL.series}개 시리즈 · ${x.TOTAL.books}권</h3>
   <p class="lead">만남·성장·재생산의 세 영역이 로드맵의 네 과정이 됩니다. 둘째 영역인 그리스도 안에서의 성장을 기초 과정과 중급 과정으로 나누었기 때문입니다. 기초 과정은 성장의 전체 그림을 먼저 보여 주고, 중급 과정은 그 그림을 더 깊고 구체적으로 공부하게 합니다.</p>
   <div class="grid g2" style="margin-top:24px">${x.courseCards()}</div>
-  <p class="small" style="margin-top:16px">로드맵을 따라갈수록 무게 중심이 지식에서 삶으로, 나에게서 다른 사람에게로 옮겨 갑니다. 과정마다 책 카드의 〔목차 보기〕를 누르면 각 권의 장 제목을 보실 수 있습니다. 한국어·영어·일본어·중국어·아랍어·스페인어판은 모두 같은 VOL 번호를 씁니다.</p>
+  <p class="small" style="margin-top:16px">로드맵을 따라갈수록 무게 중심이 지식에서 삶으로, 나에게서 다른 사람에게로 옮겨 갑니다. 과정마다 책 카드의 〔목차 보기〕를 누르면 각 권의 장 제목을 보실 수 있습니다. 한국어·영어·일본어·중국어·아랍어·페르시아어·스페인어·베트남어·러시아어판은 모두 같은 VOL 번호를 씁니다.</p>
 
   <h4 id="where" style="font-size:21px;color:var(--navy);margin-top:40px;scroll-margin-top:80px">나는 지금 어디에 서 있나요?</h4>
   <div class="where">
@@ -248,7 +248,7 @@ export default {
       { slug: 'author', ch: '저자', t: '송정헌 목사', one: '신앙 고백, 경력과 학력, 출판사의 세 가지 비전', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">ABOUT</div>
   <h3 class="t">송정헌 목사</h3>
-  <p class="lead">대한예수교장로회(합동) 교단 소속 목사이자, 문서 선교 기관인 페이스빌더 출판사(Faith Builder Press) 대표입니다. 성도들이 미리 읽고 깊이 묵상한 뒤 함께 토론할 수 있도록, 풍부하고 정밀하게 구성된 ‘완성형 읽기 자료 교재’를 집필하는 일, 그리고 한국 교회와 선교지 현지인 교회가 스스로 양육 시스템을 세우도록 돕는 일을 남은 인생의 사명으로 삼고 있습니다. 지금까지 ${x.TOTAL.books}권의 교재와 그 교재들을 안내하는 『${TITLE0}』를 구글 플레이 북스에서 전자책으로 펴냈고, 같은 책들을 영어·일본어·중국어(번체·간체)·아랍어·스페인어로도 펴냈습니다.</p>
+  <p class="lead">대한예수교장로회(합동) 교단 소속 목사이자, 문서 선교 기관인 페이스빌더 출판사(Faith Builder Press) 대표입니다. 성도들이 미리 읽고 깊이 묵상한 뒤 함께 토론할 수 있도록, 풍부하고 정밀하게 구성된 ‘완성형 읽기 자료 교재’를 집필하는 일, 그리고 한국 교회와 선교지 현지인 교회가 스스로 양육 시스템을 세우도록 돕는 일을 남은 인생의 사명으로 삼고 있습니다. 지금까지 ${x.TOTAL.books}권의 교재와 그 교재들을 안내하는 『${TITLE0}』를 구글 플레이 북스에서 전자책으로 펴냈고, 같은 책들을 영어·일본어·중국어(번체·간체)·아랍어·페르시아어·스페인어·베트남어·러시아어로도 펴냈습니다.</p>
   <div class="grid g2" style="margin-top:26px">
     <div class="card creed">
       <h4 style="margin-top:0">교리적으로</h4><p>개혁주의가 성경의 진리를 가장 잘 표현하는 교리라고 믿습니다. 그에 따라 웨스트민스터 신앙고백과 대·소요리문답을 교리적 표준문서로 존중합니다.</p>
@@ -279,7 +279,7 @@ export default {
     <div class="grid g3" style="margin-top:10px">
       <div><b>Faith Builder</b><p>성도 개인이 스스로 말씀을 묵상하고 연구하여 흔들리지 않는 믿음의 집을 세우도록 돕습니다.</p></div>
       <div><b>Pace Builder</b><p>교역자와 평신도 리더가 체계적으로 성도를 양육하도록 검증된 ‘완성형 교재’로 동역합니다.</p></div>
-      <div><b>Kingdom Builder</b><p>교재를 세계 각국의 언어로 번역해 선교지의 현지인 리더 양육을 돕습니다. 지금 영어·일본어·중국어(번체·간체)·아랍어·스페인어판이 나와 있습니다.</p></div>
+      <div><b>Kingdom Builder</b><p>교재를 세계 각국의 언어로 번역해 선교지의 현지인 리더 양육을 돕습니다. 지금 영어·일본어·중국어(번체·간체)·아랍어·페르시아어·스페인어·베트남어·러시아어판이 나와 있습니다.</p></div>
     </div>
   </div>
 </div></section>` },
@@ -290,7 +290,7 @@ export default {
 
   <div class="grid g2" style="margin-top:24px">
     <div class="card"><div class="k">누구를 위한 컨설팅인가 ①</div><h4>개척교회·중소형교회 담임목사</h4><p>한국 교회의 대부분은 담임목사 한 사람이 설교와 심방과 행정을 거의 다 감당하는 교회입니다. 이런 교회에 부족한 것은 자료보다 시간과 사람입니다. 그래서 무엇을 빼고 무엇을 남길지 함께 정리하고, 이미 있는 모임 위에 양육을 얹는 길을 찾습니다.</p></div>
-    <div class="card"><div class="k">누구를 위한 컨설팅인가 ②</div><h4>교회를 세우는 선교사</h4><p>선교사는 복음만 전하는 사람이 아니라, 결국 교회를 세우고 목회하는 사람입니다. 복음을 전한 뒤에 "이제 이들을 어떻게 세울 것인가"에서 막히는 경우가 많습니다. 페이스빌더 교재는 영어·일본어·중국어·아랍어·스페인어로도 나와 있으므로, 현지 지도자에게 현지어 교재를 건네며 양육을 시작하도록 돕습니다.</p></div>
+    <div class="card"><div class="k">누구를 위한 컨설팅인가 ②</div><h4>교회를 세우는 선교사</h4><p>선교사는 복음만 전하는 사람이 아니라, 결국 교회를 세우고 목회하는 사람입니다. 복음을 전한 뒤에 "이제 이들을 어떻게 세울 것인가"에서 막히는 경우가 많습니다. 페이스빌더 교재는 영어·일본어·중국어·아랍어·페르시아어·스페인어·베트남어·러시아어로도 나와 있으므로, 현지 지도자에게 현지어 교재를 건네며 양육을 시작하도록 돕습니다.</p></div>
   </div>
 
   <h4 style="font-size:21px;color:var(--navy);margin-top:40px">무엇을 돕는가</h4>
@@ -369,7 +369,7 @@ export default {
   <div class="grid g2">
     <div class="card"><h4>교재 찾는 법</h4><p>페이스빌더 교재는 전자책으로 출간되어 있습니다.</p>
       <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Play 스토어 또는 구글 플레이 북스를 엽니다.</li><li>검색창에 <b>송정헌</b>을 입력합니다.</li><li>도서 탭에서 모든 책을 확인합니다.</li></ol>
-      <p class="small" style="margin-top:10px">영어판은 <b>JeongHeon Song</b>, 일본어판은 <b>ソン・ジョンホン</b>, 중국어판은 <b>宋政憲</b>(간체 <b>宋政宪</b>), 아랍어판은 <b>جونغ هون سونغ</b>으로 검색하시면 됩니다. 스페인어판은 <b>JeongHeon Song</b>과 스페인어 책 제목으로 찾으시면 됩니다.</p>
+      <p class="small" style="margin-top:10px">영어판은 <b>JeongHeon Song</b>, 일본어판은 <b>ソン・ジョンホン</b>, 중국어판은 <b>宋政憲</b>(간체 <b>宋政宪</b>), 아랍어판은 <b>جونغ هون سونغ</b>으로 검색하시면 됩니다. 페르시아어판은 <b>جونگ‌هون سونگ</b>, 러시아어판은 <b>Чонхон Сон</b>으로 검색하시면 됩니다. 스페인어판과 베트남어판은 <b>JeongHeon Song</b>과 그 나라 말 책 제목으로 찾으시면 됩니다.</p>
       <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">구글 플레이 북스에서 전체 보기</a>
       <p style="margin-top:16px">한국어판은 <b>교보문고·알라딘·YES24</b>에서도 전자책으로 구입하실 수 있습니다. 각 서점에서 <b>송정헌</b>으로 검색해 보십시오.</p>
       <p style="margin-top:8px">${STORES.map((st) => `<a class="btn line" style="margin:6px 6px 0 0;color:var(--navy);border-color:var(--navy)" href="${st.url('')}" target="_blank" rel="noopener">${st.name}</a>`).join('')}</p></div>
