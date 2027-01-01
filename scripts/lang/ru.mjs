@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 const TITLE0 = 'Путь ученичества Faith Builder';
 const SUB0 = 'Почему, чему и как мы учим учеников';
 const AUTHOR = 'Чонхон Сон';
-const AUTHOR_EN = 'JeongHeon Song';
+const AUTHOR_EN = 'Чонхон Сон'; // 구글 플레이 러시아어판 작가 이름(2027-01 변경)
 const play = (t) => 'https://play.google.com/store/search?q=' + encodeURIComponent(t + ' ' + AUTHOR_EN) + '&c=books';
 const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent(AUTHOR_EN + ' Faith Builder') + '&c=books';
 // 구글 플레이 책·시리즈 주소(id)는 site-data/play.json 에 있습니다.
@@ -327,7 +327,7 @@ export default {
   <h3 class="t">Где найти книги и как связаться</h3>
   <div class="grid g2">
     <div class="card"><h4>Как найти книги</h4><p>Книги Faith Builder изданы в виде электронных книг.</p>
-      <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Откройте Play Маркет или Google Play Книги.</li><li>Найдите <b>JeongHeon Song</b> или название книги.</li><li>Все книги — на вкладке «Книги».</li></ol>
+      <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Откройте Play Маркет или Google Play Книги.</li><li>Найдите <b>Чонхон Сон</b> или название книги.</li><li>Все книги — на вкладке «Книги».</li></ol>
       <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">Все книги в Google Play Книгах</a></div>
     <div class="card"><h4>Использование в церкви или на миссионерском поле</h4><p>Чтобы использовать книги в церкви или на миссионерском поле либо задать вопросы о переводе и сотрудничестве, свяжитесь с нами.</p>
       <p style="margin-top:12px;font-size:18px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p></div>

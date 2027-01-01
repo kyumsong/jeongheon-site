@@ -5,8 +5,8 @@ const SUB0 = 'چرا، چه و چگونه شاگرد می‌سازیم';
 const AUTHOR = 'جونگ‌هون سونگ';
 // رقم‌های فارسی، همان‌گونه که در کتاب‌های فارسی آمده است
 const N = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
-const play = (t) => 'https://play.google.com/store/search?q=' + encodeURIComponent(t + ' JeongHeon Song') + '&c=books';
-const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent('JeongHeon Song فیث بیلدر') + '&c=books';
+const play = (t) => 'https://play.google.com/store/search?q=' + encodeURIComponent(t + ' جونگ‌هون سونگ') + '&c=books';
+const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent('جونگ‌هون سونگ') + '&c=books';
 // 구글 플레이 책·시리즈 주소(id)는 site-data/play.json 에 있습니다.
 const PLAYD = JSON.parse(readFileSync(new URL('../site-data/play.json', import.meta.url), 'utf8')).fa;
 const PLAY0 = PLAYD.books['000'] ? 'https://play.google.com/store/books/details?id=' + PLAYD.books['000'] : play(TITLE0);
@@ -331,7 +331,7 @@ export default {
   <h3 class="t">یافتنِ کتاب‌ها و تماس</h3>
   <div class="grid g2">
     <div class="card"><h4>کتاب‌ها را چگونه بیابید</h4><p>کتاب‌های فیث بیلدر به صورتِ کتاب الکترونیکی منتشر شده‌اند و ویرایشِ فارسیِ آنها رایگان است.</p>
-      <ol style="margin:10px 0 0;padding-right:22px;padding-left:0;font-size:16px"><li>Play Store یا Google Play Books را باز کنید.</li><li><b>JeongHeon Song</b> یا نامِ کتاب را جست‌وجو کنید.</li><li>همهٔ کتاب‌ها را در زبانهٔ «کتاب‌ها» ببینید.</li></ol>
+      <ol style="margin:10px 0 0;padding-right:22px;padding-left:0;font-size:16px"><li>Play Store یا Google Play Books را باز کنید.</li><li><b>جونگ‌هون سونگ</b> یا نامِ کتاب را جست‌وجو کنید.</li><li>همهٔ کتاب‌ها را در زبانهٔ «کتاب‌ها» ببینید.</li></ol>
       <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">همهٔ کتاب‌ها در Google Play Books</a></div>
     <div class="card"><h4>به کار بردنِ کتاب‌ها در کلیسا یا میدانِ بشارت</h4><p>برای به کار بردنِ کتاب‌ها در کلیسا یا میدانِ بشارت، یا برای پرسش دربارهٔ ترجمه و همکاری، برایمان بنویسید.</p>
       <p style="margin-top:12px;font-size:18px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p></div>
