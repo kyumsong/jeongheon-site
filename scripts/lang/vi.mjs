@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 // Trang tiếng Việt. Tên sách và mục lục nằm trong site-data/vi.json (lấy từ phụ lục VOL.000 tiếng Việt).
 const TITLE0 = 'Hành Trình Môn Đồ Faith Builder';
 const SUB0 = 'Tại sao, điều gì và bằng cách nào chúng ta môn đồ hóa';
-const AUTHOR = 'JeongHeon Song';
+const AUTHOR = 'Tống Chính Hiến'; // 구글 플레이 베트남어판 작가 이름(2027-01 변경, 宋政憲의 베트남식 한자음)
 const play = (t) => 'https://play.google.com/store/search?q=' + encodeURIComponent(t + ' ' + AUTHOR) + '&c=books';
 const PLAY_ALL = 'https://play.google.com/store/search?q=' + encodeURIComponent(AUTHOR + ' Faith Builder') + '&c=books';
 // 구글 플레이 책·시리즈 주소(id)는 site-data/play.json 에 있습니다.
@@ -11,7 +11,7 @@ const PLAY0 = PLAYD.books['000'] ? 'https://play.google.com/store/books/details?
 
 export default {
   code: 'vi', prefix: 'vi/', htmlLang: 'vi', locale: 'vi_VN', label: 'Tiếng Việt', short: 'VI',
-  siteName: 'Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder',
+  siteName: 'Mục sư Tống Chính Hiến · Nhà Xuất Bản Faith Builder',
   fonts: 'https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap',
   sans: "'Noto Sans',system-ui,sans-serif", serif: "'Noto Serif',Georgia,serif",
   css: `body{word-break:normal;overflow-wrap:break-word;line-height:1.75}.badge small{display:none}header.top nav{font-size:14px}header.top nav a{margin-left:13px}.qs a{grid-template-columns:120px 1fr 24px}.qs b{font-size:20px}@media (max-width:860px){.qs a{grid-template-columns:92px 1fr 18px}.qs b{font-size:16px}}`,
@@ -25,9 +25,9 @@ export default {
   ui: {
     stageLabel: (n) => `GIAI ĐOẠN ${n}`,
     consultBtn: 'Chúng tôi phục vụ Hội Thánh bằng tư vấn đào tạo môn đồ', consultSub: 'Đồng hành với các Hội Thánh nhỏ và Hội Thánh nơi cánh đồng truyền giáo để họ tự gây dựng tín hữu của mình',
-    whoName: 'Mục sư JeongHeon Song', whoPub: 'Nhà Xuất Bản Faith Builder',
-    brand: 'Mục sư JeongHeon Song', brandShort: 'Mục sư Song', navBook: 'Cuốn sách', navAbout: 'Giới thiệu', navSupport: 'Ủng hộ', home: 'Trang chủ', firstScreen: 'Về đầu trang',
-    next: 'TIẾP', prev: 'TRƯỚC', toList: 'Về danh sách', who: 'Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder', free: 'MIỄN PHÍ',
+    whoName: 'Mục sư Tống Chính Hiến', whoPub: 'Nhà Xuất Bản Faith Builder',
+    brand: 'Mục sư Tống Chính Hiến', brandShort: 'Mục sư Tống', navBook: 'Cuốn sách', navAbout: 'Giới thiệu', navSupport: 'Ủng hộ', home: 'Trang chủ', firstScreen: 'Về đầu trang',
+    next: 'TIẾP', prev: 'TRƯỚC', toList: 'Về danh sách', who: 'Mục sư Tống Chính Hiến · Nhà Xuất Bản Faith Builder', free: 'MIỄN PHÍ',
     kicker: 'VOL.000 · Sách hướng dẫn cho mục sư và người lãnh đạo', readFree: 'Đọc miễn phí trên Google Play Books', bookIntro: 'Giới thiệu sách', aboutLink: 'Về tác giả',
     courseGo: 'Xem khóa học và mục lục', roadmap: 'Lộ Trình Môn Đồ Faith Builder', roadmapAll: 'Toàn bộ lộ trình',
     seriesAll: 'Xem cả loạt sách', tocShow: 'Mục lục', buy: 'Google Play Books', vol0Kicker: 'VOL.000 · Giới thiệu sách',
@@ -44,7 +44,7 @@ export default {
     groups: { newcomer: 'Khóa Người Mới', basic: 'Khóa Nền Tảng', doctrine: 'Trung Cấp · Giáo Lý', passages: 'Trung Cấp · Các Phân Đoạn Then Chốt', inner: 'Trung Cấp · Đời Sống Nội Tâm', advanced: 'Nâng Cao · Đào Tạo Lãnh Đạo' },
   },
   meta: {
-    indexTitle: `${TITLE0} | Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder`,
+    indexTitle: `${TITLE0} | Mục sư Tống Chính Hiến · Nhà Xuất Bản Faith Builder`,
     indexDesc: (T) => `${TITLE0}: ${SUB0}. Lộ trình môn đồ và bản thiết kế tăng trưởng đằng sau ${T.books} cuốn sách Faith Builder. Miễn phí trên Google Play Books.`,
     vol0Title: `${TITLE0}: ${SUB0} | Nhà Xuất Bản Faith Builder`,
     vol0Desc: `VOL.000 ${TITLE0}: ${SUB0} — sách hướng dẫn cho mục sư và người lãnh đạo. Tác giả ${AUTHOR}. Miễn phí trên Google Play Books. Phụ lục có mục lục của cả 79 cuốn.`,
@@ -237,7 +237,7 @@ export default {
   <a class="btn line" href="${x.L}vol000/">Giới thiệu sách</a>
 </div></section>` },
     ] },
-    { id: 'about', q: 'Giới thiệu', qt: 'Mục sư JeongHeon Song · Nhà Xuất Bản Faith Builder', leaves: [
+    { id: 'about', q: 'Giới thiệu', qt: 'Mục sư Tống Chính Hiến · Nhà Xuất Bản Faith Builder', leaves: [
       { slug: 'author', ch: 'Tác giả', t: `Mục sư ${AUTHOR}`, one: 'Niềm xác tín, chức vụ, và ba khải tượng của Nhà Xuất Bản Faith Builder', html: (x) => `<section class="blk" id="about"><div class="wrap">
   <div class="eyebrow">VỀ TÁC GIẢ</div>
   <h3 class="t">Mục sư ${AUTHOR}</h3>
@@ -298,7 +298,7 @@ export default {
       { slug: 'sermons', ch: 'Bài giảng', t: 'Bài giảng', one: 'Bài giảng trên YouTube (bằng tiếng Hàn)', html: () => `<section class="blk alt" id="sermons"><div class="wrap">
   <div class="eyebrow">BÀI GIẢNG</div>
   <h3 class="t">Bài giảng</h3>
-  <p class="lead">Các bài giảng của Mục sư Song bằng tiếng Hàn được đăng trên YouTube. Phụ đề tự động của YouTube có thể giúp anh chị em theo dõi.</p>
+  <p class="lead">Các bài giảng của Mục sư Tống bằng tiếng Hàn được đăng trên YouTube. Phụ đề tự động của YouTube có thể giúp anh chị em theo dõi.</p>
   <div class="ser">
     <a href="https://www.youtube.com/watch?v=NX4t3tH9iuo" target="_blank" rel="noopener"><small>Ma-thi-ơ 16:16–19</small><b>Giải nghĩa các phước lành trong Phúc Âm Ma-thi-ơ</b></a>
     <a href="https://www.youtube.com/watch?v=fviRtssOEtY" target="_blank" rel="noopener"><small>Lê-vi Ký 11:45</small><b>Học sự thánh khiết từ sách Lê-vi Ký</b></a>
@@ -326,7 +326,7 @@ export default {
   <h3 class="t">Tìm sách và liên hệ</h3>
   <div class="grid g2">
     <div class="card"><h4>Cách tìm sách</h4><p>Sách Faith Builder được xuất bản dưới dạng sách điện tử.</p>
-      <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Mở Play Store hoặc Google Play Books.</li><li>Tìm <b>JeongHeon Song</b> hoặc tên sách.</li><li>Xem tất cả các sách ở thẻ “Sách”.</li></ol>
+      <ol style="margin:10px 0 0;padding-left:22px;font-size:16px"><li>Mở Play Store hoặc Google Play Books.</li><li>Tìm <b>Tống Chính Hiến</b> hoặc tên sách.</li><li>Xem tất cả các sách ở thẻ “Sách”.</li></ol>
       <a class="btn navy" style="margin-top:14px" href="${PLAY_ALL}" target="_blank" rel="noopener">Tất cả sách trên Google Play Books</a></div>
     <div class="card"><h4>Dùng sách trong Hội Thánh hay cánh đồng truyền giáo</h4><p>Để dùng sách trong Hội Thánh hay nơi truyền giáo, hoặc để hỏi về việc dịch thuật và hợp tác, xin liên hệ với chúng tôi.</p>
       <p style="margin-top:12px;font-size:18px"><a href="mailto:faithbuilder.kr@gmail.com"><b>faithbuilder.kr@gmail.com</b></a></p></div>
